@@ -16,7 +16,9 @@ function switchLang(sync) {
   }
   refresh();
 }
-switchLang(false);
+// Preserve language on deep-link entry as well as an explicit toggle.
+switchLang(qpLang());
+function qpLang(){return ['en','zh','zh-CN'].includes(url.searchParams.get('lang'))}
 $('.lang').onclick=()=>{j=1-j;url.hash=location.hash;switchLang(true)};
 if($('#share')) $('#share').onclick=async()=>{
   const link=new URL(location.pathname,location.origin).href;

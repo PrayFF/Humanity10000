@@ -108,7 +108,7 @@ def home():
     {btn(repo+'/blob/main/METHOD.md','查看研究协议','Read the protocol','plain')}</article>
     <article id="join">{label('参与讨论','Participate')}<h2>{t('你的判断是什么？','What do you expect?')}</h2>
     <p>{t('先独立写下判断，再查看讨论。按编号查找已有话题，注明日期、理由和可核验的出处。欢迎反例和新问题。公开投稿可能受到他人影响，与盲测分开。','Write down your view before reading others. Find the question ID, then post your date, reasoning and sources. Counterexamples and new questions are welcome. Public replies are separate from blind studies.')}</p>
-    {btn(talk,'加入 GitHub 讨论','Join discussions','plain')}</article></section>''')
+    {btn(talk,'加入 GitHub 讨论','Join discussions','plain')}<br>{btn(repo+'/blob/main/COMMUNITY.md','领域讨论和投稿模板','Discussion topics and template','plain')}</article></section>''')
 def browse():
     fields=[('tier','嵌套题库','Collection'),('domain','领域','Field'),('tag','标签','Topic'),('end','预测截止年','Horizon'),('kind','类型','Type')]
     controls=''.join(f'<label>{t(z,en)}<select name="{key}"></select></label>' for key,z,en in fields)

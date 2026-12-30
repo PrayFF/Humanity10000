@@ -42,3 +42,9 @@ Both languages have unique normalized titles and tests. We screened all 499,500 
 The extension uses 112 distinct primary lookup URLs for groups of questions. These are source locators, not 112 independent confirmations. Twelve extensions include an explicit background citation. Other extensions remain at lead grade C with a proposed resolution source. Some series may be discontinued, revised or unavailable at the required level of detail. Cross-check vintage, exact field, interpretation and denominator before preregistration. The review covers editorial structure, overlap, attribution and release safety. It does not certify data availability or authorize reuse of third-party materials.
 
 扩展题覆盖 2027 至 2036 年，共用同源资料的题目按关联事件分析。原始机构入口、作者自拟判据与实际结局应分开。自动筛查不能排除全部语义重复。除非另有约定，观察期始于 2027 年初，判定截止为终年后第三年末，历史基线可早于观察期。未指定未来出版日的入口视为滚动更新。
+
+## Detail pilot v0.1 · 2026-12-30
+
+12 child questions bring the total to 1,012. The pilot tests demographic momentum, age-adjusted resident composition and payment behavior. It adds seven binary, three numeric and two qualitative questions. All have a parent, public source and review date. No exact duplicate titles or tests in either language. The closest matches include population growth versus new electricity connections in sub-Saharan Africa, and age-specific composition versus overall share in Singapore. They measure different outcomes. The payment lower bound is a mathematical bound on overlap, not a cross-tabulated survey result.
+
+12 道细分题指向三个重点系统题。全库共 775 道二元、128 道数值、108 道定性和 1 道多分类。细分题中区域人口增量与新增通电人口、年龄层差异与全体居民占比各为不同结果，相关题目不能当作独立证据。涉及德国现金的边际比例不能还原个人选择。判定前仍需复查资料、抽样框与版本。尚有 8,988 道细分题待建设。

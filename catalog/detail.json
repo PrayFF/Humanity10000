@@ -1,1 +1,580 @@
-[]
+[
+  {
+    "id": "H10K-01001",
+    "domain": 7,
+    "tag": [
+      "人口",
+      "Population"
+    ],
+    "title": [
+      "世界人口继续增加的同时，儿童人口会减少吗？",
+      "Will the global child population fall while the total still grows?"
+    ],
+    "why": [
+      "学校需求取决于人数和年龄结构，不能只看人口总数。",
+      "School demand depends on cohort size as well as total population."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "世界7月1日人口，2031较2026年总数严格上升，0至14岁人数严格下降，两者同时成立。 使用同版联合国回溯估计，排除预测。",
+      "For World on 1 July, require a higher total in 2031 than 2026 and a lower count aged 0–14. Use UN retrospective estimates from one edition and exclude projections."
+    ],
+    "source": [
+      "UN DESA · World · Population by age and sex",
+      "UN DESA · World · Population by age and sex"
+    ],
+    "links": [
+      "https://population.un.org/wpp/"
+    ],
+    "references": [
+      {
+        "publisher": "UN DESA · Population Division",
+        "title": "World Population Prospects 2024: Summary of Results",
+        "date": "2024",
+        "locator": "Key messages and Fig. 1.6",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf#page=24",
+        "grade": "B"
+      }
+    ],
+    "parent": "H1K-0101",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01002",
+    "domain": 7,
+    "tag": [
+      "人口",
+      "Population"
+    ],
+    "title": [
+      "全球潜在劳动年龄人口与老年人口之比是多少？",
+      "How many people of working age will there be per older person worldwide?"
+    ],
+    "why": [
+      "潜在支持比反映年龄结构，不能直接推断就业与照护。",
+      "The potential support ratio describes age structure. Actual employment and care can differ."
+    ],
+    "window": [
+      "2027—2033 年",
+      "2027–2033"
+    ],
+    "end": 2033,
+    "kind": "numeric",
+    "deadline": "2036-12-31",
+    "rule": [
+      "以2033年年中世界15至64岁人数除65岁及以上人数，报每名老年人对应人数，男女合计。 使用同版联合国回溯估计，排除预测。",
+      "Divide the mid-2033 World count aged 15–64 by the count aged 65 and over, both sexes. Report persons per older person. Use UN retrospective estimates from one edition and exclude projections."
+    ],
+    "source": [
+      "UN DESA · World · Population by age and sex",
+      "UN DESA · World · Population by age and sex"
+    ],
+    "links": [
+      "https://population.un.org/wpp/"
+    ],
+    "references": [
+      {
+        "publisher": "UN DESA · Population Division",
+        "title": "World Population Prospects 2024: Summary of Results",
+        "date": "2024",
+        "locator": "Key messages and Fig. 1.6",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf#page=24",
+        "grade": "B"
+      }
+    ],
+    "parent": "H1K-0101",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01003",
+    "domain": 7,
+    "tag": [
+      "人口",
+      "Population"
+    ],
+    "title": [
+      "全球出生减少会与育龄女性人数增加同时发生吗？",
+      "Will global births fall even as the number of women of reproductive age grows?"
+    ],
+    "why": [
+      "出生人数受到育龄人口规模及年龄别生育率的共同影响。",
+      "The size of each cohort and its fertility rates can move in different directions."
+    ],
+    "window": [
+      "2027—2032 年",
+      "2027–2032"
+    ],
+    "end": 2032,
+    "kind": "binary",
+    "deadline": "2035-12-31",
+    "rule": [
+      "相对2026年，2032年全球全年活产数下降且7月1日15至49岁女性人数上升。按五岁组求和，同版估计。 使用同版联合国回溯估计，排除预测。",
+      "Relative to 2026, require fewer live births in 2032 and more women aged 15–49 on 1 July. Sum five-year age groups in one release. Use UN retrospective estimates from one edition and exclude projections."
+    ],
+    "source": [
+      "UN DESA · World · Live births and female population by age",
+      "UN DESA · World · Live births and female population by age"
+    ],
+    "links": [
+      "https://population.un.org/wpp/"
+    ],
+    "references": [
+      {
+        "publisher": "UN DESA · Population Division",
+        "title": "World Population Prospects 2024: Summary of Results",
+        "date": "2024",
+        "locator": "Key messages and Fig. 1.6",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf#page=24",
+        "grade": "B"
+      }
+    ],
+    "parent": "H1K-0101",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01004",
+    "domain": 7,
+    "tag": [
+      "人口",
+      "Population"
+    ],
+    "title": [
+      "全球人口增量中有一半以上来自撒哈拉以南非洲吗？",
+      "Will sub-Saharan Africa account for over half of world population growth?"
+    ],
+    "why": [
+      "新增居住人口的区域分布影响基础设施需求。跨区迁移也会改变占比。",
+      "Regional growth informs infrastructure needs. Migration can change regional shares."
+    ],
+    "window": [
+      "2027—2035 年",
+      "2027–2035"
+    ],
+    "end": 2035,
+    "kind": "binary",
+    "deadline": "2038-12-31",
+    "rule": [
+      "固定联合国撒哈拉以南非洲分组，计算2027至2035年7月1日人口差。世界增量须为正且该区增量大于世界增量一半。 使用同版联合国回溯估计，排除预测。",
+      "Fix the UN sub-Saharan Africa grouping. Take 1 July 2035 minus 1 July 2027. Require positive World growth and a regional gain above half the world gain. Use UN retrospective estimates from one edition and exclude projections."
+    ],
+    "source": [
+      "UN DESA · Sub-Saharan Africa and World · Total population",
+      "UN DESA · Sub-Saharan Africa and World · Total population"
+    ],
+    "links": [
+      "https://population.un.org/wpp/"
+    ],
+    "references": [
+      {
+        "publisher": "UN DESA · Population Division",
+        "title": "World Population Prospects 2024: Summary of Results",
+        "date": "2024",
+        "locator": "Key messages and Fig. 1.6",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/wpp2024_summary_of_results_final_web.pdf#page=24",
+        "grade": "B"
+      }
+    ],
+    "parent": "H1K-0101",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01005",
+    "domain": 7,
+    "tag": [
+      "人口构成",
+      "Population composition"
+    ],
+    "title": [
+      "新加坡最大居民组别在儿童中的占比会低于在老年人中的占比吗？",
+      "Will Singapore’s largest resident group have a lower share among children than among older residents?"
+    ],
+    "why": [
+      "队列差异可能来自迁移或分类，不直接说明生育意愿。",
+      "Cohort composition can reflect migration and classification. It cannot identify fertility intentions."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "固定上级题的2026年组别。2031年6月底，组内0至14岁人数除全国该龄居民，严格低于同法计算的65岁及以上比例。 仅用居民类别，分类无法衔接则未决。",
+      "Use the parent’s 2026 group. At end-June 2031 divide its 0–14 count by all residents that age. Require a smaller fraction than for ages 65+ calculated the same way. Use residents only. Unbridgeable changes in classification leave it open."
+    ],
+    "source": [
+      "Singapore Department of Statistics · End June · Single-year ages, both sexes",
+      "Singapore Department of Statistics · End June · Single-year ages, both sexes"
+    ],
+    "links": [
+      "https://tablebuilder.singstat.gov.sg/table/TS/M810801"
+    ],
+    "references": [
+      {
+        "publisher": "Singapore Department of Statistics",
+        "title": "Population Trends, 2026",
+        "date": "2026",
+        "locator": "Population size and composition, end-June residents",
+        "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0102",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01006",
+    "domain": 7,
+    "tag": [
+      "人口构成",
+      "Population composition"
+    ],
+    "title": [
+      "固定年龄结构后，新加坡最大居民组别的占比会变化多少？",
+      "How much will the largest Singapore resident group’s share change at fixed age weights?"
+    ],
+    "why": [
+      "年龄标准化能隔离年龄权重变化，无法消除迁移和自我认同的影响。",
+      "Age standardization removes shifts in age weights. Migration and identification can still affect the comparison."
+    ],
+    "window": [
+      "2027—2036 年",
+      "2027–2036"
+    ],
+    "end": 2036,
+    "kind": "numeric",
+    "deadline": "2039-12-31",
+    "rule": [
+      "固定上级题组别。对0至14、15至64、65岁及以上三组，分别用2026年6月全部居民年龄权重乘2036与2026年6月该族群在各年龄层的份额差，求和乘100报百分点。 仅用居民类别，分类无法衔接则未决。",
+      "Use the parent group and end-June counts. In ages 0–14, 15–64 and 65+, multiply each 2036 minus 2026 within-age fraction by its 2026 all-resident age weight. Sum and multiply by 100 for percentage points. Use residents only. Unbridgeable changes in classification leave it open."
+    ],
+    "source": [
+      "Singapore Department of Statistics · End June · Resident counts by age and group",
+      "Singapore Department of Statistics · End June · Resident counts by age and group"
+    ],
+    "links": [
+      "https://tablebuilder.singstat.gov.sg/table/TS/M810801"
+    ],
+    "references": [
+      {
+        "publisher": "Singapore Department of Statistics",
+        "title": "Population Trends, 2026",
+        "date": "2026",
+        "locator": "Population size and composition, end-June residents",
+        "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0102",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01007",
+    "domain": 7,
+    "tag": [
+      "人口构成",
+      "Population composition"
+    ],
+    "title": [
+      "新加坡最大居民组别会在人数增长时占比下降吗？",
+      "Could Singapore’s largest resident group grow in count while falling in share?"
+    ],
+    "why": [
+      "人数与占比可能不同向。两者都不能衡量公共服务得失。",
+      "Counts and shares can move in opposite directions. Neither measures access to public services."
+    ],
+    "window": [
+      "2027—2034 年",
+      "2027–2034"
+    ],
+    "end": 2034,
+    "kind": "binary",
+    "deadline": "2037-12-31",
+    "rule": [
+      "比较2026与2034年6月底，固定2026年组别，全龄居民人数增加且占全部居民比重下降。排除非居民。 仅用居民类别，分类无法衔接则未决。",
+      "Use the fixed 2026 group and end-June resident totals. Require a higher count in 2034 but a lower share of residents than in 2026. Exclude nonresidents. Use residents only. Unbridgeable changes in classification leave it open."
+    ],
+    "source": [
+      "Singapore Department of Statistics · End June · All ages and both sexes",
+      "Singapore Department of Statistics · End June · All ages and both sexes"
+    ],
+    "links": [
+      "https://tablebuilder.singstat.gov.sg/table/TS/M810801"
+    ],
+    "references": [
+      {
+        "publisher": "Singapore Department of Statistics",
+        "title": "Population Trends, 2026",
+        "date": "2026",
+        "locator": "Population size and composition, end-June residents",
+        "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0102",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01008",
+    "domain": 7,
+    "tag": [
+      "人口构成",
+      "Population composition"
+    ],
+    "title": [
+      "人口构成变化与受教育机会差异能否分开解释？",
+      "Can changes in population composition be distinguished from unequal education opportunities?"
+    ],
+    "why": [
+      "学历存量积累多年。需要分开获取机会、完成学业与不同年龄构成。",
+      "Qualifications accumulate over time. Separate access, completion and cohort composition."
+    ],
+    "window": [
+      "2027—2036 年",
+      "2027–2036"
+    ],
+    "end": 2036,
+    "kind": "qualitative",
+    "deadline": "2039-12-31",
+    "rule": [
+      "核对新加坡2020年普查和截至2036年公布的下一轮可比普查。比较同年龄层居民最高学历与在学资料，检查迁移、家庭收入和分类修订。列出反例，缺少同口径资料则保留争议，不作群体因果排序。",
+      "Compare the 2020 Singapore census with the next comparable census published by 2036. Contrast enrollment and highest qualifications within age bands. Check migration, household income and reclassification. Document counterexamples and leave evidence gaps open. Do not rank groups causally."
+    ],
+    "source": [
+      "Singapore Department of Statistics · Census of Population 2020 · Statistical Release 1, Education",
+      "Singapore Department of Statistics · Census of Population 2020 · Statistical Release 1, Education"
+    ],
+    "links": [
+      "https://tablebuilder.singstat.gov.sg/table/TS/M810801",
+      "https://www.singstat.gov.sg/find-data/explore-data-themes/population/education-language-spoken-and-literacy/our-data-explained",
+      "https://www.singstat.gov.sg/-/media/files/publications/cop2020/sr1/executive-summary.pdf#page=2"
+    ],
+    "references": [
+      {
+        "publisher": "Singapore Department of Statistics",
+        "title": "Population Trends, 2026",
+        "date": "2026",
+        "locator": "Population size and composition, end-June residents",
+        "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0102",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01009",
+    "domain": 2,
+    "tag": [
+      "货币与支付",
+      "Money and payments"
+    ],
+    "title": [
+      "德国个人间支付中，转账笔数会超过现金吗？",
+      "Will transfers overtake cash by count in German person-to-person payments?"
+    ],
+    "why": [
+      "人际转账与商店交易的受理条件不同。两者仍可能以同一单位计价。",
+      "Peer payments face different acceptance constraints from stores. Both can still use the same unit of account."
+    ],
+    "window": [
+      "2027—2032 年",
+      "2027–2032"
+    ],
+    "end": 2032,
+    "kind": "binary",
+    "deadline": "2035-12-31",
+    "rule": [
+      "德国居民个人间付款笔数中，银行转账份额严格高于现金。排除商户交易，工具分类须与2024年可比。 取2027至终年德国最后一个可比实地调查波次，无波次未决。",
+      "In German person-to-person transactions, credit transfers must exceed cash by count share. Exclude merchants and match the 2024 classification. Use the last comparable German field wave from 2027 through the target year. None leaves it open."
+    ],
+    "source": [
+      "ECB · SPACE · Chart 9, P2P",
+      "ECB · SPACE · Chart 9, P2P"
+    ],
+    "links": [
+      "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html"
+    ],
+    "references": [
+      {
+        "publisher": "European Central Bank",
+        "title": "Study on the payment attitudes of consumers in the euro area 2024",
+        "date": "2024-12-19",
+        "locator": "ECB · SPACE · Chart 9, P2P",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0103",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01010",
+    "domain": 2,
+    "tag": [
+      "货币与支付",
+      "Money and payments"
+    ],
+    "title": [
+      "德国线上购买中电子支付方案会超过银行卡吗？",
+      "Will e-payment solutions overtake cards in German online purchases?"
+    ],
+    "why": [
+      "网络结账界面可能掩盖实际资金来源。分类遵从日记而不重复计银行卡。",
+      "Online interfaces can mask funding sources. Use the diary classification to prevent double counting."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "德国线上购买笔数中电子支付方案占比严格高于银行卡分类。按调查直接报告的支付工具分类。 取2027至终年德国最后一个可比实地调查波次，无波次未决。",
+      "For German online purchases by number, require a higher share for e-payment solutions than for cards, using the instrument recorded directly in the survey. Use the last comparable German field wave from 2027 through the target year. None leaves it open."
+    ],
+    "source": [
+      "ECB · SPACE · Chart 11, online payments",
+      "ECB · SPACE · Chart 11, online payments"
+    ],
+    "links": [
+      "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html"
+    ],
+    "references": [
+      {
+        "publisher": "European Central Bank",
+        "title": "Study on the payment attitudes of consumers in the euro area 2024",
+        "date": "2024-12-19",
+        "locator": "ECB · SPACE · Chart 11, online payments",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0103",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01011",
+    "domain": 2,
+    "tag": [
+      "货币与支付",
+      "Money and payments"
+    ],
+    "title": [
+      "德国仍重视保留现金选择但不偏好现金的比例至少是多少？",
+      "What is the minimum share of Germans who value cash access without preferring cash?"
+    ],
+    "why": [
+      "两项边际比例只能给出共同事件界限，不能还原个体回答。",
+      "Two marginal rates bound joint responses but cannot identify individual answers."
+    ],
+    "window": [
+      "2027—2035 年",
+      "2027–2035"
+    ],
+    "end": 2035,
+    "kind": "numeric",
+    "deadline": "2038-12-31",
+    "rule": [
+      "取同波同分母德国成年人中认为保留现金重要或很重要比例A、偏好现金比例B。报告max(0,A−B)个百分点下界，若缺共同分母则未决。 取2027至终年德国最后一个可比实地调查波次，无波次未决。",
+      "For the same German adult denominator in one wave, let A be the percent rating cash access fairly or very important and B the percent preferring cash. Report the lower bound max(0,A−B) in percentage points. Unmatched denominators leave it open. Use the last comparable German field wave from 2027 through the target year. None leaves it open."
+    ],
+    "source": [
+      "ECB · SPACE · Charts 19 and 22, importance and preferences",
+      "ECB · SPACE · Charts 19 and 22, importance and preferences"
+    ],
+    "links": [
+      "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html"
+    ],
+    "references": [
+      {
+        "publisher": "European Central Bank",
+        "title": "Study on the payment attitudes of consumers in the euro area 2024",
+        "date": "2024-12-19",
+        "locator": "ECB · SPACE · Charts 19 and 22, importance and preferences",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0103",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01012",
+    "domain": 2,
+    "tag": [
+      "货币与支付",
+      "Money and payments"
+    ],
+    "title": [
+      "德国零售业是否出现脱离欧元定价的日常分配机制？",
+      "Will German retail develop everyday allocation systems without euro pricing?"
+    ],
+    "why": [
+      "免费领取、积分折抵与独立定价是不同制度，需要追踪稀缺时的分配规则。",
+      "Free provision, loyalty discounts and independent pricing differ when goods are scarce."
+    ],
+    "window": [
+      "2027—2034 年",
+      "2027–2034"
+    ],
+    "end": 2034,
+    "kind": "qualitative",
+    "deadline": "2037-12-31",
+    "rule": [
+      "比较2027至2034年德国食品和交通服务的正式价目表、配给及互助规则。追踪兑换比率是否锚定欧元、是否限会员及缺货处理，保留货币与非货币并用案例，不从少数案例外推全国。",
+      "Compare published German food and transport tariffs, rationing and mutual aid rules over 2027–34. Check euro conversion, membership and shortages. Include hybrid cases and avoid generalizing from isolated examples."
+    ],
+    "source": [
+      "ECB · SPACE · Consumer payment instruments and German provider terms",
+      "ECB · SPACE · Consumer payment instruments and German provider terms"
+    ],
+    "links": [
+      "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html"
+    ],
+    "references": [
+      {
+        "publisher": "European Central Bank",
+        "title": "Study on the payment attitudes of consumers in the euro area 2024",
+        "date": "2024-12-19",
+        "locator": "Payment instruments at the point of sale",
+        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.space2024~19d46f0f17.en.html",
+        "grade": "A"
+      }
+    ],
+    "parent": "H1K-0103",
+    "featured": false,
+    "version": "0.1",
+    "date": "2026-12-30"
+  }
+]
