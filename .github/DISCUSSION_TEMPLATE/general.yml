@@ -1,0 +1,23 @@
+title: "[ID] "
+body:
+  - type: markdown
+    attributes:
+      value: "Search for a matching ID first. Public discussion only. 请先查找同题讨论，不发布个人信息。"
+  - type: input
+    attributes:
+      label: "Question ID and version / 题号和版本"
+  - type: input
+    attributes:
+      label: "Date and time zone / 日期及时区"
+  - type: input
+    attributes:
+      label: "Probability or estimate with unit / 概率或数值与单位（定性可略）"
+  - type: textarea
+    attributes:
+      label: "Reasoning and alternative explanations / 理由与替代解释"
+  - type: textarea
+    attributes:
+      label: "Sources, dates and counterevidence / 证据来源、日期与反例"
+  - type: textarea
+    attributes:
+      label: "What could change your view? / 改判条件"
