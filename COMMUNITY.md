@@ -42,3 +42,5 @@ The following links filter discussion labels. If you cannot add labels, use the 
 - [D10-Civilization · 文明长期发展](https://github.com/PrayFF/Humanity10000/discussions?discussions_q=label%3AD10-Civilization)
 
 [H100-001 · General intelligence](https://github.com/PrayFF/Humanity10000/discussions/1) · [H100-081 · Mars](https://github.com/PrayFF/Humanity10000/discussions/2)
+
+[H100-044 · History and AI](https://github.com/PrayFF/Humanity10000/discussions/3) · [H100-071 · Electricity](https://github.com/PrayFF/Humanity10000/discussions/4)

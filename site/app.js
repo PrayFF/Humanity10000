@@ -53,12 +53,16 @@ async function browse(){
     }
     form.elements.q.value=(qp.get('q')||'').slice(0,90);
     form.elements.featured.checked=qp.get('featured')==='1';
+    form.elements.added.checked=qp.get('added')==='1';
     draw().catch(fail)
   }
   async function draw(){
     let seq=++serial, page=Math.max(1,parseInt(qp.get('page'))||1);
     const query=words(form.elements.q.value), limit=Number(qp.get('tier'))||10000;
-    let hits=rows.map((_,i)=>i).filter(i=>i<limit&&['domain','tag','end','kind','featured'].every((key,x)=>!qp.get(key)||String(rows[i][x])===qp.get(key)));
+    const allowScope=['1000','10000'].includes(qp.get('tier'));
+    $('#scope').hidden=!allowScope;
+    const minimum=allowScope&&qp.get('added')==='1'?limit/10:0;
+    let hits=rows.map((_,i)=>i).filter(i=>i>=minimum&&i<limit&&['domain','tag','end','kind','featured'].every((key,x)=>!qp.get(key)||String(rows[i][x])===qp.get(key)));
     async function posting(g){
       const b=[...g].reduce((n,c)=>n+c.codePointAt(0),0)%256;
       const data=await load('s'+b);
@@ -94,8 +98,12 @@ async function browse(){
   }
   form.onsubmit=e=>e.preventDefault();
   form.oninput=()=>{
-    for(const k of ['domain','tier','tag','end','kind','featured','q','page'])qp.delete(k);
+    for(const k of ['domain','tier','tag','end','kind','featured','added','q','page'])qp.delete(k);
     for(const [k,v] of new FormData(form))if(v)qp.set(k,v);
+    if(!['1000','10000'].includes(qp.get('tier'))){
+      form.elements.added.checked=false;
+      qp.delete('added')
+    }
     history.replaceState(null,'',url);clearTimeout(timer);++serial;timer=setTimeout(()=>draw().catch(fail),120)
   };
   form.onreset=e=>{e.preventDefault();url.search='';switchLang(true)};

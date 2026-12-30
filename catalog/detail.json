@@ -576,5 +576,1178 @@
     "featured": false,
     "version": "0.1",
     "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01013",
+    "domain": 1,
+    "tag": [
+      "分配",
+      "Distribution"
+    ],
+    "title": [
+      "全球重要模型中，产业与大学的合作份额会连续两年扩大吗？",
+      "Will industry–university collaborations gain share among notable models for two years running?"
+    ],
+    "why": [
+      "合作项目超过纯学术项目，也可能只是纯学术项目减少。占全部模型的份额可以检验合作是否更普遍。",
+      "Joint projects can outnumber academic ones as academic output shrinks. Their share of all models tests whether collaboration spreads."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "binary",
+    "deadline": "2032-12-31",
+    "rule": [
+      "取同版全球年度重要模型机构类别表。产业与学术界双部门合作数除当年全部重要模型数，2027、2028、2029三年份额严格递增。多部门混合类不进分子，分类不一致则未决。",
+      "From one global edition divide the industry–academia pair category by all notable models each year. Require strictly increasing shares in 2027, 2028 and 2029. Exclude broader mixed categories from the numerator. Incompatible classifications leave it open."
+    ],
+    "source": [
+      "Stanford HAI · The 2025 AI Index Report · Ch. 1 Research and Development, notable models by sector and later editions",
+      "Stanford HAI · The 2025 AI Index Report · Ch. 1 Research and Development, notable models by sector and later editions"
+    ],
+    "links": [
+      "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development"
+    ],
+    "references": [],
+    "parent": "H1K-0131",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01014",
+    "domain": 1,
+    "tag": [
+      "创业组织",
+      "Entrepreneurship"
+    ],
+    "title": [
+      "欧盟小企业采用AI的同时，成员国之间的差距会缩小吗？",
+      "Will AI adoption among small EU firms rise while differences across member states narrow?"
+    ],
+    "why": [
+      "欧盟总比例容易受企业集中地区影响。用等权离散程度检验技术是否广泛扩散。",
+      "The EU aggregate can be driven by places with many firms. Equal country weights capture how broadly adoption spreads."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "binary",
+    "deadline": "2032-12-31",
+    "rule": [
+      "固定EU27_2020，调查覆盖的非金融行业10至49人企业使用任一AI技术的比例。2029年比2027年欧盟汇总比例更高且27国比例的等权总体标准差更低，任一缺值或口径不一致未决。",
+      "For EU27_2020 use any AI use by firms with 10–49 workers in surveyed nonfinancial industries. Require a higher EU aggregate and a lower equally weighted population standard deviation of the 27 national rates in 2029 than 2027. Missing values or definition breaks leave it unresolved."
+    ],
+    "source": [
+      "Eurostat · Artificial intelligence by size class of enterprise · ISOC_EB_AI, any AI technology, 10–49 persons, national series",
+      "Eurostat · Artificial intelligence by size class of enterprise · ISOC_EB_AI, any AI technology, 10–49 persons, national series"
+    ],
+    "links": [
+      "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_EB_AI"
+    ],
+    "references": [],
+    "parent": "H1K-0151",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01015",
+    "domain": 1,
+    "tag": [
+      "AI采用",
+      "AI adoption"
+    ],
+    "title": [
+      "使用生成式AI的欧盟青年中，有多少比例将其用于正规教育？",
+      "What percentage of young EU generative AI users use it for formal education?"
+    ],
+    "why": [
+      "正规教育使用率上升可能只因采用者增多。以已采用者为分母区分使用目的变化与整体扩散。",
+      "Education use can rise through wider adoption alone. Conditioning on users separates changes in purpose from diffusion."
+    ],
+    "window": [
+      "2027—2033 年",
+      "2027–2033"
+    ],
+    "end": 2033,
+    "kind": "numeric",
+    "deadline": "2036-12-31",
+    "rule": [
+      "取2033年EU27_2020全体16至24岁居民中近三个月用于正规教育的占比，除以同一人群同期间任何用途占比，乘100报百分数。用途可重叠，分母为零则未决。",
+      "For EU27_2020 residents aged 16–24 in 2033 divide the population share using generative AI for formal education in the last three months by the corresponding any-use share. Multiply by 100. Purposes can overlap. Zero denominator leaves it open."
+    ],
+    "source": [
+      "Eurostat · Use of generative AI tools by individuals · isoc_ai_iaiu, 16–24 years, formal education and any use",
+      "Eurostat · Use of generative AI tools by individuals · isoc_ai_iaiu, 16–24 years, formal education and any use"
+    ],
+    "links": [
+      "https://ec.europa.eu/eurostat/databrowser/product/view/isoc_ai_iaiu"
+    ],
+    "references": [],
+    "parent": "H1K-0185",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01016",
+    "domain": 2,
+    "tag": [
+      "职业替代",
+      "Occupations"
+    ],
+    "title": [
+      "美国软件测试岗的就业比重和相对薪酬会同时上升吗？",
+      "Will US software testing jobs gain both employment share and relative pay?"
+    ],
+    "why": [
+      "岗位增加可能来自低薪任务扩张。就业与工资方向可以区分需求扩张和岗位结构变化，但不能单独确定原因。",
+      "Lower-paid tasks can expand headcount. Employment and pay together help distinguish demand shifts from compositional change without identifying cause."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "binary",
+    "deadline": "2032-12-31",
+    "rule": [
+      "取美国5月全行业受薪岗位，测试岗15-1253就业数除测试岗与开发岗15-1252就业数之和，另取两职业年薪中位数之比，测试在分子。2029年两值都严格高于2027年。分类只认官方一一映射。",
+      "Use US May payroll jobs across industries. Divide 15-1253 employment by combined 15-1253 and 15-1252 employment. Separately divide 15-1253 median annual wages by 15-1252 median annual wages. Require both ratios to rise from 2027 to 2029. Accept only official one-to-one crosswalks."
+    ],
+    "source": [
+      "US Bureau of Labor Statistics · Occupational Employment and Wage Statistics (OEWS) Tables · National, SOC 15-1253 and 15-1252, TOT_EMP and A_MEDIAN",
+      "US Bureau of Labor Statistics · Occupational Employment and Wage Statistics (OEWS) Tables · National, SOC 15-1253 and 15-1252, TOT_EMP and A_MEDIAN"
+    ],
+    "links": [
+      "https://www.bls.gov/oes/tables.htm"
+    ],
+    "references": [],
+    "parent": "H1K-0241",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01017",
+    "domain": 2,
+    "tag": [
+      "职业替代",
+      "Occupations"
+    ],
+    "title": [
+      "美国金融保险业的软件开发者相较全国同行有多大薪资溢价？",
+      "How large will the US finance and insurance pay premium be for software developers?"
+    ],
+    "why": [
+      "行业就业集中可能伴随招募竞争，也可能反映工作地点或资历。全国对照包括该行业本身。",
+      "Industry concentration may reflect recruitment competition, geography or seniority. The national reference includes finance itself."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年5月美国受薪软件开发岗15-1252，NAICS 52年薪中位数除全行业同职业年薪中位数，减1再乘100，报带符号百分数。仅认官方一一映射，薪酬截顶则未决。",
+      "Use May 2028 US payroll occupations with SOC 15-1252. Divide the NAICS 52 median annual wage by the all-industry median for the same occupation, subtract one and multiply by 100. Report signed percent. Require official one-to-one mappings and uncensored medians."
+    ],
+    "source": [
+      "US Bureau of Labor Statistics · Occupational Employment and Wage Statistics (OEWS) Tables · Industry-specific NAICS 52 and national SOC 15-1252, A_MEDIAN",
+      "US Bureau of Labor Statistics · Occupational Employment and Wage Statistics (OEWS) Tables · Industry-specific NAICS 52 and national SOC 15-1252, A_MEDIAN"
+    ],
+    "links": [
+      "https://www.bls.gov/oes/tables.htm"
+    ],
+    "references": [],
+    "parent": "H1K-0245",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01018",
+    "domain": 2,
+    "tag": [
+      "创业组织",
+      "Entrepreneurship"
+    ],
+    "title": [
+      "美国年轻企业的净岗位增长会掩盖第一年企业的岗位收缩吗？",
+      "Will net job gains at young US firms mask job losses among one-year-old firms?"
+    ],
+    "why": [
+      "企业成立后的岗位存续直接关系到创业能带来多少持久就业。按企业年龄拆开净流量可以识别早期压力。",
+      "The durability of startup jobs matters for employment. Separating flows by firm age reveals pressure just after entry."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "美国2031年私营雇主企业按企业年龄分组，各组岗位创造减岗位毁损。1岁企业净值严格为负，同时1至5岁组净值合计严格为正。不计0岁组，年龄分组不可分离则未决。",
+      "For US private employers in 2031 subtract job destruction from job creation by firm age. Require negative net change at age one and positive combined net change at ages one through five. Exclude age zero. Unavailable age detail leaves it open."
+    ],
+    "source": [
+      "US Census Bureau · Business Dynamics Statistics (BDS) Data · Firm Age, job_creation and job_destruction",
+      "US Census Bureau · Business Dynamics Statistics (BDS) Data · Firm Age, job_creation and job_destruction"
+    ],
+    "links": [
+      "https://www.census.gov/programs-surveys/bds/data.html"
+    ],
+    "references": [],
+    "parent": "H1K-0253",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01019",
+    "domain": 3,
+    "tag": [
+      "GDP",
+      "GDP"
+    ],
+    "title": [
+      "中美经常账户的年度失衡会在缩小的同时变得更不稳定吗？",
+      "Will narrower US and Chinese current account imbalances coincide with greater volatility?"
+    ],
+    "why": [
+      "端点差距缩小可能掩盖期间内的强烈波动。单看年末数值难以反映对外融资压力。",
+      "Smaller endpoint gaps can coexist with large swings. Endpoints alone can obscure external financing pressures."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "使用同版CHN和USA年度经常账户余额占GDP百分比，顺差为正。两国各自2030年余额绝对值须低于2027年，且各自2027至2030年四个有符号比率的总体标准差高于2023至2026年。缺任一年未决。",
+      "Use one edition of signed annual current account balances as a percent of GDP for CHN and USA, surpluses positive. For each, require smaller absolute imbalance in 2030 than 2027 and higher population standard deviation of the four signed ratios in 2027–30 than in 2023–26. Require all years."
+    ],
+    "source": [
+      "World Bank · World Development Indicators · Current account balance (% of GDP), BN.CAB.XOKA.GD.ZS, CHN and USA",
+      "World Bank · World Development Indicators · Current account balance (% of GDP), BN.CAB.XOKA.GD.ZS, CHN and USA"
+    ],
+    "links": [
+      "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS"
+    ],
+    "references": [],
+    "parent": "H1K-0321",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01020",
+    "domain": 3,
+    "tag": [
+      "国际金融",
+      "International finance"
+    ],
+    "title": [
+      "非美元储备中欧元份额的增长会伴随欧元储备金额下降吗？",
+      "Will the euro gain share outside the dollar while euro reserves fall in value?"
+    ],
+    "why": [
+      "其他货币估值下跌可能推高欧元相对份额，份额变化本身不能证明增持。",
+      "Valuation declines in other currencies can lift the euro’s relative share without purchases."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "取同版全球官方外汇储备季末市价美元值，不含黄金。2030年第四季度比2027年第四季度，欧元金额严格下降且欧元金额除总外汇储备扣除美元后的比值严格上升。分母须为正，使用含估算的完整口径。",
+      "Use one complete imputation-inclusive world COFER series in quarter-end market USD, excluding gold. Require lower euro value but a higher ratio of EUR to total minus USD in 2030 Q4 than in 2027 Q4. Both denominators must be positive."
+    ],
+    "source": [
+      "IMF · Currency Composition of Official Foreign Exchange Reserves (COFER) · World, Official Foreign Exchange Reserves by Currency, EUR, USD and total",
+      "IMF · Currency Composition of Official Foreign Exchange Reserves (COFER) · World, Official Foreign Exchange Reserves by Currency, EUR, USD and total"
+    ],
+    "links": [
+      "https://data.imf.org/en/datasets/IMF.STA%3ACOFER"
+    ],
+    "references": [],
+    "parent": "H1K-0331",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01021",
+    "domain": 3,
+    "tag": [
+      "国际秩序",
+      "World order"
+    ],
+    "title": [
+      "剔除美元后，全球储备货币的集中度会与总体集中度反向变化吗？",
+      "Will non-dollar reserve concentration move in the opposite direction to overall concentration?"
+    ],
+    "why": [
+      "美元份额变化可能掩盖其他币种之间的再集中。货币估值和未单列币种仍会影响比较。",
+      "Dollar shifts can mask reconcentration among remaining currencies. Valuation and residual grouping still affect interpretation."
+    ],
+    "window": [
+      "2027—2033 年",
+      "2027–2033"
+    ],
+    "end": 2033,
+    "kind": "binary",
+    "deadline": "2036-12-31",
+    "rule": [
+      "取2027年和2033年第四季度同版全球官方外汇储备季末美元市值，不含黄金。固定2027年单列币种，其余合并。分别对全部和剔除美元后重新归一的份额求平方和，两项终值减初值的乘积须小于零。",
+      "Use one world COFER edition for 2027 and 2033 Q4 at quarter-end USD market values excluding gold. Keep currencies named in 2027 and pool the rest. Sum squared shares for all currencies and separately after dropping USD and renormalizing. Require the product of the two changes to be negative."
+    ],
+    "source": [
+      "IMF · Currency Composition of Official Foreign Exchange Reserves (COFER) · World, Official Foreign Exchange Reserves by Currency, full breakdown",
+      "IMF · Currency Composition of Official Foreign Exchange Reserves (COFER) · World, Official Foreign Exchange Reserves by Currency, full breakdown"
+    ],
+    "links": [
+      "https://data.imf.org/en/datasets/IMF.STA%3ACOFER"
+    ],
+    "references": [],
+    "parent": "H1K-0333",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01022",
+    "domain": 4,
+    "tag": [
+      "分配",
+      "Distribution"
+    ],
+    "title": [
+      "全球高中完成率的性别差距会在男女完成率都提高时缩小吗？",
+      "Will the global gender gap in upper secondary completion narrow while both sexes improve?"
+    ],
+    "why": [
+      "差距缩小也可能源于较高一方退步。分别核对两组变化能识别共同改善。",
+      "A gap may close because the leading group loses ground. Checking both rates distinguishes shared gains."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "取全球4.1.2同版高中完成率模型估计。2030年男女各自完成率均高于2027年，且两率之差的绝对百分点数低于2027年。缺任一性别则未决。",
+      "Use a single edition of modelled World upper secondary completion rates under 4.1.2. Both female and male rates must rise from 2027 to 2030 and the absolute percentage-point gap must fall. Missing either sex leaves this unresolved."
+    ],
+    "source": [
+      "United Nations Statistics Division · SDG indicator metadata · Goal 4, 4.1.2 Completion rate, upper secondary, disaggregation by sex",
+      "United Nations Statistics Division · SDG indicator metadata · Goal 4, 4.1.2 Completion rate, upper secondary, disaggregation by sex"
+    ],
+    "links": [
+      "https://unstats.un.org/sdgs/metadata?Goal=4"
+    ],
+    "references": [],
+    "parent": "H1K-0402",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01023",
+    "domain": 4,
+    "tag": [
+      "AI采用",
+      "AI adoption"
+    ],
+    "title": [
+      "全球小学中通电却未提供教学互联网的比例至少有多大？",
+      "What lower bound can be established for the share of primary schools with power but no instructional internet worldwide?"
+    ],
+    "why": [
+      "通电不保证联网。只有两项总体比例时，可以界定最低缺口，无法据此还原学校名单。",
+      "Power does not ensure connectivity. Aggregate rates can bound the shortfall without identifying individual schools."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "numeric",
+    "deadline": "2033-12-31",
+    "rule": [
+      "取2030年全球4.a.1小学通电百分比E和教学联网百分比I，报告max(0,E−I)，单位为全部小学的百分比。须为同年同一学校总体及权重，否则未决。",
+      "Use 2030 World primary school percentages with electricity E and internet for pedagogical purposes I under 4.a.1. Report max(0,E−I) as a percentage of all primary schools. Require the same year, school universe and weights or leave unresolved."
+    ],
+    "source": [
+      "United Nations Statistics Division · SDG indicator metadata · Goal 4, 4.a.1 Proportion of schools offering basic services, electricity and internet for pedagogical purposes",
+      "United Nations Statistics Division · SDG indicator metadata · Goal 4, 4.a.1 Proportion of schools offering basic services, electricity and internet for pedagogical purposes"
+    ],
+    "links": [
+      "https://unstats.un.org/sdgs/metadata?Goal=4"
+    ],
+    "references": [],
+    "parent": "H1K-0405",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01024",
+    "domain": 4,
+    "tag": [
+      "教育",
+      "Education"
+    ],
+    "title": [
+      "美国副学士周薪与本科的差距会小于与高中毕业生的差距吗？",
+      "Will US associate degree pay be closer to bachelor’s pay than to high school graduate pay?"
+    ],
+    "why": [
+      "学位间的工资差反映职业和工时构成，不能据此推算个人升学收益。",
+      "Pay differences reflect occupations and hours worked. They cannot establish an individual return to further education."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按美国2028年表5.1取25岁及以上全职工薪雇员的通常周薪中位数。副学士与本科的美元绝对差严格小于副学士与高中毕业的绝对差判是，相等判否。",
+      "Use 2028 US Table 5.1 median usual weekly earnings for full-time wage and salary workers aged 25 or older. Resolve yes if the absolute dollar gap from associate to bachelor’s is smaller than from associate to high school diploma. A tie resolves no."
+    ],
+    "source": [
+      "US Bureau of Labor Statistics · Education pays · Table 5.1 Unemployment rates and earnings by educational attainment, median usual weekly earnings",
+      "US Bureau of Labor Statistics · Education pays · Table 5.1 Unemployment rates and earnings by educational attainment, median usual weekly earnings"
+    ],
+    "links": [
+      "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+    ],
+    "references": [],
+    "parent": "H1K-0433",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01025",
+    "domain": 5,
+    "tag": [
+      "文化传承",
+      "Cultural inheritance"
+    ],
+    "title": [
+      "非洲新增世界文化遗产会让此前未有文化遗产列名的国家首次入列吗？",
+      "Will new African inscriptions bring a country its first cultural World Heritage property?"
+    ],
+    "why": [
+      "列名增加可能集中在已有项目的国家。首次参与可以检验保护网络的地域覆盖。",
+      "Additional inscriptions may concentrate in already represented countries. A first inscription tests geographic reach."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "按教科文组织非洲区缔约国及遗产编号核对。至少一国截至2026年末从无文化类列名，2027至2030年成为一项新列文化遗产的缔约国。跨国项目计入，扩界、混合类和更名不计。",
+      "Use UNESCO’s Africa region and property IDs. Require at least one State Party with no previous cultural inscription through 2026 to share a newly inscribed cultural property in 2027–30. Include transnational entries. Exclude extensions, mixed properties and renamings."
+    ],
+    "source": [
+      "UNESCO World Heritage Centre · World Heritage List · Region, Country, Year, Cultural and Transboundary / Transnational entries",
+      "UNESCO World Heritage Centre · World Heritage List · Region, Country, Year, Cultural and Transboundary / Transnational entries"
+    ],
+    "links": [
+      "https://whc.unesco.org/en/list/"
+    ],
+    "references": [],
+    "parent": "H1K-0491",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01026",
+    "domain": 5,
+    "tag": [
+      "历史解释",
+      "Interpreting history"
+    ],
+    "title": [
+      "曾经脱离濒危名录的文化遗产会再次列危吗？",
+      "Will a cultural World Heritage property return to the danger list after being removed from it?"
+    ],
+    "why": [
+      "考察再次列危能揭示保护成果是否经受后续冲击。新的风险可能与首次列危的原因不同。",
+      "Relisting tests whether protection lasts through later shocks. A new threat may differ from the original one."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "按全球文化类遗产编号追踪，至少一项在2026年末前正式解除濒危且当时未列危的遗产，在2027至2031年再次被委员会正式列危。以决定日期为准，监测建议不计，历史不全则未决。",
+      "Track cultural properties worldwide by ID. Require a property formally removed from danger by end-2026 and off that list then to be listed in danger again by a Committee decision in 2027–31. Use decision dates, exclude recommendations and leave incomplete histories unresolved."
+    ],
+    "source": [
+      "UNESCO World Heritage Centre · World Heritage List · Cultural, In Danger, property records and World Heritage Committee decisions",
+      "UNESCO World Heritage Centre · World Heritage List · Cultural, In Danger, property records and World Heritage Committee decisions"
+    ],
+    "links": [
+      "https://whc.unesco.org/en/list/"
+    ],
+    "references": [],
+    "parent": "H1K-0494",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01027",
+    "domain": 5,
+    "tag": [
+      "文化传播",
+      "Cultural exchange"
+    ],
+    "title": [
+      "奥斯卡国际影片提名作品会赢得表演奖吗？",
+      "Will an International Feature Film nominee win an acting Oscar?"
+    ],
+    "why": [
+      "影片获得国际类别提名和演员获得跨类别认可，反映不同的行业评价。",
+      "Recognition of a film in the international category and recognition of a performance measure different forms of industry attention."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "按2027至2030年举行的典礼逐届核对。至少一部国际影片提名作品在同届赢得任一男、女主角或配角奖。按影片去重，排除荣誉奖和仅获表演提名的作品。",
+      "Check ceremonies held in 2027–30. At least one International Feature Film nominee must win a leading or supporting Actor or Actress award for that film at the same ceremony. Deduplicate by film. Exclude honorary awards and acting nominations without wins."
+    ],
+    "source": [
+      "Academy of Motion Picture Arts and Sciences · Academy Awards Database · International Feature Film nominees and four acting categories, winners by ceremony",
+      "Academy of Motion Picture Arts and Sciences · Academy Awards Database · International Feature Film nominees and four acting categories, winners by ceremony"
+    ],
+    "links": [
+      "https://awardsdatabase.oscars.org/search"
+    ],
+    "references": [],
+    "parent": "H1K-0517",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01028",
+    "domain": 6,
+    "tag": [
+      "寿命",
+      "Longevity"
+    ],
+    "title": [
+      "全球五岁前死亡风险的下降会主要来自新生儿期以后的改善吗？",
+      "Will most of the decline in global under-five mortality risk come after the neonatal period?"
+    ],
+    "why": [
+      "死亡风险的构成与改善来源不同。分时段核对能区分新生儿和较大儿童的变化。",
+      "The distribution of deaths can differ from the distribution of gains. Separating periods distinguishes changes for newborns and older children."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "binary",
+    "deadline": "2033-12-31",
+    "rule": [
+      "用全球男女合计同版每千活产风险，U为3.2.1，N为3.2.2。以2027值减2030值记降幅，须U降幅为正且U−N的降幅超过U降幅一半。差值均以活产为分母。",
+      "Use one World both-sex edition per 1,000 live births, with U from 3.2.1 and N from 3.2.2. Define declines as 2027 minus 2030. Require a positive decline in U and a decline in U−N exceeding half that in U. Retain live births as the denominator throughout."
+    ],
+    "source": [
+      "United Nations Statistics Division · SDG indicator metadata · Goal 3, 3.2.1 Under-five mortality rate and 3.2.2 Neonatal mortality rate",
+      "United Nations Statistics Division · SDG indicator metadata · Goal 3, 3.2.1 Under-five mortality rate and 3.2.2 Neonatal mortality rate"
+    ],
+    "links": [
+      "https://unstats.un.org/sdgs/metadata/?Goal=3"
+    ],
+    "references": [],
+    "parent": "H1K-0552",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01029",
+    "domain": 6,
+    "tag": [
+      "临床证据",
+      "Clinical evidence"
+    ],
+    "title": [
+      "全球出生时健康预期寿命的回升会覆盖世卫组织全部六个区域吗？",
+      "Will gains in healthy life expectancy at birth extend to all six WHO regions?"
+    ],
+    "why": [
+      "全球均值提高可以与部分区域停滞并存。固定区域并逐一比较可检验改善的广度。",
+      "A global average can rise while some regions stagnate. A fixed set of regions tests the breadth of improvement."
+    ],
+    "window": [
+      "2027—2032 年",
+      "2027–2032"
+    ],
+    "end": 2032,
+    "kind": "binary",
+    "deadline": "2035-12-31",
+    "rule": [
+      "用同版全球及六个世卫区域男女合计出生时健康预期寿命回溯点估计。全球及每一区域的2032年数值均须严格高于2019年。排除预测，区域变更且无法回算或缺值则未决。",
+      "Compare retrospective point estimates of both-sex healthy life expectancy at birth from one edition. World and each of the six WHO regions must be strictly above their 2019 levels in 2032. Exclude projections. Missing values or unbridgeable region changes leave it unresolved."
+    ],
+    "source": [
+      "World Health Organization · Global Health Observatory · Healthy life expectancy (HALE), at birth, both sexes, World and WHO regions",
+      "World Health Organization · Global Health Observatory · Healthy life expectancy (HALE), at birth, both sexes, World and WHO regions"
+    ],
+    "links": [
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-ghe-hale-healthy-life-expectancy"
+    ],
+    "references": [],
+    "parent": "H1K-0561",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01030",
+    "domain": 6,
+    "tag": [
+      "临床转化",
+      "Clinical adoption"
+    ],
+    "title": [
+      "美国2027年首次批准的新药中有多大比例在获批时就包含儿童适应人群？",
+      "What share of US novel drugs approved in 2027 will include children at initial approval?"
+    ],
+    "why": [
+      "首次上市时的儿童适用范围与之后的标签扩展不同。批准范围不能说明实际使用率。",
+      "Initial pediatric eligibility differs from later label expansions. Approved indications do not measure actual use."
+    ],
+    "window": [
+      "2027—2027 年",
+      "2027–2027"
+    ],
+    "end": 2027,
+    "kind": "numeric",
+    "deadline": "2030-12-31",
+    "rule": [
+      "按美国FDA药品评价与研究中心2027年Novel Drugs表去重品种。以首次批准标签明确允许至少一个未满18岁年龄段使用的品种数除全部品种数，报百分比。排除后续扩适应证，年龄不明或分母为零则未决。",
+      "Deduplicate products in the FDA CDER 2027 Novel Drugs table. Report the percentage of all listed products whose initial approved indication explicitly includes at least one age group under 18. Exclude later expansions. Unclear age eligibility or a zero denominator leaves it unresolved."
+    ],
+    "source": [
+      "US Food and Drug Administration · Novel Drug Approvals · CDER annual table, Approval Date and linked original prescribing information, Indications and Usage",
+      "US Food and Drug Administration · Novel Drug Approvals · CDER annual table, Approval Date and linked original prescribing information, Indications and Usage"
+    ],
+    "links": [
+      "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    ],
+    "references": [],
+    "parent": "H1K-0591",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01031",
+    "domain": 7,
+    "tag": [
+      "城市住房",
+      "Housing"
+    ],
+    "title": [
+      "欧盟住房拥挤率下降时，贫困风险家庭与其余家庭的差距会扩大吗？",
+      "Will overcrowding fall across the EU while the gap by poverty risk widens?"
+    ],
+    "why": [
+      "总体改善可能掩盖低收入居民的相对不利。这里以个人为单位，按家庭收入划分。",
+      "An overall improvement can mask a widening disadvantage. Measure people by their household income category."
+    ],
+    "window": [
+      "2027—2032 年",
+      "2027–2032"
+    ],
+    "end": 2032,
+    "kind": "binary",
+    "deadline": "2035-12-31",
+    "rule": [
+      "EU27_2020，EU-SILC，比较2032与2027年。要求全体居民拥挤率下降，且按本国等值可支配收入中位数60%划分的线下组减线上及等于组的拥挤率百分点差严格扩大。",
+      "Compare EU27_2020 in 2032 and 2027 in EU-SILC. Require a lower overall overcrowding rate and a larger signed gap in points, residents below 60% of national median equivalised disposable income minus those at or above it."
+    ],
+    "source": [
+      "Eurostat · Overcrowding rate by poverty status · tessi172, ilc_lvho05a",
+      "Eurostat · Overcrowding rate by poverty status · tessi172, ilc_lvho05a"
+    ],
+    "links": [
+      "https://ec.europa.eu/eurostat/web/income-and-living-conditions/overview",
+      "https://ec.europa.eu/eurostat/databrowser/view/tessi172/default/table"
+    ],
+    "references": [],
+    "parent": "H1K-0644",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01032",
+    "domain": 7,
+    "tag": [
+      "城市住房",
+      "Housing"
+    ],
+    "title": [
+      "美国通勤最久的十分之一人群占全部单程通勤时间的百分之几？",
+      "What share of US one-way commute minutes will accrue to the longest-traveling tenth of commuters?"
+    ],
+    "why": [
+      "少数人的超长通勤对总时间的影响会被平均数掩盖。记录上限可能压低集中度。",
+      "Average travel time hides how much of it falls on long commuters. Top coding can understate concentration."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "numeric",
+    "deadline": "2034-12-31",
+    "rule": [
+      "美国50州及特区，2031年ACS一年期，16岁及以上通勤者，按PWGTP加权，只留JWMNP有效正值。按时长降序取加权人数前10%，边界按比例分割。其加权分钟数除全部加权分钟数，报百分数。",
+      "Use 2031 one-year ACS commuters aged 16+ in the 50 states and DC with positive valid JWMNP. Sort by decreasing minutes and take the top 10% by PWGTP, splitting boundary weights proportionally. Report their share of all weighted minutes as a percentage."
+    ],
+    "source": [
+      "US Census Bureau · ACS PUMS Data Dictionary · JWMNP, PWGTP",
+      "US Census Bureau · ACS PUMS Data Dictionary · JWMNP, PWGTP"
+    ],
+    "links": [
+      "https://www.census.gov/programs-surveys/acs/microdata/documentation.html",
+      "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf#page=38"
+    ],
+    "references": [],
+    "parent": "H1K-0903",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01033",
+    "domain": 7,
+    "tag": [
+      "城市住房",
+      "Housing"
+    ],
+    "title": [
+      "在美国，长时间驾车通勤者会比短程通勤者更常拼车吗？",
+      "Will US carpooling be more prevalent among long commuters than short commuters?"
+    ],
+    "why": [
+      "拼车能分摊交通成本，也可能延长路线。比较同车人数只能识别出行差异。",
+      "Riders can share costs, yet pickups may lengthen routes. Occupancy measures travel patterns only."
+    ],
+    "window": [
+      "2027—2033 年",
+      "2027–2033"
+    ],
+    "end": 2033,
+    "kind": "binary",
+    "deadline": "2036-12-31",
+    "rule": [
+      "2033年ACS一年期，美国50州及特区16岁及以上汽车、卡车或厢式车通勤者，JWMNP和JWRIP有效，按PWGTP加权。单程至少60分钟者的同车至少两人比例严格高于不足30分钟者。不判费用节省。",
+      "Use 2033 one-year ACS car, truck or van commuters aged 16+ in the 50 states and DC, with valid JWMNP and JWRIP. Weight by PWGTP. Require the share riding with at least one other person to be higher for trips of 60+ minutes than for those under 30. No savings inference."
+    ],
+    "source": [
+      "US Census Bureau · ACS PUMS Data Dictionary · JWTRNS, JWMNP and vehicle occupancy JWRIP",
+      "US Census Bureau · ACS PUMS Data Dictionary · JWTRNS, JWMNP and vehicle occupancy JWRIP"
+    ],
+    "links": [
+      "https://www.census.gov/programs-surveys/acs/microdata/documentation.html",
+      "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf#page=38"
+    ],
+    "references": [],
+    "parent": "H1K-0907",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01034",
+    "domain": 8,
+    "tag": [
+      "再生能源",
+      "Renewable energy"
+    ],
+    "title": [
+      "美国新增电池会比留存机组提供更长的额定放电时长吗？",
+      "Will new US grid batteries have longer rated duration than surviving older units?"
+    ],
+    "why": [
+      "扩容可能只增加功率。分投运批次比较，可区分设备变化和退役带来的构成变化。",
+      "Power can grow without longer discharge. Separating cohorts helps distinguish equipment changes from retirements."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取EIA-860覆盖的美国电厂2028年末在运电池，按电厂和机组编号去重。首次投运于2028年组的额定兆瓦时之和除额定兆瓦之和，须严格高于此前投运组。分母须正且两组有完整额定值。",
+      "Use operating US batteries at end-2028 in EIA-860, unique by plant and generator. Divide total rated MWh by total rated MW within each cohort. Require a higher ratio for first operation in 2028 than for earlier starts. Both cohorts require positive denominators and complete ratings."
+    ],
+    "source": [
+      "US EIA · Form EIA-860 detailed data · 3_1 Generator and 3_4 Energy Storage, operable records, operating year and ratings",
+      "US EIA · Form EIA-860 detailed data · 3_1 Generator and 3_4 Energy Storage, operable records, operating year and ratings"
+    ],
+    "links": [
+      "https://www.eia.gov/electricity/data/eia860/"
+    ],
+    "references": [],
+    "parent": "H1K-0675",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01035",
+    "domain": 8,
+    "tag": [
+      "再生能源",
+      "Renewable energy"
+    ],
+    "title": [
+      "美国电池功率的州级集中度会变化多少？",
+      "By how much will concentration of US battery power across states change?"
+    ],
+    "why": [
+      "若新的装机中心取代旧中心，前两个州占比下降也可能伴随全国分布更加集中。",
+      "New hubs can replace old ones. A falling share in two states may coincide with greater concentration nationwide."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "numeric",
+    "deadline": "2032-12-31",
+    "rule": [
+      "取2026、2029年末EIA-860在运电池，按电厂与机组号去重。限定50州和华盛顿特区，按电厂州汇总额定兆瓦。各州区占比用0至1表示，平方求和乘一万，报2029减2026的有符号指数点。两年全国合计须正，缺州别或额定值未决。",
+      "For year-end 2026 and 2029 EIA-860 operating batteries, deduplicate by plant and generator. Sum rated MW by plant state across the 50 states and DC. Multiply the sum of squared fractional shares by 10,000. Report 2029 minus 2026 in signed index points. Require positive totals and complete state and rating fields."
+    ],
+    "source": [
+      "US EIA · Form EIA-860 detailed data · 2 Plant and 3_4 Energy Storage, plant state and operating battery MW",
+      "US EIA · Form EIA-860 detailed data · 2 Plant and 3_4 Energy Storage, plant state and operating battery MW"
+    ],
+    "links": [
+      "https://www.eia.gov/electricity/data/eia860/"
+    ],
+    "references": [],
+    "parent": "H1K-0678",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01036",
+    "domain": 8,
+    "tag": [
+      "水资源",
+      "Water"
+    ],
+    "title": [
+      "全球农村安全卫生服务扩大时，基本洗手条件会同步改善吗？",
+      "Will rural gains in safely managed sanitation be accompanied by better handwashing access worldwide?"
+    ],
+    "why": [
+      "排泄物处理与家中备有肥皂和水需要不同设施。两项覆盖同步上升也不能证明受益家庭相同。",
+      "Waste management and soap and water at home require different provisions. Aggregate increases cannot identify the same beneficiaries."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "binary",
+    "deadline": "2032-12-31",
+    "rule": [
+      "比较联合国全球农村人口同版估计，2029年相对2027年，6.2.1(a)安全管理卫生服务和6.2.1(b)有肥皂与水的洗手设施两项覆盖率均须严格上升。基础卫生服务不能代替安全管理口径，任一序列不可比则未决。",
+      "Use a single UN edition for the global rural population. From 2027 to 2029 require strict increases in both 6.2.1(a) safely managed sanitation and 6.2.1(b) handwashing facilities with soap and water. Do not substitute basic sanitation. Incomparable series leave the result open."
+    ],
+    "source": [
+      "UN Statistics Division · SDG Indicators Metadata Repository · Goal 6, indicator 6.2.1(a) and (b), global database rural disaggregation",
+      "UN Statistics Division · SDG Indicators Metadata Repository · Goal 6, indicator 6.2.1(a) and (b), global database rural disaggregation"
+    ],
+    "links": [
+      "https://unstats.un.org/sdgs/metadata/"
+    ],
+    "references": [],
+    "parent": "H1K-0719",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01037",
+    "domain": 9,
+    "tag": [
+      "天文观测",
+      "Astronomy"
+    ],
+    "title": [
+      "以非凌日方法发现的行星中，多少比例也具有凌日记录？",
+      "What fraction of planets discovered without transits will also have a confirmed transit?"
+    ],
+    "why": [
+      "发现方法与后续观测手段可能不同。新增凌日记录可以使部分天体适合进一步表征。",
+      "Discovery methods can differ from follow-up techniques. Transit detections may open additional ways to characterize a planet."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取判定截止前最新PSCompPars，按pl_name去重，限disc_year为2028、pl_controv_flag为0、discoverymethod有值且非Transit。报告其中tran_flag为1的百分比。分母为空或标识缺失则未决。",
+      "Use the latest PSCompPars by review, unique by pl_name. Require disc_year 2028, pl_controv_flag 0 and known discoverymethod other than Transit. Report the percentage with tran_flag 1. Empty denominators or missing transit flags leave it open."
+    ],
+    "source": [
+      "NASA Exoplanet Archive · Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions · PSCompPars, discoverymethod, disc_year, tran_flag",
+      "NASA Exoplanet Archive · Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions · PSCompPars, discoverymethod, disc_year, tran_flag"
+    ],
+    "links": [
+      "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+    ],
+    "references": [],
+    "parent": "H1K-0788",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01038",
+    "domain": 9,
+    "tag": [
+      "天文观测",
+      "Astronomy"
+    ],
+    "title": [
+      "半径不超过两个地球半径的系外行星，短周期组会更常获得质量测量吗？",
+      "Will short-period small exoplanets more often have measured masses than longer-period ones?"
+    ],
+    "why": [
+      "轨道周期会改变后续观测难度。分组差距可能来自选择效应，不能推断行星组成。",
+      "Orbital periods affect follow-up opportunities. Differences may reflect selection and cannot establish composition."
+    ],
+    "window": [
+      "2027—2029 年",
+      "2027–2029"
+    ],
+    "end": 2029,
+    "kind": "binary",
+    "deadline": "2032-12-31",
+    "rule": [
+      "按判定时PSCompPars的pl_name去重。取2029年新发现、无争议、半径实测大于0且不超过2地球半径、公转周期有正实测值的天体，排除上下限。以周期中位数分组，小于等于中位数组的实测质量占比须更高。质量须pl_bmassprov为Mass且有正非限值，排除推算。空组未决。",
+      "Deduplicate PSCompPars by pl_name at review. Select undisputed 2029 discoveries with measured radii above zero and at most two Earth radii and positive periods, excluding limits. Require a higher measured-mass fraction at or below the median period than above it. Count only positive non-limit masses with pl_bmassprov Mass, excluding estimates. Empty groups stay open."
+    ],
+    "source": [
+      "NASA Exoplanet Archive · Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions · PSCompPars, pl_rade, pl_orbper, pl_bmassprov, pl_bmasse and limit flags",
+      "NASA Exoplanet Archive · Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions · PSCompPars, pl_rade, pl_orbper, pl_bmassprov, pl_bmasse and limit flags"
+    ],
+    "links": [
+      "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+    ],
+    "references": [],
+    "parent": "H1K-0790",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01039",
+    "domain": 9,
+    "tag": [
+      "天文观测",
+      "Astronomy"
+    ],
+    "title": [
+      "木卫二冰壳底部的同一反射面会被两个雷达频段独立识别吗？",
+      "Will both radar bands independently identify the same basal reflector in Europa’s ice shell?"
+    ],
+    "why": [
+      "冰内杂波会干扰冰底识别。双频共址证据能检验局部解释，仍不足以给出全球平均冰厚。",
+      "Clutter can complicate basal detection. Coincident dual-band returns can test a local interpretation without determining mean global thickness."
+    ],
+    "window": [
+      "2027—2035 年",
+      "2027–2035"
+    ],
+    "end": 2035,
+    "kind": "binary",
+    "deadline": "2038-12-31",
+    "rule": [
+      "核对2027至2035年已完成飞掠。任务团队须将同一路段两频段各自检测的回波均归于冰壳底界，报告深度区间重叠并检验表面杂波。仅模拟不计。缺少可比双频覆盖或深度误差则未决。",
+      "Use completed flybys in 2027–35. Require team attribution of independently detected returns in both radar bands on the same track to the ice base, overlapping depth intervals and a surface clutter test. Exclude simulations. Missing dual-band coverage or depth uncertainty leaves it unresolved."
+    ],
+    "source": [
+      "NASA · 10 Things to Know About Europa Clipper’s Science Instruments · Section 3, ice-penetrating radar and mission flyby results",
+      "NASA · 10 Things to Know About Europa Clipper’s Science Instruments · Section 3, ice-penetrating radar and mission flyby results"
+    ],
+    "links": [
+      "https://science.nasa.gov/missions/europa-clipper/10-things-to-know-about-europa-clippers-science-instruments/"
+    ],
+    "references": [],
+    "parent": "H1K-0960",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01040",
+    "domain": 10,
+    "tag": [
+      "数字接入",
+      "Digital access"
+    ],
+    "title": [
+      "全球缺电人口中，最大的单一国家缺口将占多少？",
+      "What share of the global electricity access deficit will be in the most affected country?"
+    ],
+    "why": [
+      "全球总量的下降可能掩盖缺口在少数国家集中，影响普及供电的资源配置。",
+      "A falling global total can hide a concentrated deficit and change where electrification resources are needed."
+    ],
+    "window": [
+      "2027—2030 年",
+      "2027–2030"
+    ],
+    "end": 2030,
+    "kind": "numeric",
+    "deadline": "2033-12-31",
+    "rule": [
+      "取Tracking SDG 7同版2030年7.1.1缺电人口估计。所有国家中最大的缺电人数除世界缺电人数，报百分比。排除区域汇总，世界值须正，国家漏报可能影响最大值时未决。",
+      "Use one Tracking SDG 7 edition of 2030 indicator 7.1.1 estimates for people without electricity. Divide the largest national count by the positive world count and report a percentage. Exclude aggregates. Leave open if missing countries could alter the maximum."
+    ],
+    "source": [
+      "IEA, IRENA, UNSD, World Bank and WHO · Tracking SDG 7: The Energy Progress Report · Chapter 1 and SDG 7.1.1 Electrification Dataset",
+      "IEA, IRENA, UNSD, World Bank and WHO · Tracking SDG 7: The Energy Progress Report · Chapter 1 and SDG 7.1.1 Electrification Dataset"
+    ],
+    "links": [
+      "https://trackingsdg7.esmap.org/downloads"
+    ],
+    "references": [],
+    "parent": "H1K-0938",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01041",
+    "domain": 10,
+    "tag": [
+      "数字接入",
+      "Digital access"
+    ],
+    "title": [
+      "农村清洁炊事普及的速度会追上农村通电的速度吗？",
+      "Will rural clean cooking access expand at least as fast as rural electrification?"
+    ],
+    "why": [
+      "电力接入不会自动带来清洁炊事。燃料成本、炉具和供电稳定性均会影响家庭采用。",
+      "Electricity access alone need not change cooking. Fuel prices, appliances and reliability may affect adoption."
+    ],
+    "window": [
+      "2027—2031 年",
+      "2027–2031"
+    ],
+    "end": 2031,
+    "kind": "binary",
+    "deadline": "2034-12-31",
+    "rule": [
+      "取全球农村同版估计。2031年相对2027年，7.1.2主要使用清洁燃料和技术炊事的人口占比增量须为正且不小于7.1.1通电人口占比增量，均按百分点。农村定义不一致则未决。",
+      "Use matched world rural estimates for 2027 and 2031. Require a positive percentage-point increase in 7.1.2 primary reliance on clean cooking fuels and technologies at least as large as that for 7.1.1 electricity access. Inconsistent rural definitions leave it open."
+    ],
+    "source": [
+      "IEA, IRENA, UNSD, World Bank and WHO · Tracking SDG 7: The Energy Progress Report · Chapters 1 and 2, rural series for 7.1.1 and 7.1.2",
+      "IEA, IRENA, UNSD, World Bank and WHO · Tracking SDG 7: The Energy Progress Report · Chapters 1 and 2, rural series for 7.1.1 and 7.1.2"
+    ],
+    "links": [
+      "https://trackingsdg7.esmap.org/downloads"
+    ],
+    "references": [],
+    "parent": "H1K-0940",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01042",
+    "domain": 10,
+    "tag": [
+      "数字接入",
+      "Digital access"
+    ],
+    "title": [
+      "固定宽带的可负担性会在典型经济体改善时也惠及高负担经济体吗？",
+      "Will fixed broadband affordability improve both at the median and in the high-burden tail?"
+    ],
+    "why": [
+      "中位资费下降可能伴随分布上端负担加重。经济体均值无法反映家庭内部差异。",
+      "Median prices can fall while high burdens rise. Economy-level averages conceal household differences."
+    ],
+    "window": [
+      "2027—2032 年",
+      "2027–2032"
+    ],
+    "end": 2032,
+    "kind": "binary",
+    "deadline": "2035-12-31",
+    "rule": [
+      "限ITU在2027和2032年均报告同口径入门固定宽带月费占月人均国民总收入百分比的经济体，等权排序，排除汇总。2032年中位数和第90百分位均须低于2027年。后者取升序第⌈0.9N⌉个，少于10个经济体或篮子不一致则未决。",
+      "Use economies with comparable ITU entry-level fixed broadband monthly prices as percentages of monthly GNI per capita in both 2027 and 2032. Weight equally and exclude aggregates. Require both median and 90th percentile to fall. Use ascending rank ceil(0.9N) for the latter. Require matched baskets and at least ten economies."
+    ],
+    "source": [
+      "ITU · Measuring digital development: Facts and Figures 2025 · Affordability, ICT prices, fixed broadband basket by economy",
+      "ITU · Measuring digital development: Facts and Figures 2025 · Affordability, ICT prices, fixed broadband basket by economy"
+    ],
+    "links": [
+      "https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/"
+    ],
+    "references": [],
+    "parent": "H1K-0998",
+    "featured": false,
+    "version": "0.2",
+    "date": "2026-12-30"
   }
 ]

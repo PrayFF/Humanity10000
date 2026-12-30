@@ -101,6 +101,7 @@ def home():
     <figure><img src="world.svg" alt="" width="560" height="466"><figcaption>FIG. 01 &nbsp; / &nbsp; {t('地球 · 研究视野','EARTH · RESEARCH HORIZON')} &nbsp; 2027—2036</figcaption></figure></section>
     <section class="tiers">{tiers}</section>
     <p class="note">{t('各层包含前一层。核心题已登记，扩展题为公开研究稿，供讨论及复核。','Each collection includes the previous one. Core questions are registered. Extensions are public drafts for review.')}</p>
+    <div class="actions releases">{btn('browse/?tier=1000&added=1','仅看系统新增题','Systems additions','plain')}{btn('browse/?tier=10000&added=1','仅看细分新增题','Detailed additions','plain')}{btn(repo+'/blob/main/REVIEW.md','查看发布审核','Release review','plain')}</div>
     <section class="block"><div class="line"><h2>{t('重点问题','Selected questions')}</h2>{btn('browse/?featured=1','全部重点','All featured','plain')}</div>{picks}</section>
     <section class="block" id="fields"><h2>{t('十大研究领域','Ten fields of research')}</h2><div class="fields">{fields}</div></section>
     <section class="block split"><article id="method">{label('研究方法','Method')}<h2>{t('如何判断结果？','What counts as an answer?')}</h2>
@@ -115,7 +116,7 @@ def browse():
     page('browse/','Question index · 题库','Find questions by topic, language, time horizon or research field.',f'''
     <section class="inside">{label('开放索引','Open index')}<h1>{t('探索题库','Explore questions')}</h1>
     <form id="search"><label>{t('搜索中英文题目、编号或主题','Search by title, ID or topic in English or Chinese')}<input type="search" name="q" maxlength="90" autocomplete="off"></label>
-    <div class="filters">{controls}</div><div class="line"><label><input name="featured" type="checkbox" value="1"> {t('仅看重点问题','Featured only')}</label><button type="reset">{t('重置筛选','Reset filters')}</button></div></form>
+    <div class="filters">{controls}</div><div class="line"><label id="scope" hidden><input name="added" type="checkbox" value="1"> {t('仅显示本层新增','Only additions to this collection')}</label><label><input name="featured" type="checkbox" value="1"> {t('仅看重点问题','Featured only')}</label><button type="reset">{t('重置筛选','Reset filters')}</button></div></form>
     <p id="count" role="status"></p><div id="results"></div><nav id="pages" aria-label="Pages / 分页"></nav>
     <noscript><a href="../sitemap.xml">Question URLs / 题目链接</a></noscript></section>''')
 
@@ -126,8 +127,15 @@ def detail(q):
     if not refs:
         refs='<li>'+t('C · 仅列待核实的判定来源，暂无独立背景文献。','C · Source proposed for verification. No separate background reference yet.')+'</li>'
     parent=look.get(q['parent'])
-    related=[r for r in topics[q['tag'][0]] if r!=q and r!=parent and r not in children[k]]
-    if not related: related=[r for r in questions if r['domain']==q['domain'] and r!=q and r!=parent and r not in children[k]]
+    omitted={k,q['parent'],*(r['id'] for r in children[k])}
+    # Show siblings where available. Stop as soon as the four links are filled.
+    related=[]
+    for pool in (children.get(q['parent'],[]), topics[q['tag'][0]], questions):
+        for r in pool:
+            if len(related)==4: break
+            if r['id'] in omitted or (pool is questions and r['domain']!=q['domain']): continue
+            related.append(r)
+            omitted.add(r['id'])
     def group(title,records):
         return '<h3>'+t(*title)+'</h3>'+''.join(row(r,'../../') for r in records) if records else ''
     family=group(('上级问题','Parent question'),[parent] if parent else [])+group(('下级问题','Child questions'),children[k])+group(('相关问题','Related questions'),related[:4])

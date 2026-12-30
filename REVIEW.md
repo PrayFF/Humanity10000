@@ -48,3 +48,9 @@ The extension uses 112 distinct primary lookup URLs for groups of questions. The
 12 child questions bring the total to 1,012. The pilot tests demographic momentum, age-adjusted resident composition and payment behavior. It adds seven binary, three numeric and two qualitative questions. All have a parent, public source and review date. No exact duplicate titles or tests in either language. The closest matches include population growth versus new electricity connections in sub-Saharan Africa, and age-specific composition versus overall share in Singapore. They measure different outcomes. The payment lower bound is a mathematical bound on overlap, not a cross-tabulated survey result.
 
 12 道细分题指向三个重点系统题。全库共 775 道二元、128 道数值、108 道定性和 1 道多分类。细分题中区域人口增量与新增通电人口、年龄层差异与全体居民占比各为不同结果，相关题目不能当作独立证据。涉及德国现金的边际比例不能还原个人选择。判定前仍需复查资料、抽样框与版本。尚有 8,988 道细分题待建设。
+
+## Detail batch v0.2 · 2026-12-30
+
+This batch adds three questions per field, 30 in total. The catalog now contains 1,042 questions (797 binary, 136 numeric, 108 qualitative and one categorical). There are 8,958 places left in the detailed collection. The additions filter isolates each expansion. Four core discussions are open. The earlier counts above describe their individual releases.
+
+本批 30 题按领域各 3 题，合计 42 道细分研究稿。可在题库选择“仅显示本层新增”。早期批次数量为版本快照。新增题均列原机构及主判定入口，未来统计和独立背景资料仍需核查。注意欧盟小企业总体采用率与成员国间离散度、公转周期组别差异与总体质量测量覆盖、副学士薪酬位置与本科学历溢价有不同的判定对象。所有问题的中英文归一标题和判据分别无精确重复。
