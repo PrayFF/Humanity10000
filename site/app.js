@@ -57,24 +57,19 @@ async function browse(){
     let seq=++serial, page=Math.max(1,parseInt(qp.get('page'))||1);
     const query=words(form.elements.q.value), limit=Number(qp.get('tier'))||10000;
     let hits=rows.map((_,i)=>i).filter(i=>i<limit&&['domain','tag','end','kind','featured'].every((key,x)=>!qp.get(key)||String(rows[i][x])===qp.get(key)));
-    let grams=new Set();
-    for(let w of query){
-      const n=Math.min(3,w.length);
-      for(let k=0;k<=w.length-n;k++)grams.add(w.slice(k,k+n))
-    }
-    const postings=await Promise.all([...grams].map(async g=>{
+    async function posting(g){
       const b=[...g].reduce((n,c)=>n+c.codePointAt(0),0)%256;
-      return new Set((await load('s'+b))[g]||[]);
-    }));
-    for(const set of postings)hits=hits.filter(i=>set.has(i));
-    const item=async i=>(await load('p'+Math.floor(i/24)))[i%24];
-    if(query.some(w=>w.length>3)){
-      const match=await Promise.all(hits.map(async i=>{
-        const r=rows[i],tokens=words([...(await item(i)),...domains[r[0]-1],...tags[r[1]]].join(' '));
-        return query.every(w=>tokens.some(x=>x.includes(w)))
-      }));
-      hits=hits.filter((_,i)=>match[i]);
+      const data=await load('s'+b);
+      return Object.hasOwn(data,g)?data[g]:[];
     }
+    async function matches(w){
+      if(w.length<3)return new Set(await posting(w));
+      const offsets=await Promise.all(Array.from({length:w.length-2},(_,k)=>posting(w.slice(k,k+3))));
+      const sets=offsets.slice(1).map(arr=>new Set(arr));
+      return new Set(offsets[0].filter(pos=>sets.every((set,k)=>set.has(pos+k+1))).map(pos=>Math.floor(pos/4096)));
+    }
+    for(const set of await Promise.all(query.map(matches)))hits=hits.filter(i=>set.has(i));
+    const item=async i=>(await load('p'+Math.floor(i/24)))[i%24];
     const n=Math.max(1,Math.ceil(hits.length/12));page=Math.min(page,n);
     let display=await Promise.all(hits.slice(12*(page-1),12*page).map(async i=>{
       const data=await item(i),r=rows[i],a=node('a','','row');

@@ -47,7 +47,7 @@ figcaption{font-size:11px;letter-spacing:.1em}
 .tiers{grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:28px 0}
 .tier{padding:0 10%;border-right:1px solid var(--line)}
 .tier:first-child{padding-left:0}.tier:last-child{padding-right:0;border:0}
-.tier strong{font-size:clamp(27px,2.6vw,37px);display:block;margin:14px 0 6px}
+.tiers+.note,.draft{font-size:14px;margin:14px 0;color:var(--muted)}.draft{color:#874323}.tier strong{font-size:clamp(27px,2.6vw,37px);display:block;margin:14px 0 6px}
 .tier p{font-size:14px}.tier .arrow{float:right}
 .meter{height:3px;background:#dfe5ed;margin-top:14px}.meter i{display:block;height:100%;background:var(--blue)}
 .block{margin:78px 0;scroll-margin-top:25px}

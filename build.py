@@ -40,7 +40,9 @@ for i,q in enumerate(questions):
         assert set(r)==set('title url publisher date locator grade'.split()) and r['grade'] in 'ABC'
     for link in q['links']+[r['url'] for r in q['references']]:
         u=urlsplit(link)
-        assert u.scheme=='https' and u.hostname and not u.username and not u.query and not re.search(r'[\s<>"]',link),link
+        assert u.scheme=='https' and u.hostname and not u.username and (not u.query or
+           (u.hostname=='unstats.un.org' and u.path.rstrip('/')=='/sdgs/metadata' and re.fullmatch('Goal=(1|3|4|11|16)',u.query)) or
+           link in ('https://www.ilo.org/gimi/WSPDB.action?id=32','https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=Documentation')) and not re.search(r'[\s<>"]',link),link
     if tier:
         assert q['parent'] in look and q['parent'].startswith(('','H100-','H1K-')[tier])
         children[q['parent']].append(q)
@@ -52,7 +54,7 @@ assert all(k in look and type(v)==int and v>0 for k,v in threads.items())
 def put(path, body):
     file=docs/path
     file.parent.mkdir(exist_ok=True, parents=True)
-    file.write_text(body,encoding='utf8',newline='\n')
+    file.write_text(body.replace('    \n','\n') if str(path).endswith('.html') else body,encoding='utf8',newline='\n')
 def compact(path,obj):
     put(path,json.dumps(obj,ensure_ascii=False,separators=(',',':')))
 for a in ('app.js','style.css','world.svg','symbol.svg'):
@@ -98,6 +100,7 @@ def home():
     <div class="actions">{btn('browse/','探索题库','Explore questions')}{btn('#join','如何参与','How to participate','plain')}</div></div>
     <figure><img src="world.svg" alt="" width="560" height="466"><figcaption>FIG. 01 &nbsp; / &nbsp; {t('地球 · 研究视野','EARTH · RESEARCH HORIZON')} &nbsp; 2027—2036</figcaption></figure></section>
     <section class="tiers">{tiers}</section>
+    <p class="note">{t('各层包含前一层。核心题已登记，扩展题为公开研究稿，供讨论及复核。','Each collection includes the previous one. Core questions are registered. Extensions are public drafts for review.')}</p>
     <section class="block"><div class="line"><h2>{t('重点问题','Selected questions')}</h2>{btn('browse/?featured=1','全部重点','All featured','plain')}</div>{picks}</section>
     <section class="block" id="fields"><h2>{t('十大研究领域','Ten fields of research')}</h2><div class="fields">{fields}</div></section>
     <section class="block split"><article id="method">{label('研究方法','Method')}<h2>{t('如何判断结果？','What counts as an answer?')}</h2>
@@ -128,11 +131,13 @@ def detail(q):
     def group(title,records):
         return '<h3>'+t(*title)+'</h3>'+''.join(row(r,'../../') for r in records) if records else ''
     family=group(('上级问题','Parent question'),[parent] if parent else [])+group(('下级问题','Child questions'),children[k])+group(('相关问题','Related questions'),related[:4])
+    topic=['D01-AI','D02-Work','D03-World','D04-Education','D05-History','D06-Health','D07-Population','D08-Energy','D09-Space','D10-Civilization','Methods'][q['domain']-1]
     discuss=f'{talk}/{threads[k]}' if k in threads else f'{talk}?discussions_q={k}'
     about=(('公开首版','First public edition') if q['version']=='1.0' else ('扩展研究稿 · 待进一步核验','Research draft · pending verification'))
     page(f'q/{k}/',k+' · '+q['title'][1],q['title'][0]+' · '+q['why'][1],f'''
     <section class="inside"><a class="plain" href="../../browse/?domain={q['domain']}">← {t(*domains[q['domain']-1])}</a>
     <div class="headline">{label(k+'  /  '+q['tag'][0],k+'  /  '+q['tag'][1])}
+    {('<div class="draft">'+t('扩展研究稿 · 判定来源待复核','Research draft · source review pending')+'</div>') if q['parent'] else ''}
     <h1>{t(*q['title'])}</h1><div class="translation"><span lang="en">{e(q['title'][0])}</span><span lang="zh-CN">{e(q['title'][1])}</span></div></div>
     <div class="layout"><article>
     <h2>{t('研究背景','Why it matters')}</h2><p>{t(*q['why'])}</p>
@@ -147,6 +152,7 @@ def detail(q):
     {btn(discuss,'进入本题讨论' if k in threads else '查找本题讨论','Open discussion' if k in threads else 'Find discussion')}
     <p class="note">{t('请先独立思考。没有帖子时，可用编号新建话题。公开投稿与盲测分开。','Form your view first. If no thread exists, start one using this ID. Public posts are separate from blind research.')}</p>
     {btn(talk+'/new?category=general&title=%5B'+k+'%5D%20','新建讨论','Start a discussion','plain')}
+    <br>{btn(talk+'?discussions_q=label%3A'+topic,'浏览领域讨论','Browse field discussions','plain')}
     <details><summary>{t('投稿模板','Submission template')}</summary><pre>{k}
 {t('日期和时区','Date & zone')}
 {t('概率或估计值与单位（定性可略）','Probability or estimate and unit if applicable')}
@@ -162,11 +168,19 @@ def index():
         metadata.append([q['domain'],tags.index(q['tag']),q['end'],q['kind'],int(q['featured'])])
         s=' '.join([q['id'],*q['title'],*q['tag'],*domains[q['domain']-1]])
         words=re.findall('[a-z0-9]+|[一-鿿]+',unicodedata.normalize('NFKC',s).lower())
-        keys={w[j:j+n] for w in words for j in range(len(w)) for n in range(1,min(3,len(w)-j)+1)}
-        for key in keys: buckets[sum(map(ord,key))%256][key].append(i)
+        # Offset postings allow exact long-term matches without fetching result pages.
+        full=' '.join(words)
+        assert len(full)<4096
+        for n in (1,2):
+            for key in {full[k:k+n] for k in range(len(full)-n+1) if ' ' not in full[k:k+n]}:
+                buckets[sum(map(ord,key))%256][key].append(i)
+        for k in range(len(full)-2):
+            key=full[k:k+3]
+            if ' ' not in key:
+                buckets[sum(map(ord,key))%256][key].append(i*4096+k)
     compact('index/meta.json',dict(domains=domains,tags=tags,kinds=kinds,rows=metadata))
     for key in range(256):
-        if key in buckets: compact(f'index/s{key}.json',buckets[key])
+        compact(f'index/s{key}.json',buckets[key])
     for i in range(0,len(questions),24):
         compact(f'index/p{i//24}.json',[[q['id'],*q['title']] for q in questions[i:i+24]])
     # Link pages directly for crawlers and readers without JavaScript.

@@ -12,3 +12,33 @@
 - 本站仅含原创题目、判定说明、书目和出处、原创程序及示意图。不含实验作答或私有历史。无第三方脚本、外部字体、访客跟踪或提交后端。第三方材料仅作链接和定位。代码和内容许可分别待确认。
 - The checker validates allowed paths, common credential patterns, local links, language fields, unique IDs, search pages and sitemap coverage. It does not establish future availability, completeness of public records or semantic equivalence of every translation. See the protocol for missing evidence.
 - 本地浏览器测试覆盖双语、手机布局、火星检索、分页、多条件筛选、清空与复制链接。自动检查不能替代逐项领域复核。未对全部外部网页作可用性保证。
+
+## Systems v0.9 · 2026-12-30
+
+The 900 new research drafts complete a nested index of 1,000 questions. Each core question has at least one child. The first three extensions examine world population, Singapore’s resident composition and the functions of money in Germany. The study design separates changes in population shares from claims about resource allocation. It separates payment instruments from money itself.
+
+千题合计 768 道二元、125 道数值、106 道定性、1 道多分类。三个优先方向见 [0101](https://prayff.github.io/Humanity10000/q/H1K-0101/)、[0102](https://prayff.github.io/Humanity10000/q/H1K-0102/)、[0103](https://prayff.github.io/Humanity10000/q/H1K-0103/)。以新加坡全体居民作为本地口径，不同国家的族群类别不合并。德国支付调查缺少非货币交换的完整分母，因此保留定性研究。
+
+### Duplicate review
+
+Both languages have unique normalized titles and tests. We screened all 499,500 pairs using Dice similarity of Chinese title bigrams, English title word sets without common function words and Chinese test bigrams. A value of at least 0.60 on any measure flagged nine pairs. A separate reading caught two collisions before release that a string test alone could miss. The replacement questions examine food preparation versus housework and pension coverage growth.
+
+近似题对复核如下。共同数据源和同一技术任务的子题需要按组分析。
+
+|IDs|区分 / Distinct outcomes|
+|---|---|
+|0560 / 0581|不同死因的性别差距 · Different causes of death|
+|0481 / 0485|独立与勤奋、想象与服从 · Different value contrasts|
+|0160 / 0301|数据约束与融资障碍 · Data vs finance|
+|0404 / 0560|幼儿发展与死亡 · Development vs mortality|
+|0262 / 0299|劳动份额与保障覆盖 · Labor share vs protection|
+|0889 / 0891|单人乘车与异常停驶 · Occupancy vs stoppages|
+|0185 / 0190|青年用途与家庭构成 · Youth use vs household mix|
+|0131 / 0192|重要模型与论文 · Models vs articles|
+|0183 / 0645|AI 使用与住房支出 · AI adoption vs housing costs|
+
+### Evidence limits
+
+The extension uses 112 distinct primary lookup URLs for groups of questions. These are source locators, not 112 independent confirmations. Twelve extensions include an explicit background citation. Other extensions remain at lead grade C with a proposed resolution source. Some series may be discontinued, revised or unavailable at the required level of detail. Cross-check vintage, exact field, interpretation and denominator before preregistration. The review covers editorial structure, overlap, attribution and release safety. It does not certify data availability or authorize reuse of third-party materials.
+
+扩展题覆盖 2027 至 2036 年，共用同源资料的题目按关联事件分析。原始机构入口、作者自拟判据与实际结局应分开。自动筛查不能排除全部语义重复。除非另有约定，观察期始于 2027 年初，判定截止为终年后第三年末，历史基线可早于观察期。未指定未来出版日的入口视为滚动更新。
