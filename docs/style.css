@@ -82,10 +82,23 @@ pre{font:inherit;white-space:pre-wrap}
 form{background:#eaf0f8;padding:24px;margin:32px 0}form .line{margin:18px 0 0;flex-wrap:wrap}.releases{margin-top:14px}.releases .plain{font-size:14px;color:var(--blue)}
 input,select{accent-color:var(--blue);font:inherit;color:inherit}
 input[type=search],select{width:100%;display:block;border:1px solid #95a7bd;background:white;padding:12px;border-radius:3px;margin-top:6px}
-.filters{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:16px}
+.filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:16px}
 .filters label{min-width:0}label{font-size:15px}
 #count{margin:24px 0;font-size:16px;scroll-margin:20px}
 #pages{margin:32px auto;justify-content:center}#pages button:disabled{color:var(--muted);cursor:default;text-decoration:none}
+.pilots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px}
+.pilot{display:flex;flex-direction:column;padding:26px;background:#edf2f8;border-top:2px solid var(--blue)}
+.pilot small,.pilot .plain,.review-note .plain,.review-label{color:var(--blue)}
+.pilot h3{font-size:21px;margin:10px 0 22px;font-weight:550;line-height:1.45}
+.pilot .actions{margin-top:auto}
+.intro{max-width:780px}.fields,.audit-tiers,.block p+.row{margin-top:28px}
+.audit-tiers strong{color:var(--blue)}
+.review-note{background:#edf2f8;border-left:3px solid var(--blue);padding:22px;margin-top:28px;overflow-wrap:anywhere}
+.review-note h3{margin:10px 0 3px}.review-note p{font-size:16px}.review-note .plain{margin-top:14px}
+.review-label{display:block;font-size:13px}
+.refs,.inside h1,.pilot,.translation,.row strong{overflow-wrap:anywhere}
+#submit ol{padding-left:20px;line-height:1.9}
+@media(min-width:951px) and (max-width:1200px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:950px){.wrap{width:92%}.hero{grid-template-columns:59% 41%}.hero h1{font-size:5.9vw}.row{grid-template-columns:92px 1fr 100px 40px 20px;gap:14px}.nav{font-size:14px}.nav nav{gap:16px}.actions{gap:17px}.filters{grid-template-columns:repeat(3,1fr)}.tier{padding:0 6%}.brand{font-size:16px}}
 @media(max-width:760px){
 .wrap{width:89%}.nav{flex-wrap:wrap;padding:14px 0;gap:12px}.nav nav{order:3;width:100%;justify-content:space-between;gap:5px;font-size:13px}.brand img{width:29px;height:29px}

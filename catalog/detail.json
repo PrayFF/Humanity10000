@@ -1749,5 +1749,1631 @@
     "featured": false,
     "version": "0.2",
     "date": "2026-12-30"
+  },
+  {
+    "id": "H10K-01043",
+    "domain": 1,
+    "tag": [
+      "通用智能",
+      "General intelligence"
+    ],
+    "title": [
+      "文本偏好榜的第一名会与所有对手拉开清晰差距吗？",
+      "Will the Text Arena leader’s score interval clear every rival’s?"
+    ],
+    "why": [
+      "点估计最高的模型未必能与对手清晰区分。区间分离仅衡量榜单显示的差距，不等同于成对显著性检验。",
+      "A point leader may be hard to distinguish from rivals. Interval separation describes the display without testing pairwise significance."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年末次公开全球Text Arena文本总榜，不筛许可。最高分须唯一，且其官方分数区间下限严格高于其余所有模型上限。并列判否，少于两项或缺同置信水平区间则未决。",
+      "Use the final public global Text Arena Overall board of 2028 without license filters. Require a unique score leader whose official lower score bound exceeds every rival’s upper bound. A tie fails. Fewer than two entries or missing intervals at a common confidence level leave it open."
+    ],
+    "source": [
+      "Arena · Text Arena: LLM Rankings & AI Model Benchmarks · Overall, Score and Confidence Intervals on Arena Score",
+      "Arena · Text Arena: LLM Rankings & AI Model Benchmarks · Overall, Score and Confidence Intervals on Arena Score"
+    ],
+    "links": [
+      "https://arena.ai/leaderboard/chat/text"
+    ],
+    "references": [
+      {
+        "title": "Text Arena: LLM Rankings & AI Model Benchmarks",
+        "publisher": "Arena",
+        "date": "2026-12-28",
+        "grade": "A",
+        "locator": "Overall, Score and Confidence Intervals on Arena Score",
+        "url": "https://arena.ai/leaderboard/chat/text"
+      }
+    ],
+    "parent": "H1K-0121",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01044",
+    "domain": 1,
+    "tag": [
+      "通用智能",
+      "General intelligence"
+    ],
+    "title": [
+      "同一模型在专用代理与统一命令行环境下的修复率相差多少？",
+      "How far apart will the same models score with custom agents and a common shell setup?"
+    ],
+    "why": [
+      "代理工具与编排可能提高修复率。取每种环境的最佳记录会偏向尝试次数多的系统，差值不构成工具的因果效应。",
+      "Tooling and orchestration may improve repair. Taking the best entry in each setting favors frequent entrants, so the gap is not a causal effect."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "2028年末次全球SWE-bench Verified原500题，匹配同时有非mini代理和当期最新官方mini-SWE-agent版本的同一基础模型版本。逐模型取两组最高解决率之差，非mini减mini，报等权中位百分点。无配对则未决。",
+      "On the final global SWE-bench Verified board of 2028, match exact base-model versions evaluated on the original 500 tasks with both a non-mini agent and the latest official mini-SWE-agent release used on the board. Subtract each model’s best mini rate from its best non-mini rate. Report the unweighted median difference in percentage points. No pairs leaves it open."
+    ],
+    "source": [
+      "SWE-bench · SWE-bench Verified · Bash Only: Comparing Language Models, Agent and release fields",
+      "SWE-bench · SWE-bench Verified · Bash Only: Comparing Language Models, Agent and release fields"
+    ],
+    "links": [
+      "https://www.swebench.com/verified"
+    ],
+    "references": [
+      {
+        "title": "SWE-bench Verified",
+        "publisher": "SWE-bench",
+        "date": "2024-08",
+        "grade": "A",
+        "locator": "Overview, dataset size and leaderboard system types",
+        "url": "https://www.swebench.com/verified"
+      }
+    ],
+    "parent": "H1K-0124",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01045",
+    "domain": 1,
+    "tag": [
+      "分配",
+      "Distribution"
+    ],
+    "title": [
+      "中国AI论文与授权专利的全球份额会向相反方向变化吗？",
+      "Will China’s world shares of AI publications and granted AI patents move in opposite directions?"
+    ],
+    "why": [
+      "论文发表和专利授权的滞后不同，某一项全球份额上升不能直接推断另一项同步增长。",
+      "Publication and grant lags differ. An increase in one world share does not establish growth in the other."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "用同版AI Index底表，分别取中国在全球计算机科学领域AI论文和全球AI授权专利中的份额。2028减2027的两个百分点变化乘积严格小于零为是。统计年、地域归属或分母不可比则未决。",
+      "From one AI Index edition take China’s shares of worldwide AI publications in computer science and worldwide granted AI patents. Multiply the two percentage-point changes from 2027 to 2028. Require a negative product. Inconsistent reference years, geographic attribution or denominators leave it open."
+    ],
+    "source": [
+      "Stanford HAI · Artificial Intelligence Index Report 2025 · Chapter 1, geographic shares on chapter pp. 11 and 21 and later editions",
+      "Stanford HAI · Artificial Intelligence Index Report 2025 · Chapter 1, geographic shares on chapter pp. 11 and 21 and later editions"
+    ],
+    "links": [
+      "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf"
+    ],
+    "references": [
+      {
+        "title": "Artificial Intelligence Index Report 2025",
+        "publisher": "Stanford HAI",
+        "date": "2025",
+        "grade": "B",
+        "locator": "Chapter 1 PDF, pp. 11 and 21, AI publications in CS and granted AI patents by selected areas",
+        "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf"
+      }
+    ],
+    "parent": "H1K-0136",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01046",
+    "domain": 1,
+    "tag": [
+      "分配",
+      "Distribution"
+    ],
+    "title": [
+      "同一推理系统从批处理转为在线服务时能保留多少吞吐量？",
+      "How much batch throughput will typical systems retain in online service?"
+    ],
+    "why": [
+      "延迟限制会影响可持续吞吐量。比较同一配置能减少硬件差异，参赛系统仍可能偏向高性能设备。",
+      "Latency limits affect sustainable throughput. Matching configurations reduces hardware differences, though benchmark entrants may favor high-end systems."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028末轮全球MLPerf数据中心Closed、Available、标准精度。按参赛系统数最多的生成语言负载，同数按名称升序。按提交者、系统、平台、负载和框架版本匹配场景行。剔除推算值及配对不唯一者，取同单位Server除以正的Offline吞吐乘100，报配对中位百分数，无配对未决。",
+      "Use the last 2028 global MLPerf datacenter round, Closed, Available, standard accuracy. Choose the generative language workload with most submitted systems, breaking ties alphabetically. Pair scenario rows by submitter, system, platform, workload and framework version. Exclude derived values and ambiguous matches. Divide Server by positive Offline throughput in matching units and multiply by 100. Report the median percent across complete pairs. No pairs leaves it open."
+    ],
+    "source": [
+      "MLCommons · Benchmark MLPerf Inference: Datacenter · Closed division results and summary.csv, Scenario, Result, Units",
+      "MLCommons · Benchmark MLPerf Inference: Datacenter · Closed division results and summary.csv, Scenario, Result, Units"
+    ],
+    "links": [
+      "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "https://github.com/mlcommons/inference_results_v6.1/blob/main/summary.csv"
+    ],
+    "references": [
+      {
+        "title": "Benchmark MLPerf Inference: Datacenter",
+        "publisher": "MLCommons",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "V6.1, Closed division, Available systems, Submitter, Software, Accelerator and Count",
+        "url": "https://mlcommons.org/benchmarks/inference-datacenter/"
+      },
+      {
+        "title": "inference_results_v6.1/summary.csv",
+        "publisher": "MLCommons",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "Division, Availability, MlperfModel, Scenario, Result, Units, accelerator_model_name, total_accelerators and framework",
+        "url": "https://github.com/mlcommons/inference_results_v6.1/blob/main/summary.csv"
+      }
+    ],
+    "parent": "H1K-0141",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01047",
+    "domain": 1,
+    "tag": [
+      "内容生态",
+      "Media"
+    ],
+    "title": [
+      "欧盟使用AI的企业增加时，语言生成技术在采用者中的普及程度会下降吗？",
+      "Will language generation lose ground among AI users while EU enterprise AI adoption rises?"
+    ],
+    "why": [
+      "全体企业的技术采用率和采用者内部的工具组合可能背离。合并类别反映多种输出形式。",
+      "Overall adoption and the tool mix among adopters can diverge. The combined category covers several output formats."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "比较2027与2028年EU27_2020调查范围内NACE 2.1的C至K、M至O及95.1行业雇员和自雇者合计至少10人的企业。使用任一AI的比例须上升，且生成书面或口语语言或代码的比例除以任一AI比例须下降。两期分母须正，合并项或总体改变则未决。",
+      "Compare 2027 and 2028 for surveyed EU27_2020 enterprises in NACE Rev. 2.1 sections C–K, M–O and group 95.1 with at least ten employees and self-employed persons combined. Require higher adoption of any AI and a lower ratio of the combined written or spoken language or code generation rate to the any-AI rate. Both denominators must be positive. A changed category or population leaves it open."
+    ],
+    "source": [
+      "Eurostat · 1 in 3 EU businesses used AI in 2026 · Methodological notes, isoc_e_aits, all AI and language or code generation",
+      "Eurostat · 1 in 3 EU businesses used AI in 2026 · Methodological notes, isoc_e_aits, all AI and language or code generation"
+    ],
+    "links": [
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2",
+      "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+    ],
+    "references": [
+      {
+        "title": "1 in 3 EU businesses used AI in 2026",
+        "publisher": "Eurostat",
+        "date": "2026-12-15",
+        "grade": "A",
+        "locator": "What are the most used AI technologies? and methodological notes, isoc_e_aits",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+      },
+      {
+        "title": "Information note",
+        "publisher": "Eurostat",
+        "date": "2026-12-10",
+        "locator": "Annex I, p. 6, archived isoc_eb_ai and successor isoc_e_aits",
+        "grade": "A",
+        "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+      }
+    ],
+    "parent": "H1K-0153",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01048",
+    "domain": 1,
+    "tag": [
+      "内容生态",
+      "Media"
+    ],
+    "title": [
+      "欧盟会取消公共利益合成文本的人工编辑披露豁免吗？",
+      "Will the EU remove the editorial exception to disclosure of AI-generated public-interest text?"
+    ],
+    "why": [
+      "编辑责任能否代替来源披露，影响保留人工审核流程的出版者。技术标记与面向读者的义务分开考察。",
+      "Whether editorial responsibility can substitute for disclosure matters to publishers with human review. Machine-readable marking is a separate duty."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "比较2026和2028年末欧盟生效的AI法第50条正文。2026年人工审核并承担编辑责任可获豁免，2028年对同类公共利益文本仍要求披露且该豁免已取消，才为是。仅有提案不计。",
+      "Compare Article 50 of the EU AI Act in force at end-2026 and end-2028. Require an exemption for human review with editorial responsibility in 2026, removal by 2028 and a continuing disclosure duty for those public-interest texts. Proposals do not count."
+    ],
+    "source": [
+      "European Commission · Article 50: Transparency obligations for providers and deployers of certain AI systems · Article 50(4) and amendments in force",
+      "European Commission · Article 50: Transparency obligations for providers and deployers of certain AI systems · Article 50(4) and amendments in force"
+    ],
+    "links": [
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    ],
+    "references": [
+      {
+        "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems",
+        "publisher": "European Commission · AI Act Service Desk",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "Article 50(2), (4) and (5), Regulation (EU) 2024/1689",
+        "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+      }
+    ],
+    "parent": "H1K-0163",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01049",
+    "domain": 1,
+    "tag": [
+      "具身智能",
+      "Robotics"
+    ],
+    "title": [
+      "全球农业机器人销量能在接待机器人销量下滑时增长吗？",
+      "Will global agricultural robot sales expand while hospitality robot sales contract?"
+    ],
+    "why": [
+      "农场和接待场所的投资周期可能不同。供应商样本变化也可能造成表面分化。",
+      "Farm and hospitality investment cycles can differ. Changes in supplier coverage can also create apparent divergence."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取IFR同版公开摘要的全球同样本台数同比，2028统计年较2027年，农业AP1严格增长且接待AP8严格下降。排除租用机队，任一应用缺同口径增速则未决。",
+      "Use one public IFR summary and its common global supplier sample. For reporting year 2028 versus 2027 require unit sales growth above zero for agriculture AP1 and below zero for hospitality AP8. Exclude rental fleets. Missing comparable rates leave it open."
+    ],
+    "source": [
+      "International Federation of Robotics · Executive Summary World Robotics 2025 – Service Robots · Page 1, AP1 and AP8 unit sales and later editions",
+      "International Federation of Robotics · Executive Summary World Robotics 2025 – Service Robots · Page 1, AP1 and AP8 unit sales and later editions"
+    ],
+    "links": [
+      "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Service_Robots.pdf"
+    ],
+    "references": [
+      {
+        "title": "Executive Summary World Robotics 2025 – Service Robots",
+        "publisher": "International Federation of Robotics",
+        "date": "2025",
+        "grade": "B",
+        "locator": "Page 1, worldwide sales and agriculture (AP1), reference year 2024",
+        "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Service_Robots.pdf"
+      }
+    ],
+    "parent": "H1K-0173",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01050",
+    "domain": 1,
+    "tag": [
+      "AI采用",
+      "AI adoption"
+    ],
+    "title": [
+      "欧盟居民同时为工作和私人目的使用生成式AI的比例至少有多高？",
+      "What lower bound can be established for EU residents using generative AI for both work and personal purposes?"
+    ],
+    "why": [
+      "用途可多选，边际比例无法直接还原交叉使用人数。总使用率可限制两种用途的最小重叠范围。",
+      "Multiple purposes can overlap. Marginal shares cannot recover individual combinations, but the overall use rate bounds the minimum overlap."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年EU27_2020全体16至74岁居民调查前三个月内的工作、私人和任一用途比例W、P、A，均以百分数计。报max(0,W+P−A)，单位为全部居民的百分比。同期同权重且分母相同，否则未决。",
+      "For EU27_2020 residents aged 16–74 in the 2028 survey take work, personal and any-use percentages W, P and A over the preceding three months. Report max(0,W+P−A) as a percent of that population. Require the same period, weights and denominator, otherwise leave open."
+    ],
+    "source": [
+      "Eurostat · Nearly half of the people in the EU use generative AI · Opening paragraph and methodological notes, isoc_ai_iaiu",
+      "Eurostat · Nearly half of the people in the EU use generative AI · Opening paragraph and methodological notes, isoc_ai_iaiu"
+    ],
+    "links": [
+      "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3"
+    ],
+    "references": [
+      {
+        "title": "Nearly half of the people in the EU use generative AI",
+        "publisher": "Eurostat",
+        "date": "2026-12-17",
+        "grade": "A",
+        "locator": "Opening paragraph and methodological notes, isoc_ai_iaiu",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3"
+      }
+    ],
+    "parent": "H1K-0181",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01051",
+    "domain": 2,
+    "tag": [
+      "工时",
+      "Working hours"
+    ],
+    "title": [
+      "美国备餐与室内家务的用时排序会因只看参与者而颠倒吗？",
+      "Will restricting the US comparison to participants reverse the time ranking of meal preparation and housework?"
+    ],
+    "why": [
+      "每天做饭的人数与每人投入的时间共同影响总量。高频短时的活动在全体人口中可能排得更高。",
+      "Frequent, brief activities may rank higher across the population than among people who actually perform them."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "用2028年全美ATUS表1全体15岁及以上人口和各自参与者两栏，分别计算备餐及清理减室内家务的日均小时差。两差异号为是，任一为零判否。",
+      "In the 2028 national ATUS Table 1, subtract Housework from Food preparation and cleanup for all people aged 15+ and separately for each activity’s participants. Require opposite signs on the two daily hour gaps. A zero fails."
+    ],
+    "source": [
+      "BLS · ATUS Table 1 · Total, hours per day for the population and participants",
+      "BLS · ATUS Table 1 · Total, hours per day for the population and participants"
+    ],
+    "links": [
+      "https://www.bls.gov/news.release/atus.t01.htm"
+    ],
+    "references": [
+      {
+        "title": "Table 1. Time spent in primary activities and percent of the civilian population engaging in each activity, averages per day by sex, 2025 annual averages",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "date": "2026-06-25",
+        "locator": "Housework and Food preparation and cleanup, population averages",
+        "grade": "A",
+        "url": "https://www.bls.gov/news.release/atus.t01.htm"
+      }
+    ],
+    "parent": "H1K-0221",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01052",
+    "domain": 2,
+    "tag": [
+      "工时",
+      "Working hours"
+    ],
+    "title": [
+      "美国男女在参与室内家务和备餐上的差距相差多少个百分点？",
+      "How much wider is the US gender gap in housework participation than in meal preparation?"
+    ],
+    "why": [
+      "日常劳动分配既取决于谁参与，也取决于参与者投入多久。调查日没有参与仍可能在一周中的其他日子参与。",
+      "Daily participation measures how widely tasks are shared. Someone absent on the diary day may still contribute during the week."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年全美ATUS表1各活动的日参与率。计算室内家务的女性减男性百分点差，再减去备餐及清理的同一差值。使用已公布的15岁及以上人口分组，保留符号。",
+      "Use the 2028 national ATUS Table 1 daily participation percentages by sex for ages 15+. Subtract the women-minus-men gap for Food preparation and cleanup from the corresponding Housework gap. Report signed percentage points."
+    ],
+    "source": [
+      "BLS · ATUS Table 1 · Percent engaging in activity, men and women",
+      "BLS · ATUS Table 1 · Percent engaging in activity, men and women"
+    ],
+    "links": [
+      "https://www.bls.gov/news.release/atus.t01.htm"
+    ],
+    "references": [
+      {
+        "title": "Table 1. Time spent in primary activities and percent of the civilian population engaging in each activity, averages per day by sex, 2025 annual averages",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "date": "2026-06-25",
+        "locator": "Housework and Food preparation and cleanup, population averages",
+        "grade": "A",
+        "url": "https://www.bls.gov/news.release/atus.t01.htm"
+      }
+    ],
+    "parent": "H1K-0221",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01053",
+    "domain": 10,
+    "tag": [
+      "数字接入",
+      "Digital access"
+    ],
+    "title": [
+      "在美国，周末新增的休闲时间中看电视会占多数吗？",
+      "Will television account for most of the extra weekend leisure time in the US?"
+    ],
+    "why": [
+      "有更多闲暇并不一定增加面对面交往。按活动分解周末与工作日的差值可区分时间用途。",
+      "Extra leisure need not translate into more social contact. Comparing components of the weekend increase identifies where the time goes."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "用2028年全美ATUS表2全体人口日均小时，分别算周末及假日减工作日的休闲与体育差值L和看电视差值T。须L大于零且2T大于L。使用公布精度。",
+      "Using published 2028 ATUS Table 2 population hours per day, subtract weekdays from weekends and holidays for Leisure and sports (L) and Watching television (T). Require positive L and 2T greater than L."
+    ],
+    "source": [
+      "BLS · ATUS Table 2 · Leisure and sports and Watching television, population averages",
+      "BLS · ATUS Table 2 · Leisure and sports and Watching television, population averages"
+    ],
+    "links": [
+      "https://www.bls.gov/news.release/atus.t02.htm"
+    ],
+    "references": [
+      {
+        "title": "Table 2. Time spent in primary activities and percent of the civilian population engaging in each activity, averages per day on weekdays and weekends, 2025 annual averages",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "date": "2026-06-25",
+        "locator": "Leisure and sports, weekdays vs weekends and holidays",
+        "grade": "A",
+        "url": "https://www.bls.gov/news.release/atus.t02.htm"
+      }
+    ],
+    "parent": "H1K-0840",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01054",
+    "domain": 4,
+    "tag": [
+      "教育",
+      "Education"
+    ],
+    "title": [
+      "美国硕士相对本科的薪酬优势会伴随更低失业率吗？",
+      "Will US master’s graduates earn more and face lower unemployment than bachelor’s graduates?"
+    ],
+    "why": [
+      "周薪只反映已有全职工资工作的人，失业率另含找工作的人。两项排序可能不一致，不能直接解释成学位的因果收益。",
+      "Weekly earnings cover full-time employees. Unemployment also reflects job seekers. Rankings can diverge and do not identify causal returns to a degree."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取BLS表5.1的2028年25岁及以上人口。硕士组全职工薪雇员周薪中位数须高于本科组，且同学历劳动力失业率严格较低。须使用相同月份范围。",
+      "For ages 25+ in BLS Table 5.1 for 2028, require the master's group to have both higher median usual weekly earnings among full-time wage and salary workers and lower unemployment in the labor force than the bachelor’s group. Require common months."
+    ],
+    "source": [
+      "BLS · Education pays, Table 5.1 · Master's and bachelor's rows, earnings and unemployment",
+      "BLS · Education pays, Table 5.1 · Master's and bachelor's rows, earnings and unemployment"
+    ],
+    "links": [
+      "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+    ],
+    "references": [
+      {
+        "title": "Education pays",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "date": "2026-09-01",
+        "locator": "Table 5.1, median usual weekly earnings and CPS note",
+        "grade": "A",
+        "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+      }
+    ],
+    "parent": "H1K-0433",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01055",
+    "domain": 4,
+    "tag": [
+      "教育",
+      "Education"
+    ],
+    "title": [
+      "美国上过大学但未获学位者的周薪处于高中与副学士之间的什么位置？",
+      "Where will US workers with some college but no degree fall on the pay scale from high school to an associate degree?"
+    ],
+    "why": [
+      "区分就读经历与完成学位，有助于理解学历分组的工资差距。不同职业和工龄构成也会影响这一位置。",
+      "Separating attendance from degree completion can clarify earnings gaps. Occupations and experience may also shape the observed position."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年BLS表5.1全职工薪雇员周薪中位数。H为高中，S为部分大学无学位，A为副学士。报100×(S−H)/(A−H)，高中为0，副学士为100，可越界。若A不高于H则未决。",
+      "Take 2028 BLS Table 5.1 median weekly earnings for full-time wage and salary workers. H is high school, S some college without a degree and A an associate degree. Report 100 × (S−H)/(A−H) on a scale from H at 0 to A at 100, without clipping. Leave open if A does not exceed H."
+    ],
+    "source": [
+      "BLS · Education pays, Table 5.1 · Some college, no degree, high school and associate degree",
+      "BLS · Education pays, Table 5.1 · Some college, no degree, high school and associate degree"
+    ],
+    "links": [
+      "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+    ],
+    "references": [
+      {
+        "title": "Education pays",
+        "publisher": "U.S. Bureau of Labor Statistics",
+        "date": "2026-09-01",
+        "locator": "Table 5.1, median usual weekly earnings and CPS note",
+        "grade": "A",
+        "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+      }
+    ],
+    "parent": "H1K-0433",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01056",
+    "domain": 6,
+    "tag": [
+      "临床转化",
+      "Clinical adoption"
+    ],
+    "title": [
+      "美国2027年第四季度会是全年新药批准最多的季度吗？",
+      "Will the last quarter of 2027 be the busiest for US novel drug approvals?"
+    ],
+    "why": [
+      "年度总量相同的两年也可能有完全不同的年内节奏，影响新治疗选择出现的时间。批准日与实际上市日有别。",
+      "Identical annual totals can mask different approval calendars. Approval timing matters for treatment options even when launch comes later."
+    ],
+    "window": [
+      "2027 年",
+      "2027"
+    ],
+    "end": 2027,
+    "kind": "binary",
+    "deadline": "2030-12-31",
+    "rule": [
+      "用FDA药品评价与研究中心2027年新药完整清单，按首次批准日把每个品种计入一个公历季度。第四季度品种数须分别大于前三季度，任何并列第一均判否。",
+      "Assign each distinct product on the final 2027 FDA CDER novel drugs list to the calendar quarter of its first approval. Q4 must exceed each other quarter in count. A tie for first fails."
+    ],
+    "source": [
+      "FDA CDER · Novel Drug Approvals · Approval Date and drug name",
+      "FDA CDER · Novel Drug Approvals · Approval Date and drug name"
+    ],
+    "links": [
+      "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    ],
+    "references": [
+      {
+        "title": "Novel Drug Approvals for 2025",
+        "publisher": "US FDA · CDER",
+        "date": "n.d.",
+        "locator": "Approval Date, Active Ingredient and note on prescribing information",
+        "grade": "A",
+        "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+      }
+    ],
+    "parent": "H1K-0591",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01057",
+    "domain": 6,
+    "tag": [
+      "临床转化",
+      "Clinical adoption"
+    ],
+    "title": [
+      "美国首创新机制药品的典型批准日比同年其他新药晚多少天？",
+      "How much later in the year will US first-in-class drugs typically be approved than other novel drugs?"
+    ],
+    "why": [
+      "创新类别在年内的分布会影响年中观察能否反映全年结构。批准日差不能量出审评所需时长。",
+      "Seasonality by innovation category affects how representative midyear reports are. Approval dates alone cannot measure review duration."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按FDA药品评价与研究中心2028年年报首创新机制名单匹配当年新药全表。按品种取首次批准日的年内序号，首创组中位数减其余组中位数，偶数取中间两数均值，报带符号天数。空组或匹配不全则未决。",
+      "Match the 2028 CDER first-in-class list to all novel drugs that year. Subtract the median day of year of first approval among other products from that among first-in-class products. Average the middle pair for even groups. Report signed days. Empty groups or incomplete matching leave this open."
+    ],
+    "source": [
+      "FDA CDER · New Drug Therapy Approvals, First-in-Class Drugs and Novel Drug Approvals, Approval Date",
+      "FDA CDER · New Drug Therapy Approvals, First-in-Class Drugs and Novel Drug Approvals, Approval Date"
+    ],
+    "links": [
+      "https://www.fda.gov/media/190705/download",
+      "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    ],
+    "references": [
+      {
+        "title": "Advancing Health Through Innovation: New Drug Therapy Approvals 2025",
+        "publisher": "US FDA · CDER",
+        "date": "2026-01",
+        "locator": "p. 8, First-in-Class Drugs",
+        "grade": "A",
+        "url": "https://www.fda.gov/media/190705/download"
+      },
+      {
+        "title": "Novel Drug Approvals for 2025",
+        "publisher": "US FDA · CDER",
+        "date": "n.d.",
+        "locator": "Approval Date, Active Ingredient and note on prescribing information",
+        "grade": "A",
+        "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+      }
+    ],
+    "parent": "H1K-0592",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01058",
+    "domain": 7,
+    "tag": [
+      "城市住房",
+      "Housing"
+    ],
+    "title": [
+      "美国主要在家工作的劳动者人数相当于公共交通通勤者的多少倍？",
+      "How many US workers will mainly work from home for each public transit commuter?"
+    ],
+    "why": [
+      "两种通勤安排对城市交通需求的含义不同。人数比无法说明远程办公替代了多少次交通出行。",
+      "The two arrangements imply different demands on urban transport. Their headcount ratio cannot measure the number of trips displaced by remote work."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取2028年美国ACS一年期个人公开样本，50州及华盛顿特区，按PWGTP加权。主要在家工作人数除以乘公共汽车、地铁或高架、火车、轻轨或有轨电车和渡轮者总人数。核对当年JWTRNS编码，排除出租及网约车，分母为零则未决。",
+      "Use 2028 ACS one-year person microdata for the 50 states and DC, weighted by PWGTP. Divide home workers by workers using bus, subway or elevated rail, train, light rail or streetcar, or ferry. Check that year’s JWTRNS codes. Exclude taxis and ride-hailing. Leave open for a zero denominator."
+    ],
+    "source": [
+      "US Census Bureau · ACS PUMS Data Dictionary · PWGTP and JWTRNS, codes 11 and 02–06 in the 2024 edition",
+      "US Census Bureau · ACS PUMS Data Dictionary · PWGTP and JWTRNS, codes 11 and 02–06 in the 2024 edition"
+    ],
+    "links": [
+      "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf"
+    ],
+    "references": [
+      {
+        "title": "2024 ACS PUMS Data Dictionary",
+        "publisher": "U.S. Census Bureau",
+        "date": "n.d.",
+        "locator": "pp. 33, 38–39, PWGTP and JWTRNS",
+        "grade": "A",
+        "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf"
+      }
+    ],
+    "parent": "H1K-0900",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01059",
+    "domain": 8,
+    "tag": [
+      "再生能源",
+      "Renewable energy"
+    ],
+    "title": [
+      "各国新增用电中有多少能由本国同期新增风光发电量覆盖？",
+      "What share of rising electricity demand could be met by wind and solar growth within the same country?"
+    ],
+    "why": [
+      "全球合计会把一国的富余计入另一国的缺口。逐国封顶可衡量发电增长与用电增长的地理重合程度，无法保证逐时供电。",
+      "A global total can count a surplus in one country against a shortfall in another. Capping contributions locally measures geographic overlap without assuming hourly adequacy."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "同版2026至2028年各国电量变化取太瓦时，排除汇总行。仅纳入需求净增国。逐国取风光合计增量与零的较大值，再以该国需求增量为上限。加总除以入选国需求增量总和，报百分比。缺必要值或分母为零则未决。",
+      "Use one edition of 2026–28 national changes in TWh, excluding aggregates. For countries with rising demand, floor the combined wind and solar gain at zero and cap it at domestic demand growth. Divide the sum by total demand growth in those countries and report a percentage. Missing inputs or a zero denominator leave it open."
+    ],
+    "source": [
+      "Ember · Yearly Electricity Data · Global CSV, country rows for Wind, Solar and Demand in TWh",
+      "Ember · Yearly Electricity Data · Global CSV, country rows for Wind, Solar and Demand in TWh"
+    ],
+    "links": [
+      "https://ember-energy.org/data/yearly-electricity-data/"
+    ],
+    "references": [
+      {
+        "title": "Yearly Electricity Data",
+        "publisher": "Ember",
+        "date": "2026-12-01",
+        "grade": "B",
+        "locator": "Global CSV · Summary and Data download format update (July 2026), World",
+        "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      }
+    ],
+    "parent": "H1K-0658",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01060",
+    "domain": 8,
+    "tag": [
+      "气候",
+      "Climate"
+    ],
+    "title": [
+      "全球发电排放强度下降时，发电总排放量会反而上升吗？",
+      "Will global power emissions rise even as emissions per kilowatt-hour fall?"
+    ],
+    "why": [
+      "用电扩张可能抵消电源结构变化的减排效果。每度电排放减少，并不保证总体气候负担下降。",
+      "Demand growth can offset savings from changes in the generation mix. Emissions per unit of output and total emissions track different aspects of the transition."
+    ],
+    "window": [
+      "2027 年",
+      "2027"
+    ],
+    "end": 2027,
+    "kind": "binary",
+    "deadline": "2030-12-31",
+    "rule": [
+      "同版全球总发电行，2027年每千瓦时二氧化碳当量克数须低于2026年，同时排放总量以百万吨二氧化碳当量计须更高。任一持平判否，缺可比数据则未决。",
+      "On the World total generation row in one release, require lower gCO₂e per kWh and higher total MtCO₂e in 2027 than in 2026. A tie on either measure fails. Incomparable or missing data leave it open."
+    ],
+    "source": [
+      "Ember · Yearly Electricity Data · World, Total generation, Emissions and Emissions intensity",
+      "Ember · Yearly Electricity Data · World, Total generation, Emissions and Emissions intensity"
+    ],
+    "links": [
+      "https://ember-energy.org/data/yearly-electricity-data/"
+    ],
+    "references": [
+      {
+        "title": "Yearly Electricity Data",
+        "publisher": "Ember",
+        "date": "2026-12-01",
+        "grade": "B",
+        "locator": "Data download format update (July 2026) · World, Total generation, Emissions intensity (gCO2e/kWh)",
+        "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      }
+    ],
+    "parent": "H1K-0660",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01061",
+    "domain": 8,
+    "tag": [
+      "交通电动化",
+      "Electric mobility"
+    ],
+    "title": [
+      "印度两轮车和三轮车的新车电动化率会同时上升且差距缩小吗？",
+      "Will India’s electric sales shares for two- and three-wheelers rise and converge?"
+    ],
+    "why": [
+      "销量增量受市场规模影响。分别按车型计算电动新车份额，可以看出两类市场的普及程度是否趋同。",
+      "Unit sales depend on market size. Separate electric shares of new sales show whether adoption levels in the two markets are converging."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "同版印度历史销量份额中，分别取电动两轮车和电动三轮车在各自新车销量中的占比，按IEA定义排除低速电助力自行车。2028年两者均须高于2026年，且绝对百分点差更小。仅有合并值、情景值或分类不一致则未决。",
+      "Use one IEA historical release for India, excluding low-speed assisted bicycles. Require the electric share of new sales within each mode to rise from 2026 to 2028 and the absolute percentage-point gap to shrink. Combined figures alone, projections alone or inconsistent classifications leave it open."
+    ],
+    "source": [
+      "IEA · Global EV Data Explorer · Historical EV sales shares, India, two-wheelers and three-wheelers separately",
+      "IEA · Global EV Data Explorer · Historical EV sales shares, India, two-wheelers and three-wheelers separately"
+    ],
+    "links": [
+      "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer",
+      "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-other-EV-modes"
+    ],
+    "references": [
+      {
+        "title": "Global EV Data Explorer",
+        "publisher": "International Energy Agency",
+        "date": "2026-05-20",
+        "grade": "B",
+        "locator": "Overview · Global EV Outlook 2026 data set, India, historical EV sales",
+        "url": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer"
+      },
+      {
+        "title": "Global EV Outlook 2026 · Trends in other EV modes",
+        "publisher": "International Energy Agency",
+        "date": "2026-05-20",
+        "grade": "B",
+        "locator": "Two- and three-wheelers · India and note 5 on UNECE classes",
+        "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-other-EV-modes"
+      }
+    ],
+    "parent": "H1K-0670",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01062",
+    "domain": 8,
+    "tag": [
+      "再生能源",
+      "Renewable energy"
+    ],
+    "title": [
+      "美国在运电池的额定功率有多大比例可连续维持四小时？",
+      "What fraction of US battery power capacity could be sustained for four hours?"
+    ],
+    "why": [
+      "短时电池可降低瞬时峰值，长时电池能覆盖更长的用电高峰。全网平均时长会掩盖单机功率限制。",
+      "Short-duration batteries can shave a brief peak while longer-duration units can cover a prolonged one. A fleet average conceals individual power limits."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按电厂和机组编号匹配调查覆盖的美国50州及特区2028年末状态为OP的电池。逐台取额定兆瓦与额定兆瓦时除以4小时的较小值，合计除以额定兆瓦总和，报百分比。假设初始满电且无损耗或补电。匹配不全、缺额定值或分母为零则未决。",
+      "Match surveyed batteries in the 50 US states and DC with OP status at end-2028 by plant and generator IDs. For each unit take the lower of nameplate MW and nameplate MWh divided by four hours. Sum and divide by total nameplate MW, as a percentage. Assume full charge, no losses and no recharge. Incomplete matches, missing ratings or a zero denominator leave it open."
+    ],
+    "source": [
+      "US EIA · Form EIA-860 · 3_1 Generator and 3_4 Energy Storage, Operable, status and nameplate ratings",
+      "US EIA · Form EIA-860 · 3_1 Generator and 3_4 Energy Storage, Operable, status and nameplate ratings"
+    ],
+    "links": [
+      "https://www.eia.gov/electricity/data/eia860/",
+      "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+    ],
+    "references": [
+      {
+        "title": "Form EIA-860 detailed data with previous form data (EIA-860A/860B)",
+        "publisher": "U.S. Energy Information Administration",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "3_1 Generator and 3_4 Energy Storage · Operable tab descriptions",
+        "url": "https://www.eia.gov/electricity/data/eia860/"
+      },
+      {
+        "title": "Form EIA-860 Instructions · Annual Electric Generator Report",
+        "publisher": "U.S. Energy Information Administration",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "p. 14, Table 4 and line 6 · p. 18, line 34",
+        "url": "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+      }
+    ],
+    "parent": "H1K-0675",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01063",
+    "domain": 8,
+    "tag": [
+      "气候",
+      "Climate"
+    ],
+    "title": [
+      "国际航空在国际海空运输化石二氧化碳排放中的份额较疫情前变化多少？",
+      "How far will aviation’s share of international air and sea fossil CO₂ emissions shift from its pre-pandemic level?"
+    ],
+    "why": [
+      "两种运输方式合计排放回升可能掩盖各自恢复节奏的差异。份额变化也受航程和燃料效率影响。",
+      "A rebound in combined emissions can mask different recovery paths. Travel distances and fuel efficiency also affect the split."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "同版全球碳计划年度数据，分别计算2019年与2028年的国际航空排放量除以国际航空与国际航运排放量之和。报2028年减2019年的百分点差，排除国内运输。任一年缺分项或分母为零则未决。",
+      "For 2019 and 2028 in one Global Carbon Project release, divide international aviation emissions by combined international aviation and shipping emissions. Report 2028 minus 2019 in percentage points. Exclude domestic transport. A missing component or zero denominator in either year leaves it open."
+    ],
+    "source": [
+      "Global Carbon Project · Fossil CO₂ emissions dataset · MtCO₂ flat file, XIA and XIS annual totals",
+      "Global Carbon Project · Fossil CO₂ emissions dataset · MtCO₂ flat file, XIA and XIS annual totals"
+    ],
+    "links": [
+      "https://zenodo.org/records/17417124",
+      "https://essd.copernicus.org/articles/18/3211/2026/"
+    ],
+    "references": [
+      {
+        "title": "The Global Carbon Project's fossil CO2 emissions dataset",
+        "publisher": "Andrew and Peters · CICERO / Global Carbon Project",
+        "date": "2025-10-22",
+        "grade": "B",
+        "locator": "2025v15 · GCP fossilCO2 PDF, sections 2.2.27 and 5.7 · MtCO2 flat file",
+        "url": "https://zenodo.org/records/17417124"
+      },
+      {
+        "title": "Global Carbon Budget 2025",
+        "publisher": "Global Carbon Project · Earth System Science Data",
+        "date": "2026-05-13",
+        "grade": "B",
+        "locator": "Fossil CO2 methods · international aviation and shipping estimates",
+        "url": "https://essd.copernicus.org/articles/18/3211/2026/"
+      }
+    ],
+    "parent": "H1K-0700",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01064",
+    "domain": 8,
+    "tag": [
+      "气候",
+      "Climate"
+    ],
+    "title": [
+      "世界气象组织采用的各套资料会对2028年的全球温度排名取得一致吗？",
+      "Will all datasets used by WMO agree on the global temperature rank of 2028?"
+    ],
+    "why": [
+      "不同观测覆盖和缺测处理方法可能改变相近年份的排序。比较各套资料的名次可以检验新闻中单一排名的稳健性。",
+      "Observational coverage and treatment of missing values can switch the order of close years. Agreement across datasets tests the robustness of a headline ranking."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按WMO对2028年首份完整年度综合分析，比较其纳入的各套全球年均地表温度资料对2028年截至当年的暖度排名。所有资料均给出相同名次及相同并列状态才判是。少于两套、排名或并列状态不全则未决，不从图形估读。",
+      "Use WMO’s first full annual assessment of 2028. Require every included global mean surface temperature dataset to give 2028 the same rank from warmest through 2028 and the same tie status. Fewer than two datasets or incomplete ranks or tie information leave it open. Do not infer ranks from plots."
+    ],
+    "source": [
+      "WMO · Annual consolidated temperature analysis · Individual dataset rankings and methodology",
+      "WMO · Annual consolidated temperature analysis · Individual dataset rankings and methodology"
+    ],
+    "links": [
+      "https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record"
+    ],
+    "references": [
+      {
+        "title": "WMO confirms 2025 was one of warmest years on record",
+        "publisher": "World Meteorological Organization",
+        "date": "2026-01-14",
+        "grade": "B",
+        "locator": "Consolidated analysis, Figure 1 and methodology · 1850–1900 reference period",
+        "url": "https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record"
+      }
+    ],
+    "parent": "H1K-0702",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01065",
+    "domain": 8,
+    "tag": [
+      "气候",
+      "Climate"
+    ],
+    "title": [
+      "全球近地表二氧化碳浓度的年度增量会高于同期十年平均增量吗？",
+      "Will the global surface CO₂ increase exceed its trailing ten-year average?"
+    ],
+    "why": [
+      "即使大气浓度再创新高，当年的累积速度也可能放缓。与十年均速比较能把短期波动放在较长时间尺度上观察。",
+      "Concentrations can set records even as accumulation slows. Comparing the annual increase with a decade of growth puts short-term variability in context."
+    ],
+    "window": [
+      "2027 年",
+      "2027"
+    ],
+    "end": 2027,
+    "kind": "binary",
+    "deadline": "2030-12-31",
+    "rule": [
+      "取WMO报告2027年观测的温室气体公报。全球近地表二氧化碳2026至2027年增量须严格高于2018至2027年十个年度增量的算术平均值，按每年ppm比较。以公报直接报告的增量为准，缺可比值则未决。",
+      "Use the WMO bulletin covering observations in 2027. The 2026–27 increase in global surface CO₂ must exceed the arithmetic mean of the ten annual increases ending in 2018 through 2027, in ppm per year. Use changes reported directly in the bulletin. Missing comparable values leave it open."
+    ],
+    "source": [
+      "WMO · Greenhouse Gas Bulletin · Global surface CO₂, annual increase and mean annual growth over the last decade",
+      "WMO · Greenhouse Gas Bulletin · Global surface CO₂, annual increase and mean annual growth over the last decade"
+    ],
+    "links": [
+      "https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22"
+    ],
+    "references": [
+      {
+        "title": "WMO Greenhouse Gas Bulletin - No. 22",
+        "publisher": "World Meteorological Organization",
+        "date": "2026-10-27",
+        "grade": "A",
+        "locator": "Opening analysis · globally averaged surface CO2 for 2025, ppm",
+        "url": "https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22"
+      }
+    ],
+    "parent": "H1K-0710",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01066",
+    "domain": 8,
+    "tag": [
+      "农业",
+      "Agriculture"
+    ],
+    "title": [
+      "全球小麦出口前五国中会有几个新面孔？",
+      "How many countries will enter the top five wheat exporters?"
+    ],
+    "why": [
+      "即使主要出口国的合计份额稳定，供应国更替也可能改变贸易路线。出口吨数能避免各国单价对排名的干扰。",
+      "Even with a stable combined share, changes in leading suppliers may redirect trade. Ranking by tonnage avoids the influence of differences in unit prices."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按同版FAOSTAT小麦原粮出口吨数分别选出2026年和2028年前五国，排除面粉和地区合计。报2028年前五中未入选2026年前五的国家数。表字段待核，任一年若第五与第六并列或缺数可能改变入选名单则未决。",
+      "Rank countries by wheat grain export tonnes in 2026 and 2028 in one FAOSTAT edition, excluding flour and regional totals. Count countries in the 2028 top five absent from the 2026 top five. Fields await verification. A tie across the cutoff or missing data that could change either set leave it open."
+    ],
+    "source": [
+      "FAO · FAOSTAT · Trade, Crops and livestock products, Wheat, Export quantity (t), country rows",
+      "FAO · FAOSTAT · Trade, Crops and livestock products, Wheat, Export quantity (t), country rows"
+    ],
+    "links": [
+      "https://www.fao.org/statistics/highlights-archive/highlights-detail/trade-of-agrifood-products---2000-2024/",
+      "https://www.fao.org/faostat/en/#data/TCL"
+    ],
+    "references": [
+      {
+        "title": "Trade of agrifood products – 2000–2024",
+        "publisher": "Food and Agriculture Organization of the United Nations",
+        "date": "2025-12-23",
+        "grade": "B",
+        "locator": "FAOSTAT trade domain · scope and December 2025 release",
+        "url": "https://www.fao.org/statistics/highlights-archive/highlights-detail/trade-of-agrifood-products---2000-2024/"
+      },
+      {
+        "title": "FAOSTAT",
+        "publisher": "Food and Agriculture Organization of the United Nations",
+        "date": "n.d.",
+        "grade": "C",
+        "locator": "Trade · Crops and livestock products, Wheat, Export quantity (t) · table pending verification",
+        "url": "https://www.fao.org/faostat/en/#data/TCL"
+      }
+    ],
+    "parent": "H1K-0727",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01067",
+    "domain": 9,
+    "tag": [
+      "载人航天",
+      "Human spaceflight"
+    ],
+    "title": [
+      "后拿到订单的商业月球着陆器会先抵达吗？",
+      "Will a later NASA lunar delivery order reach the Moon first?"
+    ],
+    "why": [
+      "排队顺序能否预示交付顺序，会影响科研团队选择飞行机会。只比较成功着陆者，无法推断失败风险。",
+      "Delivery order affects how science teams choose flights. Comparing successful landings alone cannot establish failure risk."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按NASA任务订单配对2027至2028年成功软着陆的不同CLPS任务。若至少一对中原订单授予月份较晚者的UTC着陆日期更早，判是。同月订单不比。无可比对或缺资料可能改变结论则未决。",
+      "Pair distinct CLPS missions that landed softly in 2027–28. Resolve yes if a later original NASA award month corresponds to an earlier UTC landing date in any pair. Skip same-month awards. No comparable pair or decisive missing data leaves it open."
+    ],
+    "source": [
+      "NASA OIG · NASA’s Commercial Lunar Payload Services Initiative · IG-24-013 Table 2, original task order months and NASA mission landing notices",
+      "NASA OIG · NASA’s Commercial Lunar Payload Services Initiative · IG-24-013 Table 2, original task order months and NASA mission landing notices"
+    ],
+    "links": [
+      "https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=19",
+      "https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/"
+    ],
+    "references": [
+      {
+        "title": "NASA’s Commercial Lunar Payload Services Initiative",
+        "publisher": "NASA Office of Inspector General",
+        "date": "2024-06-06",
+        "grade": "A",
+        "locator": "IG-24-013, Table 2, Award Date and vendor task order numbers",
+        "url": "https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=19"
+      },
+      {
+        "title": "Touchdown! Carrying NASA Science, Firefly’s Blue Ghost Lands on Moon",
+        "publisher": "NASA",
+        "date": "2025-03-02",
+        "grade": "A",
+        "locator": "Opening paragraph, Blue Ghost Mission 1 landing",
+        "url": "https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/"
+      }
+    ],
+    "parent": "H1K-0762",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01068",
+    "domain": 9,
+    "tag": [
+      "载人航天",
+      "Human spaceflight"
+    ],
+    "title": [
+      "美国许可商业发射的年度增量会加快吗？",
+      "Will the annual increase in FAA-licensed commercial launches accelerate?"
+    ],
+    "why": [
+      "发射次数即使持续上升，新增任务量也可能趋缓。增量关系到监管和场地的新增负担。",
+      "A rising flight count can mask a slowdown in additional missions. Increments matter for staffing and launch-site capacity."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取同版FAA完整自然年许可发射次数。2027年须比2026年多，且2028年比2027年的增量须严格超过前一年增量。排除再入及预测值，统计口径不一致则未决。",
+      "Use actual FAA-licensed launch counts for full calendar years in one release. Require a positive gain in 2027 over 2026 and a strictly larger gain in 2028 over 2027. Exclude reentries and forecasts. Incomparable definitions leave it open."
+    ],
+    "source": [
+      "FAA · FAA Fact Book: Explore Commercial Space Data · Calendar-year licensed launches, COMSTAC cadence chart",
+      "FAA · FAA Fact Book: Explore Commercial Space Data · Calendar-year licensed launches, COMSTAC cadence chart"
+    ],
+    "links": [
+      "https://www.faa.gov/newsroom/faa-fact-book-explore-commercial-space-data",
+      "https://www.faa.gov/media/78756#page=96"
+    ],
+    "references": [
+      {
+        "title": "FAA Fact Book: Explore Commercial Space Data",
+        "publisher": "Federal Aviation Administration",
+        "date": "2023-02-08",
+        "grade": "A",
+        "locator": "Commercial space data dashboard and annual licensed launches",
+        "url": "https://www.faa.gov/newsroom/faa-fact-book-explore-commercial-space-data"
+      },
+      {
+        "title": "COMSTAC Slides 4_23_2024 PM",
+        "publisher": "Federal Aviation Administration",
+        "date": "2024-04",
+        "grade": "A",
+        "locator": "Cadence — Calendar Years 2014–2024, launches vs reentries",
+        "url": "https://www.faa.gov/media/78756#page=96"
+      }
+    ],
+    "parent": "H1K-0765",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01069",
+    "domain": 9,
+    "tag": [
+      "载人航天",
+      "Human spaceflight"
+    ],
+    "title": [
+      "剔除运送载荷质量最大的火箭家族后，低轨附近新增载荷总质量还会增加吗？",
+      "Will payload mass launched near low Earth orbit still grow after removing the leading launcher family?"
+    ],
+    "why": [
+      "总运量可能受单一系列火箭支配。固定剔除同一系列有助于判断增量能否在其余运载体系中观察到。",
+      "A single rocket family can dominate annual tonnage. Removing the same family in both years reveals whether the rest also deliver more mass."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "据ESA同版年度报告图2.14的低轨附近口径，找出2028年按载荷质量唯一领先的运载器家族。两年均剔除该家族后，2028年其余载荷总质量须严格超过2027年。并列、分组变化或图示精度不足则未决。",
+      "Using ESA’s near-LEO definition in Fig. 2.14 of a single annual report, identify the unique 2028 launcher family leader by payload mass. Remove that family in both years. Require greater remaining mass in 2028 than 2027. Ties for first, changed groups or inadequate precision leave it open."
+    ],
+    "source": [
+      "ESA · Annual Space Environment Report · Section 2.5, Fig. 2.14 lower panel, payload mass by launcher family",
+      "ESA · Annual Space Environment Report · Section 2.5, Fig. 2.14 lower panel, payload mass by launcher family"
+    ],
+    "links": [
+      "https://www.sdo.esoc.esa.int/environment_report/Space_Environment_Report_latest.pdf#page=35"
+    ],
+    "references": [
+      {
+        "title": "ESA’s Annual Space Environment Report",
+        "publisher": "European Space Agency",
+        "date": "2026-09-08",
+        "grade": "B",
+        "locator": "Section 2.5, Figs. 2.13–2.14, pp. 35–36 (rolling release)",
+        "url": "https://www.sdo.esoc.esa.int/environment_report/Space_Environment_Report_latest.pdf#page=35"
+      }
+    ],
+    "parent": "H1K-0779",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01070",
+    "domain": 9,
+    "tag": [
+      "天文观测",
+      "Astronomy"
+    ],
+    "title": [
+      "微引力透镜发现的新行星会多于径向速度法吗？",
+      "Will microlensing discover more planets than radial velocity searches?"
+    ],
+    "why": [
+      "两种方法对不同行星系统的灵敏度不同。发现数量也取决于巡天安排，不能据此推断行星的真实丰度。",
+      "The techniques favor different planetary systems. Survey schedules also affect discovery counts, limiting inferences about true abundance."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "在核验截止日的NASA PSCompPars中取发现年为2028、争议标识为0的行星，按行星名去重。首次发现方法为Microlensing的数量须严格超过Radial Velocity，不按后续观测标识计数。目录缺失则未决。",
+      "At review close, select PSCompPars records with disc_year 2028 and pl_controv_flag 0. Deduplicate by pl_name. Require more Microlensing than Radial Velocity entries in discoverymethod, ignoring subsequent observation flags. An unavailable catalog leaves it open."
+    ],
+    "source": [
+      "NASA Exoplanet Archive · Planetary Systems Composite Parameters · disc_year, pl_controv_flag, pl_name and discoverymethod",
+      "NASA Exoplanet Archive · Planetary Systems Composite Parameters · disc_year, pl_controv_flag, pl_name and discoverymethod"
+    ],
+    "links": [
+      "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+    ],
+    "references": [
+      {
+        "title": "Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions",
+        "publisher": "NASA Exoplanet Archive · Caltech/IPAC",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "PSCompPars · pl_name, pl_controv_flag, disc_year, discoverymethod, tran_flag",
+        "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+      }
+    ],
+    "parent": "H1K-0788",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01071",
+    "domain": 9,
+    "tag": [
+      "天文观测",
+      "Astronomy"
+    ],
+    "title": [
+      "有多少引力波事件会在另一次事件的前后一天内发生？",
+      "What share of gravitational-wave events will occur within a day of another event?"
+    ],
+    "why": [
+      "密集到来的事件会让后续观测争用望远镜时间。探测器停机及目录更新也会改变可见的密集程度。",
+      "Closely spaced events can compete for telescope time. Detector downtime and catalog revisions affect apparent clustering."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取核验截止日GWTC全部分页，同一事件名保留最高版本。按GPS时间换算UTC，取2028年事件。报其中与同年另一事件相距不超过86400秒者的百分比，每例只计一次，无事件则未决。",
+      "At review close, use all GWTC pages and keep the highest version per event name. Select UTC 2028 by converting GPS times. Report the percentage with another 2028 event within 86,400 seconds in either direction. Count each event once. No events leaves it open."
+    ],
+    "source": [
+      "Gravitational Wave Open Science Center · GWTC Catalog Event List · results.name, version, gps and next",
+      "Gravitational Wave Open Science Center · GWTC Catalog Event List · results.name, version, gps and next"
+    ],
+    "links": [
+      "https://gwosc.org/api/v2/catalogs/GWTC/events?format=api"
+    ],
+    "references": [
+      {
+        "title": "GWOSC API · Catalog Event List",
+        "publisher": "Gravitational Wave Open Science Center",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "GWTC, results.name, version, gps and next page",
+        "url": "https://gwosc.org/api/v2/catalogs/GWTC/events?format=api"
+      }
+    ],
+    "parent": "H1K-0799",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01072",
+    "domain": 9,
+    "tag": [
+      "材料产业化",
+      "Advanced materials"
+    ],
+    "title": [
+      "到2028年底，大型晶硅组件的效率纪录会保持多少个月？",
+      "How many months old will the large crystalline silicon module efficiency record be at the end of 2028?"
+    ],
+    "why": [
+      "纪录保持时间衡量认证前沿的更新速度。测试机构记录的测量月份可能早于榜单发布日期。",
+      "Record age tracks the pace of certified advances. The laboratory measurement month may precede publication."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "numeric",
+    "deadline": "2031-12-31",
+    "rule": [
+      "取NLR截至2028年12月测量的大型、单结、非聚光晶硅组件，只用总面积口径。找出Combined Efficiency最高值首次测得的年月，报从该月到2028年12月的月份差，同月为零。无该类记录或月份不明则未决。",
+      "Use NLR large single-junction, non-concentrating crystalline silicon modules measured by December 2028 on a total-area basis. Find the earliest measurement month attaining the highest Combined Efficiency. Report calendar months to December 2028, zero if the same month. No entries or unknown month leaves it open."
+    ],
+    "source": [
+      "NLR · Solar Module Efficiency Data Guide · Measurement Date p. 2, size p. 5, Combined Efficiency and Types of Areas p. 6",
+      "NLR · Solar Module Efficiency Data Guide · Measurement Date p. 2, size p. 5, Combined Efficiency and Types of Areas p. 6"
+    ],
+    "links": [
+      "https://www.nlr.gov/pv/module-efficiency",
+      "https://www.nlr.gov/docs/libraries/pv/solar-module-efficiency-data-guide.pdf#page=5"
+    ],
+    "references": [
+      {
+        "title": "Champion Photovoltaic Module Efficiency Chart",
+        "publisher": "National Laboratory of the Rockies",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "Module Chart Explanatory Notes, semiconductor families and module area clusters",
+        "url": "https://www.nlr.gov/pv/module-efficiency"
+      },
+      {
+        "title": "Solar Module Efficiency Data Guide",
+        "publisher": "National Laboratory of the Rockies",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "Size and Group on p. 5, Types of Areas on p. 6",
+        "url": "https://www.nlr.gov/docs/libraries/pv/solar-module-efficiency-data-guide.pdf#page=5"
+      }
+    ],
+    "parent": "H1K-0820",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01073",
+    "domain": 3,
+    "tag": [
+      "冲突",
+      "Conflict"
+    ],
+    "title": [
+      "联合国单独派遣警员会在人头减少时占比反而上升吗？",
+      "Will individually deployed UN police gain share despite a drop in headcount?"
+    ],
+    "why": [
+      "建制警察力量收缩得更快时，单独派遣的比例可上升。警力结构变化不代表警务服务的绝对扩张。",
+      "A faster contraction of formed units can lift the individual share. A change in staffing mix alone does not establish greater policing capacity."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "比较联合国所有行动2027年和2028年12月末人数。单独派遣人数须下降，同时其占单独派遣与建制警察人数之和的比例须严格上升。任一年缺数或分母为零则未决。",
+      "Compare December month-end headcounts across all UN operations in 2027 and 2028. Require fewer Individual Police but a larger fraction of the combined Individual Police and Formed Police Units headcount in 2028. Missing counts or a zero denominator leave it open."
+    ],
+    "source": [
+      "United Nations Peacekeeping · Monthly Summary of Military and Police Contributions to United Nations Operations · December, Individual Police and Formed Police Units",
+      "United Nations Peacekeeping · Monthly Summary of Military and Police Contributions to United Nations Operations · December, Individual Police and Formed Police Units"
+    ],
+    "links": [
+      "https://peacekeeping.un.org/sites/default/files/msr_93_december_2025.pdf#page=1"
+    ],
+    "references": [
+      {
+        "title": "Monthly Summary of Military and Police Contributions to United Nations Operations",
+        "publisher": "United Nations Peacekeeping",
+        "date": "2025-12-31",
+        "grade": "A",
+        "locator": "December, personnel type rows for Individual Police and Formed Police Units",
+        "url": "https://peacekeeping.un.org/sites/default/files/msr_93_december_2025.pdf#page=1"
+      }
+    ],
+    "parent": "H1K-0854",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "H10K-01074",
+    "domain": 10,
+    "tag": [
+      "气候",
+      "Climate"
+    ],
+    "title": [
+      "2028年绿色气候基金每次批准纯减缓项目时都会同时批准纯适应项目吗？",
+      "Will every 2028 Green Climate Fund Board meeting with a mitigation-only approval also approve an adaptation-only project?"
+    ],
+    "why": [
+      "年度合计会掩盖项目获批机会的时间分布。同一次会议覆盖两类项目，也可能存在很大的资金差距。",
+      "Annual totals hide how approval opportunities are distributed through the year. Approving both themes at a meeting can still leave a funding imbalance."
+    ],
+    "window": [
+      "2027—2028 年",
+      "2027–2028"
+    ],
+    "end": 2028,
+    "kind": "binary",
+    "deadline": "2031-12-31",
+    "rule": [
+      "按项目编号去重，取2028年首次获批项目，排除跨主题，按董事会会议编号分组。每个含纯减缓项目的会议须有至少一个纯适应项目。全年无纯减缓项目或缺失字段可能改变判定则未决。",
+      "Deduplicate projects first approved in 2028 by reference, exclude cross-cutting projects and group by Board meeting. Every meeting with a mitigation-only approval must also have an adaptation-only approval. No mitigation-only approvals or decisive missing fields leave it open."
+    ],
+    "source": [
+      "Green Climate Fund · Open Data Library · Approved Projects, Ref #, BM and Theme",
+      "Green Climate Fund · Open Data Library · Approved Projects, Ref #, BM and Theme"
+    ],
+    "links": [
+      "https://data.greenclimate.fund/public/data/projects"
+    ],
+    "references": [
+      {
+        "title": "Databases | GCF Open Data Library",
+        "publisher": "Green Climate Fund",
+        "date": "n.d.",
+        "grade": "A",
+        "locator": "Approved Projects table, Ref #, BM, Theme and FA Financing",
+        "url": "https://data.greenclimate.fund/public/data/projects"
+      }
+    ],
+    "parent": "H1K-0878",
+    "featured": false,
+    "version": "0.3",
+    "date": "2026-12-31"
   }
 ]

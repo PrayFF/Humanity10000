@@ -1,5 +1,33 @@
 # Public release review / 公开发布检查
 
+## Detail batch v0.3 and source review · 2026-12-31
+
+[中文来源复核](https://prayff.github.io/Humanity10000/review/?lang=zh) · [Source checks](https://prayff.github.io/Humanity10000/review/?lang=en) · [Discussion pilots](https://prayff.github.io/Humanity10000/community/)
+
+The 32 new drafts, H10K-01043 through H10K-01074, bring the public catalog to 1,074. It contains 816 binary, 149 numeric, 108 qualitative and one categorical question. The detailed layer has 74 of 9,000 entries. Earlier question records and permanent links remain intact. The 8,926 future entries are unfilled.
+
+本次为 94 题另记来源复核说明，包括 56 道系统题和 38 道细分题。其中 75 道观察期止于 2027 或 2028 年，另有 19 道共用相关欧洲统计表。复核按问题判据逐项进行，依据已有表、技术说明或制度文本。55 个不同书目链接可能共享原始资料，不能视为 55 个独立证据。尚有 832 道系统题既无单独背景书目也未纳入本批。核实当前字段不保证未来发布，也不代表已知预测结果。
+
+|Current source fit / 当前资料|Count / 数量|Meaning / 含义|
+|---|---:|---|
+|[Fields match · 字段匹配](https://prayff.github.io/Humanity10000/browse/?review=matched)|51|Existing fields support the test. 结果须用未来资料复核。|
+|[Partial fit · 部分核实](https://prayff.github.io/Humanity10000/browse/?review=partial)|38|Check availability, exact definitions, joins or coverage. 仍需核对口径、配对或覆盖。|
+|[Evidence gap · 资料缺口](https://prayff.github.io/Humanity10000/browse/?review=gap)|5|A combined measure or incompatible age band prevents direct resolution. 不得用邻近组或合并项强行判定。|
+
+The five gaps concern text generation alone (0153), R&D alone (0157), purchases of ready-made software (0158) and two missing age bands (0235, 0236). The [Eurostat migration note, Annex I, p. 6](https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6) maps the archived enterprise dataset to multiple tables. The [part-time reasons table](https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table) reports percentages. Headcounts require comparable population totals and a rounding check. See each question for bilingual limitations, edition, publisher, title and locator. Some dynamic tables and document previews support only partial verification.
+
+本次新增 33,840 对比较，累计 576,201 对。中英文标题与判据分别归一化后均无精确重复。中文标题或判据双字组、英文标题去停用词后的词集，三者任一 Dice 系数达到 0.55 即复核。三对都约 0.556，判定对象见下表。相似度不能排除所有语义重叠或共同冲击。
+
+|IDs|Different outcomes / 区分|
+|---|---|
+|01054 / 0434|Master’s pay and unemployment vs associate unemployment · 硕士薪酬与就业双判据、副学士失业率|
+|01057 / 0595|Within-year approval date vs country of first approval · 年内批准时间、首次批准地|
+|01061 / 0670|Convergence in electric market shares vs unit sales growth · 车型电动化率收敛、销量增量|
+
+This release adds original writing, source metadata and links, scripts and generated static pages. Third-party tables, copies of papers, account information and experimental submissions are excluded. No additional license has been adopted. Coverage checks include allowed paths, common secret patterns, local links, question IDs, search index, source notes, discussion links and sitemap. Browser regression covers language switching, small screens, filters, paging, sharing and direct navigation. Checks do not certify every external link or validate every interpretation.
+
+本次新增内容限原创题目、译文、审核说明、书目定位、代码及静态页面。外部资料各自适用原站条款。未复制数据集或研究原件。讨论页链接四个试点及十领域和研究方法标签。标签用于检索，GitHub 原生分类保持原状。
+
 ## Core v1.0 · 2026-12-30
 
 100 original Chinese questions with editorial English translations. Ten per field. 62 binary tests, 8 numeric outcomes and 30 unscored qualitative inquiries in 44 topic groups. All 100 have bilingual rationale, time windows, rules and resolution locators. There are 21 without separate background references. For question 61 the sample list needs verification before any public resolution.

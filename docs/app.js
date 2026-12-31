@@ -27,7 +27,7 @@ if($('#share')) $('#share').onclick=async()=>{
 };
 const cache=new Map();
 function load(part){
-  if(!cache.has(part)) cache.set(part,fetch(root+'index/'+part+'.json').then(r=>{
+  if(!cache.has(part)) cache.set(part,fetch(root+'index/'+part+'.json?v=4').then(r=>{
     if(!r.ok) throw Error(r.status);return r.json();
   }).catch(e=>{cache.delete(part);throw e}));
   return cache.get(part);
@@ -37,13 +37,14 @@ const words=s=>s.normalize('NFKC').toLowerCase().match(/[a-z0-9]+|[一-鿿]+/gu)
 const fail=()=>count.textContent=T('索引加载失败，请刷新重试。','Index unavailable. Please reload.');
 let serial=0,timer;
 async function browse(){
-  const {domains,tags,kinds,rows}=await load('meta');
+  const {domains,tags,kinds,checks,rows}=await load('meta');
   function setup(){
     const options={
       tier:[100,1000,10000].map(v=>[v,'Humanity '+v.toLocaleString('en')]),
       domain:domains.map((d,i)=>[i+1,d[j]]),tag:tags.map((d,i)=>[i,d[j]]),
       end:[...new Set(rows.map(r=>r[2]))].sort().map(y=>[y,y]),
-      kind:Object.entries(kinds).map(([k,v])=>[k,v[j]])
+      kind:Object.entries(kinds).map(([k,v])=>[k,v[j]]),
+      review:[['checked',T('本批全部','All checked')],...Object.entries(checks).map(([k,v])=>[k,v[j]])]
     };
     for(let [key,values] of Object.entries(options)){
       const select=form.elements[key];
@@ -63,6 +64,8 @@ async function browse(){
     $('#scope').hidden=!allowScope;
     const minimum=allowScope&&qp.get('added')==='1'?limit/10:0;
     let hits=rows.map((_,i)=>i).filter(i=>i>=minimum&&i<limit&&['domain','tag','end','kind','featured'].every((key,x)=>!qp.get(key)||String(rows[i][x])===qp.get(key)));
+    const check=qp.get('review');
+    if(check) hits=hits.filter(i=>check==='checked'?rows[i][5]!=='outside':rows[i][5]===check);
     async function posting(g){
       const b=[...g].reduce((n,c)=>n+c.codePointAt(0),0)%256;
       const data=await load('s'+b);
@@ -81,6 +84,7 @@ async function browse(){
       const data=await item(i),r=rows[i],a=node('a','','row');
       a.href=root+'q/'+data[0]+'/';
       a.append(node('small',data[0]),node('strong',data[j+1]),node('em',tags[r[1]][j]),node('small',r[2]),node('span','↗','arrow'));
+      if(check&&check!=='outside') a.querySelector('em').append(node('span',checks[r[5]][j],'review-label'));
       return a;
     }));
     if(seq!==serial)return;
@@ -98,7 +102,7 @@ async function browse(){
   }
   form.onsubmit=e=>e.preventDefault();
   form.oninput=()=>{
-    for(const k of ['domain','tier','tag','end','kind','featured','added','q','page'])qp.delete(k);
+    for(const k of ['domain','tier','tag','end','kind','featured','review','added','q','page'])qp.delete(k);
     for(const [k,v] of new FormData(form))if(v)qp.set(k,v);
     if(!['1000','10000'].includes(qp.get('tier'))){
       form.elements.added.checked=false;

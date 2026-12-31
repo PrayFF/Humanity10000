@@ -1,0 +1,1673 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "H1K-0118",
+      "status": "partial",
+      "note": [
+        "表6按全体成年人统计月均笔数，信用卡与签账卡合并列示。合计超过借记卡不能证明信用卡单独超过，缺少可分明细且不能定向时未决。预付卡另列。",
+        "Table 6 reports monthly counts per adult. Credit and charge cards share a row. A combined lead over debit does not establish a credit-only lead. Leave open if the breakdown is unavailable and the ordering cannot be inferred. Prepaid is separate."
+      ],
+      "refs": [
+        {
+          "title": "2024 Survey and Diary of Consumer Payment Choice: Summary Results",
+          "publisher": "Federal Reserve Bank of Atlanta",
+          "date": "2025-05-01",
+          "locator": "No. 25-1, pp. 9–10, payment counts and Table 6",
+          "grade": "A",
+          "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/banking/consumer-payments/survey-diary-consumer-payment-choice/2024/sdcpc_2024_report.pdf#page=10"
+        },
+        {
+          "title": "2024 S-DCPC Tables",
+          "publisher": "Federal Reserve Bank of Atlanta",
+          "date": "n.d.",
+          "locator": "Table 6, p. 7, Number per consumer, Credit or charge",
+          "grade": "A",
+          "url": "https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/banking/consumer-payments/survey-diary-consumer-payment-choice/2024/dcpc2024_tables_for_web.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0121",
+      "status": "partial",
+      "note": [
+        "文本总榜能核对分数点估计，排名区间或开放模型筛选榜不能替代总榜。须逐一核验最高分版本有无完整权重公开下载，许可标签本身不足为证。",
+        "Use point scores on the full text leaderboard. Neither rank intervals nor a filtered open-model board establishes the maximum. Verify that complete weights are publicly downloadable for the exact top-scoring version. A license label alone is insufficient."
+      ],
+      "refs": [
+        {
+          "title": "Text Arena: LLM Rankings & AI Model Benchmarks",
+          "publisher": "Arena",
+          "date": "2026-12-28",
+          "grade": "A",
+          "locator": "Overall, Score and Confidence Intervals on Arena Score",
+          "url": "https://arena.ai/leaderboard/chat/text"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0124",
+      "status": "partial",
+      "note": [
+        "官方说明确认原集有500题，榜单也收录多次生成和复核系统。仅凭最高解决率无法还原单次解决数，须核验运行协议和原题逐题记录。",
+        "The original set contains 500 tasks. The board also admits systems with multiple rollouts and review. The highest resolution rate alone cannot establish a single-attempt count. Check the run protocol and instance-level results on the original set."
+      ],
+      "refs": [
+        {
+          "title": "SWE-bench Verified",
+          "publisher": "SWE-bench",
+          "date": "2024-08",
+          "grade": "A",
+          "locator": "Overview, dataset size and leaderboard system types",
+          "url": "https://www.swebench.com/verified"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0136",
+      "status": "partial",
+      "note": [
+        "报告的论文图限计算机科学，论文与授权专利图都展示选定地区。卷年也可能晚于统计年。若底表不足以确定同年两项的唯一国家首位，应保留未决。",
+        "The publication chart covers computer science. Both it and the patent grant chart show selected geographies. The report year may lag the data year. Leave unresolved if the underlying tables cannot identify a unique country leader on each measure for the same year."
+      ],
+      "refs": [
+        {
+          "title": "Artificial Intelligence Index Report 2025",
+          "publisher": "Stanford HAI",
+          "date": "2025",
+          "grade": "B",
+          "locator": "Chapter 1 PDF, pp. 11 and 21, AI publications in CS and granted AI patents by selected areas",
+          "url": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter1_final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0141",
+      "status": "matched",
+      "note": [
+        "结果表提供场景、单位和加速器型号。以同一轮次、工作负载和精度分别取两场景最高值，再按加速器型号核对制造商。整机提交者可能与芯片厂商不同。",
+        "The results expose scenario, units and accelerator model. Identify each scenario leader separately within the same round, workload and accuracy class. Map the accelerator model to its manufacturer, which may differ from the system submitter."
+      ],
+      "refs": [
+        {
+          "title": "Benchmark MLPerf Inference: Datacenter",
+          "publisher": "MLCommons",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "V6.1, Closed division, Available systems, Submitter, Software, Accelerator and Count",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/"
+        },
+        {
+          "title": "inference_results_v6.1/summary.csv",
+          "publisher": "MLCommons",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Division, Availability, MlperfModel, Scenario, Result, Units, accelerator_model_name, total_accelerators and framework",
+          "url": "https://github.com/mlcommons/inference_results_v6.1/blob/main/summary.csv"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0145",
+      "status": "partial",
+      "note": [
+        "汇总表可查总卡数与框架，框架同名仍可能使用不同库版本。须查提交详情配对软件栈，若无法确认一致则未决。主机和互联差异也可能带来增益。",
+        "The summary gives total accelerator count and framework. Matching framework names can hide different library versions. Check submission details for the same software stack and leave uncertain matches unresolved. Host or interconnect changes may also explain gains."
+      ],
+      "refs": [
+        {
+          "title": "Benchmark MLPerf Inference: Datacenter",
+          "publisher": "MLCommons",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "V6.1, Closed division, Available systems, Submitter, Software, Accelerator and Count",
+          "url": "https://mlcommons.org/benchmarks/inference-datacenter/"
+        },
+        {
+          "title": "inference_results_v6.1/summary.csv",
+          "publisher": "MLCommons",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Division, Availability, MlperfModel, Scenario, Result, Units, accelerator_model_name, total_accelerators and framework",
+          "url": "https://github.com/mlcommons/inference_results_v6.1/blob/main/summary.csv"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0151",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_aits。查10至49人企业的任一技术比例。以全部合资格企业为分母，不能限定为有互联网接入的企业。",
+        "Following archival, use isoc_e_aits. Use any AI among all eligible firms with 10–49 workers. Restricting the denominator to connected firms would change the comparison."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of AI technology and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aits, 10–49, ANY, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aits",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0152",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_aits。按统一行业范围比较三个互斥规模组的百分点距离。10至249人的汇总组包含中型企业，不能用作小企业组。",
+        "Following archival, use isoc_e_aits. Compare percentage-point distances across three disjoint size classes. The 10–249 aggregate includes medium firms and cannot represent small firms."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of AI technology and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aits, 10–49, 50–249, GE250, ANY, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aits",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0153",
+      "status": "gap",
+      "note": [
+        "原表归档后改查 isoc_e_aits。NLG简写字段同时包含书面和口语，2026年方法说明还包括代码。与文本挖掘比较时，合并比例更高不能证明仅生成文字的比例更高。缺分项且无法判明方向时未决。",
+        "Following archival, use isoc_e_aits. The NLG label includes writing and speech. The 2026 methods also include code. A combined lead over text mining cannot establish a text-only lead. Leave open if the breakdown is missing and the direction unknown."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of AI technology and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aits, GE10, NLG, TM, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aits",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        },
+        {
+          "title": "1 in 3 EU businesses used AI in 2026",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "What are the most used AI technologies? and methodological notes, isoc_e_aits",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0154",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_aits。AR指基于环境观测自主决策的物理移动，IR为图像识别。两个比例可重叠，不能相加推断采用企业数。",
+        "Following archival, use isoc_e_aits. AR identifies autonomous physical movement and IR image recognition. Firms may report both. Adding their shares cannot recover a count of adopters."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of AI technology and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aits, GE10, AR, IR, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aits",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0155",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_aips。生产过程与营销销售属于用途。核对两者使用同一总体，企业可多选，不能由使用率推断预算。",
+        "Following archival, use isoc_e_aips. Production and marketing or sales are purposes. Use a common population. Multiple answers are possible and do not measure spending."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by purpose and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aips, GE10, PRD, MKTG_SLS, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aips/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aips",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0156",
+      "status": "partial",
+      "note": [
+        "原表归档后改查 isoc_e_aips。新表把财务项简写为FIN。仍须核对问卷是否保留会计和控制活动，避免将项目缩窄后直接比较。",
+        "Following archival, use isoc_e_aips. The new table uses FIN for financial purposes. Check whether the questionnaire still includes accounting and controlling before comparing it with management."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by purpose and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aips, GE10, ORG_BAM, FIN, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aips/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aips",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0157",
+      "status": "gap",
+      "note": [
+        "原表归档后改查 isoc_e_aips。新表将研发与创新活动合并。合并项高于物流仍可能只是非研发创新较多。未能分离且不能定向时未决。",
+        "Following archival, use isoc_e_aips. The new series pools R&D with innovation. Non-R&D innovation could explain a combined lead over logistics. Without a breakdown or conclusive bound, leave open."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by purpose and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aips, GE250, RND_INN_ACT, LOG, PC_ENT",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aips/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aips",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0158",
+      "status": "gap",
+      "note": [
+        "原表归档后改查 isoc_e_aias。表中有员工开发和外部开发，但开源和闭源使用均包括免费与付费情形。外部开发也可能是定制，不能代替直接购买即用产品。",
+        "Following archival, use isoc_e_aias. The table distinguishes staff from external developers. Open and closed software both include free and paid use. External development may be bespoke and cannot identify purchases of ready-to-use products."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of acquisition and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aias, GE10, AI_DEV_SAL, AI_DEV_EPROV, OSAI_USE, CSAI_USE",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aias/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aias",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0159",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_airnus。用曾考虑采用群体中的原因比例。法律后果不明确有单独选项，不能和隐私顾虑合计。",
+        "Following archival, use isoc_e_airnus. Use reason shares among firms that considered adoption. Unclear legal consequences are distinct from privacy concerns."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises that have ever considered using AI, by reason of not using it and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_airnus, GE10, LCLRY_LEG, HCOST, PC_ENT_AI_EC",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_airnus",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0160",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_airnus。10至49人组分别列出数据问题和专业能力不足。不能把分母换成全部未采用企业。",
+        "Following archival, use isoc_e_airnus. The 10–49 group reports data problems and missing expertise separately. Retain the population that considered adoption."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises that have ever considered using AI, by reason of not using it and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_airnus, 10–49, DIF_AVL_QUAL, LEXPT_RLV, PC_ENT_AI_EC",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_airnus",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0163",
+      "status": "matched",
+      "note": [
+        "第50条分别规定提供者的机器可读标记与部署者对特定公共利益文本的披露。核验终年生效正文、可见性和编辑责任例外，不能把技术标记当作读者提示。",
+        "Article 50 distinguishes machine-readable marking by providers from disclosure by deployers for certain public-interest texts. Check the year-end text in force, visibility requirements and editorial exceptions. Technical marking alone does not show that readers receive a notice."
+      ],
+      "refs": [
+        {
+          "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems",
+          "publisher": "European Commission · AI Act Service Desk",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Article 50(2), (4) and (5), Regulation (EU) 2024/1689",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0173",
+      "status": "matched",
+      "note": [
+        "公开摘要在同一版列出农业与专业服务机器人整体销量增速，医疗另列。须核对销售统计年和样本，不能用不同版销量相除，也不能把租赁机队增幅算作销量。",
+        "A public summary reports unit-sales growth for agriculture and professional service robots in one edition, with medical robots separate. Verify the sales year and common sample. Do not divide levels across editions or substitute growth in rental fleets."
+      ],
+      "refs": [
+        {
+          "title": "Executive Summary World Robotics 2025 – Service Robots",
+          "publisher": "International Federation of Robotics",
+          "date": "2025",
+          "grade": "B",
+          "locator": "Page 1, worldwide sales and agriculture (AP1), reference year 2024",
+          "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Service_Robots.pdf"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0181",
+      "status": "matched",
+      "note": [
+        "欧盟调查已分别公布16至74岁受访者调查前三个月内工作与个人用途的比例。同一人可有多种用途，须保持全体居民分母，不能改为在职者或已使用者。",
+        "The EU survey reports work and personal use in the preceding three months for people aged 16–74. Purposes can overlap. Keep the full age-group denominator, without restricting it to employed people or existing users."
+      ],
+      "refs": [
+        {
+          "title": "Nearly half of the people in the EU use generative AI",
+          "publisher": "Eurostat",
+          "date": "2026-12-17",
+          "grade": "A",
+          "locator": "Opening paragraph and methodological notes, isoc_ai_iaiu",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0221",
+      "status": "matched",
+      "note": [
+        "表1同时列出两种活动。取总人口日均小时，两项都乘60换成分钟。若改用活动参与者均值，排序可能逆转。",
+        "Table 1 lists both activities. Use population averages and multiply hours by 60. Conditioning on participation can reverse their ranking."
+      ],
+      "refs": [
+        {
+          "title": "Table 1. Time spent in primary activities and percent of the civilian population engaging in each activity, averages per day by sex, 2025 annual averages",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-06-25",
+          "locator": "Housework and Food preparation and cleanup, population averages",
+          "grade": "A",
+          "url": "https://www.bls.gov/news.release/atus.t01.htm"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0231",
+      "status": "matched",
+      "note": [
+        "同一兼职总体下两种原因的人数排序可以用比例排序判断。若比例因舍入相同，须查更精确数据。",
+        "Shares rank headcounts when both reasons use the same part-time population. Check greater precision if rounding creates a tie."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y15-64, FAM_CARE, NF_FTJOB",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0232",
+      "status": "matched",
+      "note": [
+        "2025年55至64岁组将其他家庭与其他个人原因分开。把两项与照护相加。不得再叠加旧合并项。",
+        "For ages 55–64 the 2025 edition separates other family and personal reasons. Add these to care once and omit the legacy combined category."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y55-64, ILL_DIS_OWN, FAM_CARE, FAM_OTH, PER_OTH",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0233",
+      "status": "matched",
+      "note": [
+        "表中15至24岁组给出教育或培训为首要原因的比例。分母为该年龄组兼职者，不能用全体在校生。",
+        "The 15–24 row measures education or training as the main reason. Its denominator comprises part-time workers in that age group, not students."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y15-24, EDUC_TNG, PC",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0234",
+      "status": "matched",
+      "note": [
+        "男女均有照护原因字段。按各自兼职人数计算占比，再比较绝对百分点差，不应用男女总人数作为分母。",
+        "Care is reported for both sexes. Compare the absolute percentage-point gap using each group’s part-time workforce as its denominator."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, F and M, Y15-64, FAM_CARE, PC",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0235",
+      "status": "gap",
+      "note": [
+        "问卷有找不到全职选项，但2025年公开表没有25至54岁这一组。25至49岁与25至59岁互相重叠，不能直接拼出目标组。需同口径定制表或合规微观估计。",
+        "The survey identifies inability to find full-time work. The 2025 table lacks ages 25–54. Overlapping 25–49 and 25–59 bands cannot recover that group. A matching tabulation or permitted microdata estimate is needed."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, F and M, NF_FTJOB, no Y25-54 in 2025",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "EU-LFS explanatory notes from Q1 2021 onwards",
+          "publisher": "Eurostat",
+          "date": "2026-01-14",
+          "locator": "p. 132, FTPTREAS, filter and response 6",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/documents/1978984/6037342/EU-LFS%20Explanatory%20notes%20from%20Q1%202021%20onwards.pdf#page=132"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0236",
+      "status": "gap",
+      "note": [
+        "现有表没有35至44岁组，且只报比例。不能用较宽年龄组或教育主因比例的增减替代目标人数变化。",
+        "The current table lacks ages 35–44 and reports only percentages. Neither a broader age band nor a change in the education share measures the requested headcount."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, EDUC_TNG, no Y35-44 in 2025",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "Employed persons by professional status and full-time/part-time employment",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_eftpt, EMP, PT, THS_PER, age bands",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_eftpt/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0237",
+      "status": "partial",
+      "note": [
+        "原因表只报比例。若两张表总体一致，可将找不到全职的百分比乘以兼职总人数再除100估算千人。需说明舍入区间，无法得到目标精度则未决。",
+        "The reasons table reports percentages. With matching populations, multiply the percentage by total part-time employment in thousands and divide by 100. Record rounding bounds and leave open if precision is inadequate."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y15-64, NF_FTJOB, PC",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "Employed persons by professional status and full-time/part-time employment",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_eftpt, EMP, PT, THS_PER, age bands",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_eftpt/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0238",
+      "status": "partial",
+      "note": [
+        "须逐国核对兼职总人数与原因百分比，再确定前三国。仅按比例排名会忽略国家规模，缺值或舍入若能改变结论则未决。",
+        "Match total part-time employment with reason shares for each member before ranking. Ranking percentages ignores country size. Decisive missing cells or rounding leave this open."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y15-64, NF_FTJOB by member state",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "Employed persons by professional status and full-time/part-time employment",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_eftpt, EMP, PT, THS_PER, age bands",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_eftpt/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0239",
+      "status": "partial",
+      "note": [
+        "两年的兼职总人数可变化。需分年核对兼职人数与原因口径，分别换算后再判升降。若舍入区间重叠且无法判定就未决。",
+        "Part-time employment can change between years. Match definitions and convert shares to counts in each year before comparing. Leave unresolved if rounding bounds prevent ordering."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, T, Y15-64, ILL_DIS_OWN, NF_FTJOB",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "Employed persons by professional status and full-time/part-time employment",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_eftpt, EMP, PT, THS_PER, age bands",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_eftpt/default/table"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0240",
+      "status": "partial",
+      "note": [
+        "主因表只记录一个理由，无法辨别有照护责任者在支持条件改变后是否愿意增加工时。仍要查增加工时意愿与照护选择的交叉证据，保留定性讨论。",
+        "A single reason does not reveal how carers would respond to more support. Seek joint evidence on desired hours and care choices. Keep the inquiry qualitative."
+      ],
+      "refs": [
+        {
+          "title": "Persons in part-time employment by main reason",
+          "publisher": "Eurostat",
+          "date": "2026-12-11",
+          "grade": "A",
+          "locator": "lfsa_epgar, Main reason and EU-LFS FTPTREAS",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_epgar/default/table"
+        },
+        {
+          "title": "EU-LFS explanatory notes from Q1 2021 onwards",
+          "publisher": "Eurostat",
+          "date": "2026-01-14",
+          "locator": "p. 132, FTPTREAS, filter and response 6",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/documents/1978984/6037342/EU-LFS%20Explanatory%20notes%20from%20Q1%202021%20onwards.pdf#page=132"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0245",
+      "status": "partial",
+      "note": [
+        "行业目录有金融保险部门。尚未确认其软件开发职业单元是否公开。应用同月行业和全国就业人数之比，不能把披露不全的子行业当作全行业。",
+        "The directory lists finance and insurance, but the specific developer cell remains unconfirmed. Compare employment in that sector with national employment in the occupation for the same month. An incomplete set of subsectors is insufficient."
+      ],
+      "refs": [
+        {
+          "title": "May 2025 National Industry-Specific Occupational Employment and Wage Estimates",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-05-15",
+          "locator": "Sector 52, Finance and Insurance, NAICS 521–525",
+          "grade": "A",
+          "url": "https://www.bls.gov/oes/2025/may/oessrci.htm"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0433",
+      "status": "matched",
+      "note": [
+        "表5.1按最高学历列出全职工薪雇员的通常周薪中位数。高中组不含部分大学经历者。2025年表只含11个月，说明年度覆盖需另查。",
+        "Table 5.1 separates high school graduates from workers with some college. Use median usual weekly earnings for full-time wage and salary workers. The 2025 edition covered just eleven months, so check year coverage."
+      ],
+      "refs": [
+        {
+          "title": "Education pays",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-09-01",
+          "locator": "Table 5.1, median usual weekly earnings and CPS note",
+          "grade": "A",
+          "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0591",
+      "status": "matched",
+      "note": [
+        "CDER清单有品名、活性成分和批准日。计数以正式年度清单为准，交叉核对年报总数。已上市药品新增适应证不能算作首批新药。",
+        "The CDER list gives product names, ingredients and approval dates. Check its count against the annual report and exclude new indications for existing products."
+      ],
+      "refs": [
+        {
+          "title": "Novel Drug Approvals for 2025",
+          "publisher": "US FDA · CDER",
+          "date": "n.d.",
+          "locator": "Approval Date, Active Ingredient and note on prescribing information",
+          "grade": "A",
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+        },
+        {
+          "title": "Advancing Health Through Innovation: New Drug Therapy Approvals 2025",
+          "publisher": "US FDA · CDER",
+          "date": "2026-01",
+          "locator": "p. 8, First-in-Class Drugs",
+          "grade": "A",
+          "url": "https://www.fda.gov/media/190705/download"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0592",
+      "status": "matched",
+      "note": [
+        "年报单列首次采用新作用机制的品种并给出年度分母。按品种数检验是否严格过半，不能靠四舍五入后的比例判断。",
+        "The report identifies first-in-class products and gives the novel-drug denominator. Compare the counts directly to test for a strict majority. A rounded percentage may disguise a tie."
+      ],
+      "refs": [
+        {
+          "title": "Advancing Health Through Innovation: New Drug Therapy Approvals 2025",
+          "publisher": "US FDA · CDER",
+          "date": "2026-01",
+          "locator": "p. 8, First-in-Class Drugs",
+          "grade": "A",
+          "url": "https://www.fda.gov/media/190705/download"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0658",
+      "status": "matched",
+      "note": [
+        "Ember 在 2026 年 7 月调整下载格式。用同版全球年度表中风电、光伏及其他太阳能与需求的太瓦时数，不叠加清洁能源汇总。需求下降时，覆盖比例失去意义。",
+        "Ember revised the download format in July 2026. Use World annual wind, solar and demand in TWh from one edition. Do not add clean generation aggregates. Falling demand makes a coverage ratio uninformative."
+      ],
+      "refs": [
+        {
+          "title": "Yearly Electricity Data",
+          "publisher": "Ember",
+          "date": "2026-12-01",
+          "grade": "B",
+          "locator": "Global CSV · Summary and Data download format update (July 2026), World",
+          "url": "https://ember-energy.org/data/yearly-electricity-data/"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0660",
+      "status": "matched",
+      "note": [
+        "新版表把整体排放强度列在总发电行，单位为克二氧化碳当量每千瓦时。不能简单平均各国或各燃料强度，也不能将仅含二氧化碳的指标直接替代。",
+        "The revised table reports overall intensity on the Total generation row in gCO2e/kWh. Simple averages across countries or fuels and figures covering CO2 alone are unsuitable substitutes."
+      ],
+      "refs": [
+        {
+          "title": "Yearly Electricity Data",
+          "publisher": "Ember",
+          "date": "2026-12-01",
+          "grade": "B",
+          "locator": "Data download format update (July 2026) · World, Total generation, Emissions intensity (gCO2e/kWh)",
+          "url": "https://ember-energy.org/data/yearly-electricity-data/"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0670",
+      "status": "partial",
+      "note": [
+        "IEA 将低速电助力自行车排除在两轮车外。需在同版历史表验证印度两轮、三轮与乘用车销量可比，避免重复加总。现已核车型定义，未逐行核对下载表。",
+        "IEA excludes low-speed assisted bicycles. Check comparable Indian sales of two-wheelers, three-wheelers and cars within the same historical release. Avoid double counting. Mode definitions were checked, but the underlying download was not inspected row by row."
+      ],
+      "refs": [
+        {
+          "title": "Global EV Data Explorer",
+          "publisher": "International Energy Agency",
+          "date": "2026-05-20",
+          "grade": "B",
+          "locator": "Overview · Global EV Outlook 2026 data set, India, historical EV sales",
+          "url": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer"
+        },
+        {
+          "title": "Global EV Outlook 2026 · Trends in other EV modes",
+          "publisher": "International Energy Agency",
+          "date": "2026-05-20",
+          "grade": "B",
+          "locator": "Two- and three-wheelers · India and note 5 on UNECE classes",
+          "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-other-EV-modes"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0675",
+      "status": "matched",
+      "note": [
+        "EIA 的 Operable 表包括备用和停运机组。按电厂及机组编号联表筛选年末 OP 电池，再以合计额定能量除合计额定功率。把单机时长直接平均会高估小机组的影响。建议固定在调查覆盖的美国50州及特区，单列波多黎各，不外推至表外小型电池。",
+        "EIA’s Operable tab includes standby and offline generators. Join on plant and generator IDs, select batteries with year-end status OP and divide total rated energy by total rated power. A simple mean of durations overweights smaller units. Proposed scope is surveyed plants in the 50 states and DC. Keep Puerto Rico separate and avoid extrapolation to uncovered small batteries."
+      ],
+      "refs": [
+        {
+          "title": "Form EIA-860 detailed data with previous form data (EIA-860A/860B)",
+          "publisher": "U.S. Energy Information Administration",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "3_1 Generator and 3_4 Energy Storage · Operable tab descriptions",
+          "url": "https://www.eia.gov/electricity/data/eia860/"
+        },
+        {
+          "title": "Form EIA-860 Instructions · Annual Electric Generator Report",
+          "publisher": "U.S. Energy Information Administration",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "p. 14, Table 4 and line 6 · p. 18, line 34",
+          "url": "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0690",
+      "status": "partial",
+      "note": [
+        "PRIS 机组页分别列首次并网、商业运行和永久关闭日期，前两者可能相隔数月。已通过索引核对示例字段，旧入口重定向后未能核实全球关闭清单，不能用单一机组推算中位数。",
+        "PRIS distinguishes first grid connection, commercial operation and permanent shutdown. The first two can be months apart. Indexed unit details confirm the fields, but the redirected portal did not yield a complete global shutdown list. One unit cannot determine the median."
+      ],
+      "refs": [
+        {
+          "title": "PRIS Analytics",
+          "publisher": "International Atomic Energy Agency",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Reactor 11 · Dates, First Grid Connection and Permanent Shutdown Date (indexed record)",
+          "url": "https://pris-stats.iaea.org/reactor/11"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0700",
+      "status": "matched",
+      "note": [
+        "全球碳计划将国际航空与航运分列为 XIA 和 XIS，排除国内运输。统一使用同版化石二氧化碳年度估计。较近年份含外推，且历史序列存在断点，接近纪录时要复核修订。",
+        "The Global Carbon Project distinguishes international aviation (XIA) and shipping (XIS) from domestic transport. Use one edition of annual fossil CO2 estimates. Recent extrapolations and historical breaks warrant checking revisions near a record."
+      ],
+      "refs": [
+        {
+          "title": "The Global Carbon Project's fossil CO2 emissions dataset",
+          "publisher": "Andrew and Peters · CICERO / Global Carbon Project",
+          "date": "2025-10-22",
+          "grade": "B",
+          "locator": "2025v15 · GCP fossilCO2 PDF, sections 2.2.27 and 5.7 · MtCO2 flat file",
+          "url": "https://zenodo.org/records/17417124"
+        },
+        {
+          "title": "Global Carbon Budget 2025",
+          "publisher": "Global Carbon Project · Earth System Science Data",
+          "date": "2026-05-13",
+          "grade": "B",
+          "locator": "Fossil CO2 methods · international aviation and shipping estimates",
+          "url": "https://essd.copernicus.org/articles/18/3211/2026/"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0702",
+      "status": "partial",
+      "note": [
+        "WMO 对 2025 年的八套资料进行综合，但各资料对当年的排位并不一致。须使用同版年度综合距平和一致基期。尚未核到全历史未舍入的综合表，不能从各条曲线目测破纪录。",
+        "WMO consolidated eight datasets for 2025 whose individual rankings differed. Use annual consolidated anomalies from one edition and one baseline. A full unrounded consolidated series was not verified. Individual plotted curves cannot resolve a close record."
+      ],
+      "refs": [
+        {
+          "title": "WMO confirms 2025 was one of warmest years on record",
+          "publisher": "World Meteorological Organization",
+          "date": "2026-01-14",
+          "grade": "B",
+          "locator": "Consolidated analysis, Figure 1 and methodology · 1850–1900 reference period",
+          "url": "https://wmo.int/news/media-centre/wmo-confirms-2025-was-one-of-warmest-years-record"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0710",
+      "status": "matched",
+      "note": [
+        "WMO 公报按全球大气监视网地面观测给出全球年均浓度。公报发布年与观测年不同，需核实所报年份及 ppm 单位。单站峰值和全球年度增量都不能替代年均水平。",
+        "The WMO bulletin reports annual global surface concentrations from the Global Atmosphere Watch network. Match the observation year, not the publication year, and check ppm. Neither a station peak nor the global annual change gives the mean level."
+      ],
+      "refs": [
+        {
+          "title": "WMO Greenhouse Gas Bulletin - No. 22",
+          "publisher": "World Meteorological Organization",
+          "date": "2026-10-27",
+          "grade": "A",
+          "locator": "Opening analysis · globally averaged surface CO2 for 2025, ppm",
+          "url": "https://wmo.int/resources/publication-series/greenhouse-gas-bulletin/no-22"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0727",
+      "status": "partial",
+      "note": [
+        "FAO 确认年度贸易数据库的覆盖期，但动态表未能展开。复核时须选小麦原粮出口吨数，核对全球分母和地区加总行。出口金额排名可能因单价不同而改变。",
+        "FAO confirms annual trade coverage, but the interactive table did not render. Verify wheat grain export tonnage, the world denominator and exclusions for regional aggregates. Unit prices can change a ranking based on value."
+      ],
+      "refs": [
+        {
+          "title": "Trade of agrifood products – 2000–2024",
+          "publisher": "Food and Agriculture Organization of the United Nations",
+          "date": "2025-12-23",
+          "grade": "B",
+          "locator": "FAOSTAT trade domain · scope and December 2025 release",
+          "url": "https://www.fao.org/statistics/highlights-archive/highlights-detail/trade-of-agrifood-products---2000-2024/"
+        },
+        {
+          "title": "FAOSTAT",
+          "publisher": "Food and Agriculture Organization of the United Nations",
+          "date": "n.d.",
+          "grade": "C",
+          "locator": "Trade · Crops and livestock products, Wheat, Export quantity (t) · table pending verification",
+          "url": "https://www.fao.org/faostat/en/#data/TCL"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0762",
+      "status": "partial",
+      "note": [
+        "审计报告表2按任务订单列授予月份，着陆公告可核实落月日。计算日数还须核对原订单的实际授予日，不能直接采用新闻日期或后续合同修订日。",
+        "Table 2 identifies award months by task order and mission reports confirm landings. Elapsed days require the original award date. Press dates and later contract amendments may differ."
+      ],
+      "refs": [
+        {
+          "title": "NASA’s Commercial Lunar Payload Services Initiative",
+          "publisher": "NASA Office of Inspector General",
+          "date": "2024-06-06",
+          "grade": "A",
+          "locator": "IG-24-013, Table 2, Award Date and vendor task order numbers",
+          "url": "https://oig.nasa.gov/wp-content/uploads/2024/06/final-report-ig-24-013-nasas-commercial-lunar-payload-services-initiative.pdf#page=19"
+        },
+        {
+          "title": "Touchdown! Carrying NASA Science, Firefly’s Blue Ghost Lands on Moon",
+          "publisher": "NASA",
+          "date": "2025-03-02",
+          "grade": "A",
+          "locator": "Opening paragraph, Blue Ghost Mission 1 landing",
+          "url": "https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0765",
+      "status": "matched",
+      "note": [
+        "FAA按自然年区分发射和再入。仅取全年实际获许可发射次数，剔除截至某日的年内累计和预测。活动次数不能用许可证张数或尝试次数替代。",
+        "FAA charts separate launches from reentries by calendar year. Use completed annual counts of actual licensed launches. Exclude partial years, projections, license counts and attempts."
+      ],
+      "refs": [
+        {
+          "title": "FAA Fact Book: Explore Commercial Space Data",
+          "publisher": "Federal Aviation Administration",
+          "date": "2023-02-08",
+          "grade": "A",
+          "locator": "Commercial space data dashboard and annual licensed launches",
+          "url": "https://www.faa.gov/newsroom/faa-fact-book-explore-commercial-space-data"
+        },
+        {
+          "title": "COMSTAC Slides 4_23_2024 PM",
+          "publisher": "Federal Aviation Administration",
+          "date": "2024-04",
+          "grade": "A",
+          "locator": "Cadence — Calendar Years 2014–2024, launches vs reentries",
+          "url": "https://www.faa.gov/media/78756#page=96"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0779",
+      "status": "partial",
+      "note": [
+        "年度报告图2.13列低轨附近载荷发射质量，图2.14按运载器家族分列。尚需确认初始轨道划分与精确总吨数，不能把在轨存量差当作新增量。",
+        "Figure 2.13 tracks payload launch mass near low Earth orbit. Figure 2.14 groups launchers. Verify the initial orbit definition and exact tonnage. Changes in orbiting stock also reflect removals."
+      ],
+      "refs": [
+        {
+          "title": "ESA’s Annual Space Environment Report",
+          "publisher": "European Space Agency",
+          "date": "2026-09-08",
+          "grade": "B",
+          "locator": "Section 2.5, Figs. 2.13–2.14, pp. 35–36 (rolling release)",
+          "url": "https://www.sdo.esoc.esa.int/environment_report/Space_Environment_Report_latest.pdf#page=35"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0788",
+      "status": "matched",
+      "note": [
+        "行星目录区分首次发现方法和后续观测标志。按发现年、争议标识和行星名筛选去重，只在发现方法明确的样本中计比例，保留核验时的目录版次。",
+        "The catalog separates discovery method from observed properties. Filter by discovery year and controversy flag, deduplicate by planet name and use only known methods. Preserve the catalog version at review."
+      ],
+      "refs": [
+        {
+          "title": "Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions",
+          "publisher": "NASA Exoplanet Archive · Caltech/IPAC",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "PSCompPars · pl_name, pl_controv_flag, disc_year, discoverymethod, tran_flag",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0799",
+      "status": "matched",
+      "note": [
+        "目录给出事件名、版本和GPS秒。须读完所有分页，按物理事件保留最新版，以发生时刻而非发布年份筛选。停机也会拉长相邻间隔。",
+        "Catalog entries give event name, version and GPS time. Read all pages, keep the latest version per event and select by occurrence year. Detector downtime can also lengthen gaps."
+      ],
+      "refs": [
+        {
+          "title": "GWOSC API · Catalog Event List",
+          "publisher": "Gravitational Wave Open Science Center",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "GWTC, results.name, version, gps and next page",
+          "url": "https://gwosc.org/api/v2/catalogs/GWTC/events?format=api"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0801",
+      "status": "partial",
+      "note": [
+        "首批正式发布含广域、深场与校准观测。覆盖掩膜按波段、仪器及排除标志生成。须预先固定掩膜种类和分辨率，再求广域并集，不能累加发布面积。",
+        "The release mixes wide, deep and calibration data. Coverage masks vary by band, instrument and exclusions. Fix mask type and resolution before taking the wide-field union across releases."
+      ],
+      "refs": [
+        {
+          "title": "Euclid Explanatory Supplement Data Release DR1-Foundation Documentation release 1",
+          "publisher": "European Space Agency · Euclid Consortium",
+          "date": "2026-11-23",
+          "grade": "A",
+          "locator": "Introduction, distinction between Wide Survey, Deep Fields and calibration observations",
+          "url": "https://euclid.esac.esa.int/dr/dr1/expsup/master.html"
+        },
+        {
+          "title": "Output Product: MOC Coverage Mask",
+          "publisher": "European Space Agency · Euclid Consortium",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "CoverageMaskMOC, BITSEL and observed band or instrument",
+          "url": "https://euclid.esac.esa.int/msp/dpdd/live/le3dpd/id/vmpz-id/dpcards/vmpzid_moc_coverage.html"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0820",
+      "status": "partial",
+      "note": [
+        "认证表区分标准与大型组件，指南还区分总面积、孔径面积和指定面积。需先明确采用哪一种面积口径，再排除聚光及多结记录，不能照抄图中最高点。",
+        "The chart separates standard and large modules. The guide distinguishes total, aperture and designated area. Fix one area convention before excluding concentrators and multijunction entries and comparing efficiencies."
+      ],
+      "refs": [
+        {
+          "title": "Champion Photovoltaic Module Efficiency Chart",
+          "publisher": "National Laboratory of the Rockies",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Module Chart Explanatory Notes, semiconductor families and module area clusters",
+          "url": "https://www.nlr.gov/pv/module-efficiency"
+        },
+        {
+          "title": "Solar Module Efficiency Data Guide",
+          "publisher": "National Laboratory of the Rockies",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Size and Group on p. 5, Types of Areas on p. 6",
+          "url": "https://www.nlr.gov/docs/libraries/pv/solar-module-efficiency-data-guide.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0840",
+      "status": "matched",
+      "note": [
+        "表2将节假日与周末合并。用全体人口的休闲和体育日均小时相减后再乘60。只看参与者会遗漏两组参与率差异。",
+        "Table 2 groups holidays with weekends. Subtract population means for leisure and sports in hours, then multiply by 60. Participant averages omit differences in participation."
+      ],
+      "refs": [
+        {
+          "title": "Table 2. Time spent in primary activities and percent of the civilian population engaging in each activity, averages per day on weekdays and weekends, 2025 annual averages",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-06-25",
+          "locator": "Leisure and sports, weekdays vs weekends and holidays",
+          "grade": "A",
+          "url": "https://www.bls.gov/news.release/atus.t02.htm"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0854",
+      "status": "matched",
+      "note": [
+        "联合国月报分别列出单独派遣警员与建制警察人员数。对照同一年度十二月的两行，避免跨年错列、累加十二个月或把建制单位数当成人数。",
+        "UN summaries report both personnel categories separately. Compare their December headcounts in the same year column. Avoid summing across months or counting formations instead of people."
+      ],
+      "refs": [
+        {
+          "title": "Monthly Summary of Military and Police Contributions to United Nations Operations",
+          "publisher": "United Nations Peacekeeping",
+          "date": "2025-12-31",
+          "grade": "A",
+          "locator": "December, personnel type rows for Individual Police and Formed Police Units",
+          "url": "https://peacekeeping.un.org/sites/default/files/msr_93_december_2025.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0878",
+      "status": "partial",
+      "note": [
+        "核准项目表有编号、董事会会议、主题及基金出资额。基金说明美元等值会随汇率变动，须追溯批准时金额，排除跨主题项目，不能以当前折算额或拨款额替代。",
+        "Approved Projects lists identifiers, Board meetings, themes and financing. USD equivalents can change with exchange rates. Recover amounts at approval and exclude cross-cutting entries, later valuations and disbursements."
+      ],
+      "refs": [
+        {
+          "title": "Databases | GCF Open Data Library",
+          "publisher": "Green Climate Fund",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Approved Projects table, Ref #, BM, Theme and FA Financing",
+          "url": "https://data.greenclimate.fund/public/data/projects"
+        },
+        {
+          "title": "FAQ | GCF Open Data Library",
+          "publisher": "Green Climate Fund",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "Question on changes to approved project funding in USD equivalent",
+          "url": "https://data.greenclimate.fund/public/support/faq"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0886",
+      "status": "partial",
+      "note": [
+        "监管机构按季度和运营商发布部署报告，部分字段会遮盖。仅列名不证明已完成载客服务，也不能排除两家受同一主体控制。",
+        "The regulator publishes deployment files by quarter and carrier. Redactions can obscure activity. Being listed establishes neither completed passenger trips nor independence of ownership."
+      ],
+      "refs": [
+        {
+          "title": "AV Program Quarterly Reporting",
+          "publisher": "California Public Utilities Commission",
+          "date": "n.d.",
+          "locator": "Deployment Program Quarterly Reports, confidentiality notes, 2026",
+          "grade": "A",
+          "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0900",
+      "status": "matched",
+      "note": [
+        "2024年字典将主要在家工作编码为JWTRNS 11，个人权重为PWGTP。届时复核代码，剔除不适用值。不能由主要通勤方式还原每周远程天数。",
+        "The 2024 dictionary codes working from home as JWTRNS 11 and person weight as PWGTP. Recheck codes and exclude inapplicable responses. Main mode does not measure days worked remotely."
+      ],
+      "refs": [
+        {
+          "title": "2024 ACS PUMS Data Dictionary",
+          "publisher": "U.S. Census Bureau",
+          "date": "n.d.",
+          "locator": "pp. 33, 38–39, PWGTP and JWTRNS",
+          "grade": "A",
+          "url": "https://www2.census.gov/programs-surveys/acs/tech_docs/pums/data_dict/PUMS_Data_Dictionary_2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "H1K-0920",
+      "status": "partial",
+      "note": [
+        "月报将各头显型号在虚拟现实设备中的构成与所有用户使用头显的比例分开。页面滚动更新，需核对当年12月的可恢复版本。“其他”不可拆分时核查排名风险。",
+        "The survey separates the mix of headset models from the share of all users with headsets. A recoverable December edition is essential. Check whether the residual category could change the top three."
+      ],
+      "refs": [
+        {
+          "title": "Steam Hardware & Software Survey: November 2026",
+          "publisher": "Valve",
+          "date": "2026-11",
+          "locator": "VR Headsets, Item Name and Percentage",
+          "grade": "A",
+          "url": "https://store.steampowered.com/hwsurvey/hw/"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01014",
+      "status": "matched",
+      "note": [
+        "原表归档后改查 isoc_e_aits。2026年表可找到欧盟汇总及27个成员国的相应单元。国家间标准差按国家等权，欧盟采用率另取汇总，不能把欧元区算作成员国。",
+        "Following archival, use isoc_e_aits. The 2026 edition has an EU aggregate and cells for all 27 members. Weight countries equally for dispersion and take adoption from the EU aggregate. Exclude the euro area as a separate observation."
+      ],
+      "refs": [
+        {
+          "title": "Enterprises using AI technologies, by type of AI technology and size class",
+          "publisher": "Eurostat",
+          "date": "2026-12-15",
+          "grade": "A",
+          "locator": "isoc_e_aits, 10–49, ANY, PC_ENT, EU27_2020 and 27 members",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+        },
+        {
+          "title": "Information note",
+          "publisher": "Eurostat",
+          "date": "2026-12-10",
+          "locator": "Annex I, p. 6, isoc_eb_ai to isoc_e_aits",
+          "grade": "A",
+          "url": "https://ec.europa.eu/eurostat/databrowser-backend/api/public/explanatory-notes/get/Info_note_ISOC_ENT_20261215.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01017",
+      "status": "partial",
+      "note": [
+        "金融保险业的行业分类可查，具体职业的行业年薪中位数尚未确认。子行业中位数不能加权还原总体中位数。遇截顶或抑制披露时未决。",
+        "The finance sector is identifiable. Its developer wage median remains unconfirmed. Weighting subsector medians cannot recover the sector median. Top coding or disclosure suppression can prevent resolution."
+      ],
+      "refs": [
+        {
+          "title": "May 2025 National Industry-Specific Occupational Employment and Wage Estimates",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-05-15",
+          "locator": "Sector 52, Finance and Insurance, NAICS 521–525",
+          "grade": "A",
+          "url": "https://www.bls.gov/oes/2025/may/oessrci.htm"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01024",
+      "status": "matched",
+      "note": [
+        "表5.1有三个可直接比较的学历行。须比较同一年美元中位数的绝对差，按百分比衡量距离会改变问题。",
+        "Table 5.1 includes all three credential groups. Use absolute dollar gaps between medians in one edition. Relative percentage differences would change the test."
+      ],
+      "refs": [
+        {
+          "title": "Education pays",
+          "publisher": "U.S. Bureau of Labor Statistics",
+          "date": "2026-09-01",
+          "locator": "Table 5.1, median usual weekly earnings and CPS note",
+          "grade": "A",
+          "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01030",
+      "status": "partial",
+      "note": [
+        "FDA列表脚注明确区分用途摘要和正式标签。需逐一核对首次批准日的适应证与年龄。最新标签可能已扩大适用人群，原始标签不全时不补零。",
+        "The FDA table distinguishes summaries from prescribing information. Verify age and indications in each original approval label. A later label may include new populations. Do not count an unavailable original as a negative."
+      ],
+      "refs": [
+        {
+          "title": "Novel Drug Approvals for 2025",
+          "publisher": "US FDA · CDER",
+          "date": "n.d.",
+          "locator": "Approval Date, Active Ingredient and note on prescribing information",
+          "grade": "A",
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+        },
+        {
+          "title": "Drugs@FDA: FDA-Approved Drugs",
+          "publisher": "US FDA",
+          "date": "n.d.",
+          "locator": "Original NDA and Original BLA Approvals by Month, About Drugs@FDA",
+          "grade": "A",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01034",
+      "status": "matched",
+      "note": [
+        "EIA 问卷分别记录年末状态和首次商业运行年月。仅将 OP 电池按首次商运年份分组。旧机组扩容不代表新投运，无法匹配的机组或额定值缺失可能改变两组排序。建议固定在调查覆盖的美国50州及特区，单列波多黎各，不外推至表外小型电池。",
+        "EIA records year-end status separately from the first month and year of commercial operation. Group only OP batteries by that first year. An upgrade is not a new start. Unmatched units or missing ratings could reverse the cohort order. Proposed scope is surveyed plants in the 50 states and DC. Keep Puerto Rico separate and avoid extrapolation to uncovered small batteries."
+      ],
+      "refs": [
+        {
+          "title": "Form EIA-860 detailed data with previous form data (EIA-860A/860B)",
+          "publisher": "U.S. Energy Information Administration",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "3_1 Generator and 3_4 Energy Storage · Operable tab descriptions",
+          "url": "https://www.eia.gov/electricity/data/eia860/"
+        },
+        {
+          "title": "Form EIA-860 Instructions · Annual Electric Generator Report",
+          "publisher": "U.S. Energy Information Administration",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "p. 14, Table 4 and line 6 · p. 18, line 34",
+          "url": "https://www.eia.gov/survey/form/eia_860/instructions.pdf"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01037",
+      "status": "matched",
+      "note": [
+        "发现方法字段记录首次识别方式，凌日标识另记是否凌日。分母只取发现方式已知且非凌日的无争议行星。两个字段不能确定首次观测到凌日的时间。",
+        "Discovery method identifies the initial technique. A separate flag records transits. Restrict the denominator to uncontested planets with a known non-transit discovery method. These fields cannot date the first observed transit."
+      ],
+      "refs": [
+        {
+          "title": "Planetary Systems and Planetary Systems Composite Parameters Data Column Definitions",
+          "publisher": "NASA Exoplanet Archive · Caltech/IPAC",
+          "date": "n.d.",
+          "grade": "A",
+          "locator": "PSCompPars · pl_name, pl_controv_flag, disc_year, discoverymethod, tran_flag",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html"
+        }
+      ]
+    },
+    {
+      "id": "H10K-01043",
+      "status": "partial",
+      "note": [
+        "榜单显示分数区间，仍需核实所有条目是否使用同一置信水平，并留存年末版次。",
+        "Score intervals appear on the board. Verify a common confidence level across entries and preserve the last edition of the year."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01044",
+      "status": "partial",
+      "note": [
+        "榜单区分代理类型，但未必披露可精确配对的模型版本和相同的任务集合。",
+        "Agent types are listed. Exact model versions and common task coverage may be unavailable for pairing."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01045",
+      "status": "partial",
+      "note": [
+        "图表仅列部分地区，需核对两年的全球分母与国家归属方式是否一致。",
+        "Figures cover selected areas. Check global totals and geographic attribution across years."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01046",
+      "status": "partial",
+      "note": [
+        "汇总表每行只对应一个场景。跨行配对前须确认版本与系统配置完全相同。",
+        "One summary row describes one scenario. Check identical system configurations and versions across rows before matching."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01047",
+      "status": "matched",
+      "note": [
+        "调查已同时列任一AI与语言或代码生成两项。只在同一总体下才能把两项之比解释为采用者中的份额。",
+        "The survey reports any AI and language or code generation. Their ratio measures uptake among AI users only with a common population."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01048",
+      "status": "matched",
+      "note": [
+        "第50条第4款可定位人工复核及编辑责任例外。结算须查修订生效日期及过渡条款。",
+        "Article 50(4) identifies the editorial exception. Check effective dates and transitional provisions at review."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01049",
+      "status": "partial",
+      "note": [
+        "公开摘要能区分应用类型，仍需核对是否同时提供两个应用的可比销量增速。",
+        "The summary distinguishes applications. Check availability of like-for-like sales growth rates for both."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01050",
+      "status": "matched",
+      "note": [
+        "同口径下两种用途的并集不超过任一用途的比例。公布值有舍入误差，计算时保留原表精度。",
+        "The share reporting either purpose cannot exceed total usage. Use published precision throughout and flag rounding."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01051",
+      "status": "matched",
+      "note": [
+        "表1把全体和参与者分栏。两项活动的参与者群体可以不同。",
+        "Table 1 separates per-capita and participant averages. The two activities can have different participants."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01052",
+      "status": "matched",
+      "note": [
+        "表1分别列出男女的参与率。用两次百分点相减，避免与相对比例混用。",
+        "Table 1 reports participation by sex. Take differences in percentage points throughout."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01053",
+      "status": "matched",
+      "note": [
+        "表2在休闲与体育下单列看电视。取全体人口日均小时，周末一栏包括假日。",
+        "Table 2 lists television within leisure and sports. Use population hours and count holidays with weekends."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01054",
+      "status": "matched",
+      "note": [
+        "表5.1的工资和失业率采用不同总体。分别比较各自学历行，不把两列相乘。",
+        "Table 5.1 has different populations for earnings and unemployment. Compare credential rows separately within each column."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01055",
+      "status": "matched",
+      "note": [
+        "同一张表列出三个互斥的最高学历组。两端周薪很接近时，结果会对舍入敏感。",
+        "The table separates three highest-credential groups. Close endpoints make the result sensitive to rounding."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01056",
+      "status": "matched",
+      "note": [
+        "年表按品种列出批准日期。按日期划分季度，核对清单计数与年报是否一致。",
+        "The annual list gives product approval dates. Group by quarter and reconcile the product count with the report."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01057",
+      "status": "matched",
+      "note": [
+        "年报名单与批准清单可以按产品对应。组合药或名称调整应先核对原批准记录。",
+        "The annual report and approval list identify products. Verify combinations and name changes against original approvals."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01058",
+      "status": "matched",
+      "note": [
+        "2024年字典把公共交通分在02至06，出租车与网约车为07，在家工作为11。逐年核对代码。",
+        "The 2024 dictionary places transit in 02–06, taxis and ride-hailing in 07 and working at home in 11. Recheck the codes each year."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01059",
+      "status": "partial",
+      "note": [
+        "年度表有国家与电力来源字段。尚需逐国排查空白和区域汇总行，零发电量不能由空白推断。",
+        "Annual files identify countries and power sources. Check gaps and aggregate rows country by country. Blanks do not establish zero output."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01060",
+      "status": "matched",
+      "note": [
+        "同一全球总发电项包含总排放与排放强度。须用同版温室气体范围和换算系数。",
+        "The global generation total carries both emissions and intensity. Check gas coverage and conversion factors within one vintage."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01061",
+      "status": "partial",
+      "note": [
+        "已定位印度车型定义，尚未核实公开历史表能否单列两种车型的销量份额。",
+        "The definitions cover both Indian vehicle classes. Separate historical share series still need verification."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01062",
+      "status": "matched",
+      "note": [
+        "发电机和储能表提供标识及额定值。四小时是固定供电场景，计算忽略电网约束。",
+        "Generator and storage tables give unit IDs and ratings. The four-hour delivery scenario ignores grid constraints."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01063",
+      "status": "matched",
+      "note": [
+        "数据库将国际航空与航运分别编码为XIA和XIS。注意最新年份修订及历史序列断点。",
+        "The database separates XIA and XIS for international aviation and shipping. Check revisions and breaks across years."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01064",
+      "status": "partial",
+      "note": [
+        "年度通报会讨论不同资料的排名差异，但尚未证实每份资料均有完整的并列信息。",
+        "The assessment discusses rankings by dataset. Complete tie information for each dataset remains unconfirmed."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01065",
+      "status": "matched",
+      "note": [
+        "公报报告年度增量和十年增速。先核实十年区间包括最后观测年。",
+        "The bulletin reports annual and decadal growth. Confirm that the ten-year window includes the last observation year."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01066",
+      "status": "partial",
+      "note": [
+        "数据库范围已核，未展开动态表逐国检查。前五边界处的缺报可能改变入选名单。",
+        "Database coverage was checked. Country cells in the interactive table remain unverified. Missing reports can change the cutoff."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01067",
+      "status": "partial",
+      "note": [
+        "已有订单月与着陆日样例，未来成功着陆器须逐一追溯到原订单。",
+        "Award month and touchdown date examples are available. Each future successful landing still needs a link to the original order."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01068",
+      "status": "matched",
+      "note": [
+        "历年图分发射与再入两列。三个自然年须取同版完整实绩。",
+        "Historical charts separate launches and reentries. Use full actual counts for all three calendar years in one edition."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01069",
+      "status": "partial",
+      "note": [
+        "图2.14按火箭家族展示载荷质量。若无法区分首位或剔除后的精确差异，需寻找同版底表。",
+        "Figure 2.14 groups mass by launcher family. Seek matching tabular data if the leader or remaining difference is unclear."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01070",
+      "status": "matched",
+      "note": [
+        "目录区分发现方法和其他观测。仅按发现方法分类，避免重复计数。",
+        "The catalog separates discovery method from later detections. Classify by discovery method alone to prevent double counting."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01071",
+      "status": "matched",
+      "note": [
+        "目录提供GPS秒及版本号。按UTC划分年份，按GPS秒计算间隔，跨年相邻事件不纳入。",
+        "The catalog gives GPS seconds and versions. Use UTC for year boundaries and GPS for intervals. Exclude neighbors outside the year."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01072",
+      "status": "partial",
+      "note": [
+        "已核对指南中的面积和日期字段，尚需确认同时满足尺寸、技术及总面积要求的实测记录。",
+        "The guide defines area and date fields. Verify that measured entries jointly satisfy the size, technology and total-area criteria."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01073",
+      "status": "partial",
+      "note": [
+        "公开索引可见两个人员类别，核验前须复查两年12月月报原表和统计范围。",
+        "The public index identifies the two personnel categories. Verify both original December tables and their coverage."
+      ],
+      "refs": []
+    },
+    {
+      "id": "H10K-01074",
+      "status": "partial",
+      "note": [
+        "项目表有董事会会议与主题字段，仍需排查首次批准和后续调整是否混列。",
+        "The project table includes meeting and theme. Verify whether later adjustments appear alongside initial approvals."
+      ],
+      "refs": []
+    }
+  ]
+}
